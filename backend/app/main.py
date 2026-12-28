@@ -112,12 +112,27 @@ def apply_review(db,row,link,review):
     view=project(link,review['revision'])
     link.revision=review['revision']
     link.projection=view
-    link.summary=None
-    row.story_status='not_started'
+    link.summary=view.get('summary')
+    row.story_status='generated' if link.summary else 'not_started'
     row.review_status='ready' if view.get('summary') else 'reviewing'
     db.merge(ReportPain(report_id=row.id,regions=view['pain']['verifiedPainLocations']))
     db.commit()
     return view
+
+def automatic_review(link, review):
+    path=review_path(link)
+    if not review.get('source_reviewed'):
+        pages=review['report']['pages']
+        if not pages or (not link.note and any(p.get('method')!='pdf_text' for p in pages)):
+            return review
+        try:
+            review=call(path+'/automatic-source-validation',{'revision':review['revision']})
+        except HTTPException as error:
+            if error.status_code==422:
+                return review
+            raise
+    return call(path+'/automatic-review',{'revision':review['revision']})
+
 
 def extract(source_id, name, mime, raw, lang, note=False):
     if note:
@@ -147,7 +162,7 @@ def create(db,user,raw,name,mime,language,source_language,note=False):
         with path.open('xb') as handle:
             handle.write(raw)
         db.flush()
-        apply_review(db,row,link,review)
+        apply_review(db,row,link,automatic_review(link,review))
     except Exception:
         db.rollback()
         path.unlink(missing_ok=True)
@@ -223,6 +238,7 @@ def review_report(report_id: str,db: Session=Depends(get_db),user: User=Depends(
     row,link=owned(db,report_id,user)
     current=call(review_path(link))
     if current['revision']!=link.revision:
+        link.original=current['report']
         apply_review(db,row,link,current)
     result=info(db,row,link)
     result.update(link.projection)
@@ -235,69 +251,17 @@ def auto_review_report(report_id: str,db: Session=Depends(get_db),user: User=Dep
     row,link=owned(db,report_id,user,True)
     review=call(review_path(link))
     if review['revision']!=link.revision:
+        link.original=review['report']
         apply_review(db,row,link,review)
     if not review.get('source_reviewed'):
         raise HTTPException(409,'Review the source transcription before automatic fact review.')
 
-    auto_accepted=0
-    auto_rejected=0
-    for _ in range(len(review['candidates'])+1):
-        changed=False
-        candidates={item['fact_id']:item for item in review['candidates']}
-        for fact in review['candidates']:
-            if fact['state'] in {'verified','corrected','rejected'}:
-                continue
-            blocked=set(fact.get('blocked',[]))
-            if fact.get('assertion')=='negated' or 'unsupported_association' in blocked:
-                action='rejected'
-            elif (
-                fact['state']=='extracted'
-                and fact.get('assertion')=='documented'
-                and not fact.get('issues')
-                and not blocked
-                and fact.get('source',{}).get('method') in {'pdf_text','transcription'}
-                and fact.get('label') in {
-                    'condition','symptom_type','body_region','location',
-                    'pain_severity','duration','spread','laboratory',
-                }
-                and (
-                    not fact.get('symptom_id')
-                    or candidates.get(fact['symptom_id'],{}).get('state') in {'verified','corrected'}
-                )
-                and (
-                    fact.get('label')!='laboratory'
-                    or isinstance(fact.get('measurement'),dict)
-                )
-            ):
-                action='verified'
-            else:
-                continue
-
-            decision={
-                'revision':review['revision'],
-                'fact_id':fact['fact_id'],
-                'action':action,
-                'source_checked':True,
-                'decimal_checked':action=='verified' and fact.get('label')=='laboratory',
-                'checked_fields':LAB_FIELDS if action=='verified' and fact.get('label')=='laboratory' else [],
-            }
-            review=call(review_path(link)+'/decisions',decision)
-            apply_review(db,row,link,review)
-            auto_accepted += action=='verified'
-            auto_rejected += action=='rejected'
-            changed=True
-        if not changed:
-            break
-
+    review=call(review_path(link)+'/automatic-review',{'revision':review['revision']})
+    apply_review(db,row,link,review)
     result=info(db,row,link)
     result.update(link.projection)
     result['pages']=link.original['pages']
     result['events']=link.original.get('events',[])
-    result['automatic_review']={
-        'accepted':auto_accepted,
-        'rejected':auto_rejected,
-        'left_for_review':sum(fact['status']=='pending' for fact in link.projection['facts']),
-    }
     return result
 
 @app.get('/api/reports/{report_id}/facts')
@@ -321,7 +285,7 @@ def review_source(report_id: str,body: SourceCheck,db: Session=Depends(get_db),u
     check_revision(link,body.revision)
     review=call(review_path(link)+'/source-review',body.model_dump())
     link.original=review['report']
-    return apply_review(db,row,link,review)
+    return apply_review(db,row,link,automatic_review(link,review))
 
 @app.post('/api/reports/{report_id}/reopen')
 def reopen(report_id: str,db: Session=Depends(get_db),user: User=Depends(account)):
@@ -332,7 +296,7 @@ def reopen(report_id: str,db: Session=Depends(get_db),user: User=Depends(account
     doc,review=extract(link.source_id,row.name,row.mime_type,raw,link.source_language,link.note)
     link.original=doc
     link.review_id=review['review_id']
-    return apply_review(db,row,link,review)
+    return apply_review(db,row,link,automatic_review(link,review))
 
 class FactUpdate(BaseModel):
     model_config=ConfigDict(extra='forbid')
@@ -370,7 +334,8 @@ def pain_regions():
 def get_pain_locations(report_id: str,db: Session=Depends(get_db),user: User=Depends(account)):
     row,link=owned(db,report_id,user)
     pain=link.projection['pain']
-    result=pain_response(row.name,pain['verifiedPainLocations'] if pain['source_reviewed'] else None)
+    language=db.get(ReportContext,row.id).language
+    result=pain_response(row.name,pain['verifiedPainLocations'] if pain['source_reviewed'] else None,language)
     result['evidence']=[e for e in pain['evidence'] if e['review_status']=='verified']
     return result
 
@@ -381,12 +346,15 @@ def save_pain_locations(report_id: str,result: PainResult,db: Session=Depends(ge
         raise HTTPException(409,'Locations must match the current verified review.')
     db.merge(ReportPain(report_id=row.id,regions=result.painLocations))
     db.commit()
-    return pain_response(row.name,result.painLocations)
+    return pain_response(row.name,result.painLocations,db.get(ReportContext,row.id).language)
 
 def summary_for(link):
     if not link.summary:
-        raise HTTPException(404,'Create a summary from the reviewed source first.')
+        raise HTTPException(404,'Too little verified information. Check the source and correct the transcription.')
     return {'id':link.report_id,'revision':link.revision,'summary':link.summary,
+            'automatic_review':link.projection.get('automatic_review'),
+            'excluded':[{'source':f['source'],'reason':link.projection['exclusions'][f['id']]}
+                        for f in link.projection['facts'] if f['id'] in link.projection.get('exclusions',{})],
             'facts':[f for f in link.projection['facts'] if f['status'] in ('approved','corrected')]}
 
 @app.get('/api/reports/{report_id}/summary')
@@ -397,7 +365,7 @@ def read_summary(report_id: str,db: Session=Depends(get_db),user: User=Depends(a
 def generate_summary(report_id: str,db: Session=Depends(get_db),user: User=Depends(account)):
     row,link=owned(db,report_id,user,True)
     if not link.projection.get('summary'):
-        raise HTTPException(409,'Check the source and resolve all candidates first.')
+        raise HTTPException(409,'Too little verified information. Check the transcription and correct the source before generating a story.')
     data=call(review_path(link)+'/understanding',{'revision':link.revision})
     link.summary=data['summary']
     row.story_status='generated'
@@ -412,8 +380,10 @@ class Generate(BaseModel):
 def generate_video(report_id: str,body: Generate,db: Session=Depends(get_db),user: User=Depends(account)):
     row,link=owned(db,report_id,user,True)
     check_revision(link,body.revision)
-    if body.language not in LANG or not link.summary:
-        raise HTTPException(422,'Select a language and create a reviewed summary first.')
+    if not link.summary:
+        raise HTTPException(409,'Too little verified information. Correct the source before generating a video.')
+    if body.language not in LANG:
+        raise HTTPException(422,'Select a supported language.')
     latest=latest_job(db,link)
     if latest and latest.state in ('queued','running'):
         return {'id':latest.id,'state':latest.state}

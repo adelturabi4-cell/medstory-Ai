@@ -1,5 +1,7 @@
 ﻿"""Explicit pain sites only. Region names follow the platform's patient-side convention."""
 import re
+import json
+from pathlib import Path
 from .evidence import PAIN
 
 CENTRAL = {
@@ -39,6 +41,42 @@ def lookup(text):
     key=re.sub(r'^(?:the |my |في |soles? of (?:the )?)','',key)
     return ALIASES.get(key,[])
 
+MAPPING = json.loads((Path(__file__).resolve().parents[2] / "docs/FINAL_AI_HANDOFF/BODY_MAP_MAPPING.json").read_text("utf8"))
+if REGIONS.keys() != MAPPING["anchors"].keys() or len(REGIONS) != 48:
+    raise RuntimeError("Invalid body-map regions")
+
+
+def region_label(region, lang):
+    words = MAPPING["regions"][region]
+    if lang == "ar":
+        return "الرأس" if region == "head" else words[1]
+    return words[0].capitalize()
+
+
+def pain_regions(symptom, role, text):
+    if not PAINFUL.fullmatch(symptom):
+        return []
+    if role == "symptom_type":
+        if symptom.casefold() in ("headache", "صداع"):
+            return ["head"]
+        if symptom.casefold() in ("chest pain", "ألم الصدر", "وجع الصدر"):
+            return ["chest"]
+        return []
+    return lookup(text) if role in ("location", "spread") else []
+
+
+def scene_pain(facts):
+    """Only verified pain symptoms and their explicitly linked site facts."""
+    verified = {f["fact_id"]:f for f in facts if f["state"]=="verified" and f["assertion"]=="documented"}
+    regions = []
+    for fact in verified.values():
+        role = fact["label"]
+        parent = fact if role=="symptom_type" else verified.get(fact.get("symptom_id"))
+        if parent and parent["label"]=="symptom_type":
+            regions.extend(pain_regions(parent["text"], role, fact["text"]))
+    return list(dict.fromkeys(regions))
+
+
 def locations(observations,source_id,candidates=None,source_reviewed=False):
     output=[]
     by_span={(f.source.page,f.source.start,f.source.end,f.label):f for f in candidates or []}
@@ -48,14 +86,13 @@ def locations(observations,source_id,candidates=None,source_reviewed=False):
             continue
         page=obs['page']
         sites=[(role,obs[role]) for role in ('location','spread') if obs[role]]
+        sites.extend(("location",site) for site in obs.get("additional_locations",[]))
         if symptom['text'].casefold() in ('chest pain','ألم الصدر','وجع الصدر','headache','صداع'):
             sites.append(('symptom_type',symptom))
         for role,site in sites:
             if site.get('assertion')!='documented':
                 continue
-            region_ids=lookup(site['text'])
-            if role=='symptom_type':
-                region_ids=['head' if symptom['text'].casefold() in ('headache','صداع') else 'chest']
+            region_ids=pain_regions(symptom["text"],role,site["text"])
             parent=by_span.get((page,symptom['start'],symptom['end'],'symptom_type'))
             fact=by_span.get((page,site['start'],site['end'],role))
             if candidates is not None and (not parent or not fact or parent.state=='rejected' or fact.state=='rejected'):

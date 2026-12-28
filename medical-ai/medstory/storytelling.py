@@ -52,12 +52,12 @@ def symptom(row, facts):
             en += ", described as " + severity.en
             ar += " بشدة " + severity.ar
     for field in ("location", "body_region", "spread", "duration"):
-        for pair in fields.get(field, []):
+        for index,pair in enumerate(fields.get(field, [])):
             if field in ("location", "body_region"):
                 site = {"القدمان":"القدمين", "الكاحلان":"الكاحلين"}.get(pair.ar, pair.ar)
                 article = "the " if pair.en.startswith(("soles","left ","right ","chest","face","jaw","feet")) else ""
-                en += " in " + article + pair.en
-                ar += " في " + site
+                en += (" and in " if index else " in ") + article + pair.en
+                ar += (" وفي " if index else " في ") + site
             elif field == "duration":
                 en += " " + ("" if pair.en.startswith(("for ", "since ")) else "lasting ") + pair.en
                 ar += " " + ("" if pair.ar.startswith(("منذ ", "لمدة ")) else "لمدة ") + pair.ar

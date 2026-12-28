@@ -34,7 +34,7 @@ def spoken(text,lang):
 def parts(text):
     # Preserve sentence boundaries, decimals and short units.
     chunks=[]
-    for sentence in re.split(r'(?<=[.!?؟])\s+',text):
+    for sentence in re.split(r'(?<=[.!?؟,،;؛:])\s+',text):
         words=sentence.split()
         while len(' '.join(words))>76:
             candidates=[i for i in range(4,len(words)-2) if len(' '.join(words[:i]))<=70]
@@ -264,7 +264,13 @@ def make(lang,*,plan=None,out=OUT,fictional=True,cache_dir=None):
             lines.extend([cue['text'],''])
         (out/f'subtitles-{lang}.{ext}').write_text('\n'.join(lines)+'\n','utf8')
     final_provider='azure-piper-fallback' if provider_fallback else provider
-    (out/f'timing-{lang}.json').write_text(json.dumps(dict(rate=RATE,frames=pos//SAMPLES,scenes=timeline,cues=cues,seconds=pos/RATE,
+    timed_cues=[{
+        **cue,
+        "start_seconds":round(cue["start"]/RATE,3),
+        "end_seconds":round(cue["end"]/RATE,3),
+        "duration_seconds":round((cue["end"]-cue["start"])/RATE,3),
+    } for cue in cues]
+    (out/f'timing-{lang}.json').write_text(json.dumps(dict(rate=RATE,frames=pos//SAMPLES,scenes=timeline,cues=timed_cues,seconds=pos/RATE,
         provider=final_provider,voice=voice_name(lang) if provider=='azure' else None,generation_seconds=round(time.perf_counter()-t,2)),ensure_ascii=False,indent=2),'utf8')
     print('TRACK',lang,pos/RATE,'s',len(cues),'cues',round(time.perf_counter()-t,2),'s',flush=True)
 if __name__=='__main__':

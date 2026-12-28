@@ -53,7 +53,7 @@ describe('MedStory routes', () => {
     render(<App />)
     expect(await screen.findByRole('heading', { name: /Upload your medical story/i })).toBeInTheDocument()
     expect(screen.getByText(/Drag and drop your files here/i)).toBeInTheDocument()
-    expect(screen.getByRole('button', { name: /Continue to review/i })).toBeDisabled()
+    expect(screen.getByRole('button', { name: /Generate video/i })).toBeDisabled()
   })
 
   it('blocks review when a report is missing', async () => {
@@ -76,7 +76,7 @@ describe('MedStory routes', () => {
     fireEvent.click(await screen.findByRole('checkbox', { name: /I agree/ }))
     const files = ['first.pdf', 'second.pdf'].map(name => new File(['%PDF-'], name, { type: 'application/pdf' }))
     fireEvent.change(screen.getByLabelText('Choose medical report files'), { target: { files } })
-    fireEvent.click(screen.getByRole('button', { name: /Continue to review/i }))
+    fireEvent.click(screen.getByRole('button', { name: /Generate video/i }))
     expect(await screen.findByRole('alert')).toHaveTextContent('second.pdf')
     fireEvent.click(screen.getByRole('button', { name: /Retry remaining files/i }))
     await screen.findByRole('heading', { name: 'My reports' })
@@ -200,6 +200,32 @@ describe('MedStory routes', () => {
     expect(Number(center.textContent)).toBeCloseTo(-.95)
     fireEvent.click(screen.getByRole('button', { name: 'Full body' }))
     expect(Number(center.textContent)).toBe(0)
+  })
+
+  it('starts an English video after a guest submits written symptoms', async () => {
+    const fetchStory = vi.fn(async (url:string) => Response.json(url.endsWith('/symptoms')
+      ? { id:'written', revision:3, language:'English', storyStatus:'generated' }
+      : url.endsWith('/jobs') ? { id:'job',state:'queued' }
+      : url.endsWith('/summary')
+        ? { revision: 3, summary: {en:'Your report notes pain.', ar:'ألم'}, facts: [],
+            automatic_review: {accepted:1, rejected:1, left_for_review:0},
+            excluded: [{source:'Page 1 · possible stroke',reason:'uncertain'}] }
+        : { name:'Written symptoms', language:'English', storyStatus:'generated',jobId:'job',revision:3 }))
+    vi.stubGlobal('fetch', fetchStory)
+    window.history.pushState({}, '', '/upload')
+    render(<App />)
+    fireEvent.change(await screen.findByLabelText(/Symptoms/), {target:{value:'Pain.'}})
+    fireEvent.click(screen.getByRole('checkbox'))
+    fireEvent.click(screen.getByRole('button', {name:'Generate video'}))
+    expect(await screen.findByText('Your report notes pain.')).toBeInTheDocument()
+    expect(screen.getByText(/Findings approved automatically/)).toBeInTheDocument()
+    expect(screen.getByText(/Uncertain wording/)).toBeInTheDocument()
+    expect(screen.queryByRole('button', {name:'Approve'})).toBeNull()
+    expect(fetchStory.mock.calls.some(([url])=>url.endsWith('/review'))).toBe(false)
+    expect(window.location.pathname).toBe('/player/written')
+    expect(fetchStory).toHaveBeenCalledWith('/api/reports/written/jobs',expect.objectContaining({
+      method:'POST',body:JSON.stringify({revision:3, language:'English'}),
+    }))
   })
 
   it('shows the reviewed narrative and actual lab values', async () => {

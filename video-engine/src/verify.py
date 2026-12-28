@@ -3,7 +3,7 @@ from pathlib import Path
 import subprocess, wave, json, hashlib, time, re
 import numpy as np
 import av
-from video import ROOT,OUT,PLAN,SOURCE,FF,route
+from video import ROOT,OUT,PLAN,SOURCE,FF,route,_ordered_shots
 from voice import stamp,RATE
 from piper_tts import PiperVoice
 
@@ -108,7 +108,7 @@ def checks(lang,*,out=OUT,plan=None,verified_facts=None):
             assert ' '.join(x['text'] for x in fields)==scene['narration_'+lang]
             assert row['start_frame']*2000==fields[0]['start']
             assert fields[-1]['end']<=row['end_frame']*2000
-            planned=route(scene,verified_facts)
+            planned=_ordered_shots(scene,route(scene,verified_facts),lang)
             assert row['shots']==planned or (row['shots']==['card'] and 'organ' in planned)
             path=out/row['audio']
             with wave.open(str(path)) as wav:
@@ -157,7 +157,7 @@ def build():
           source='https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html',license='https://creativecommons.org/licenses/by/4.0/',
           modifications='Selected meshes, scaling, smooth shading, materials, camera and lighting. Cell and filtration shots are illustrative models.',
           asset_index=read(ROOT/'assets/meshes.json')),
-        cache=dict(paths_relative_to='MedStory-VideoEngine',clips=cache,blender_render_seconds=times),
+        cache=dict(paths_relative_to='video-engine',clips=cache,blender_render_seconds=times),
         verification=dict(full_decode=True,seek_test=True,source_integrity=True,subtitles_checked=True,
           pronunciation='Synthesis inputs and phonemes checked. Native-speaker listening review still required.',
           rtl='Arabic captions and laboratory cards visually inspected. Numeric range labels rendered left to right.'))

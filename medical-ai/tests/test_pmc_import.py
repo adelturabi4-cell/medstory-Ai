@@ -67,8 +67,16 @@ def test_manifest_blocks_template_leaks(tmp_path):
 
 def test_pmc_outputs():
     root = Path("data/external")
-    if not (root/"pmc_report.json").exists():
-        pytest.skip("Run PMC import first")
+    required = (
+        "pmc_report.json",
+        "pmc_candidates.json",
+        "combined_candidates.json",
+        "pmc_review.jsonl",
+        "pmc_config.json",
+        "combined_config.json",
+    )
+    if not all((root/name).is_file() for name in required):
+        pytest.skip("Run the PMC import to generate the complete external review dataset")
     report = json.loads((root/"pmc_report.json").read_bytes())
     pmc = Dataset.model_validate_json((root/"pmc_candidates.json").read_bytes())
     combined = Dataset.model_validate_json((root/"combined_candidates.json").read_bytes())

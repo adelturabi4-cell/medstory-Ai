@@ -1,7 +1,8 @@
-param([switch]$NoBrowser, [switch]$AlternatePorts)
+param([switch]$NoBrowser, [switch]$AlternatePorts, [int]$PortOffset=0)
 $ErrorActionPreference='Stop'
 $root=$PSScriptRoot
-$run=Join-Path $root '.runtime'
+$offset=if ($AlternatePorts) {10000} else {$PortOffset}
+$run=Join-Path $root $(if ($offset) {".runtime/ports-$offset"} else {'.runtime'})
 New-Item -ItemType Directory -Force $run | Out-Null
 $envFile=Join-Path $root '.env'
 if (Test-Path $envFile) {
@@ -26,7 +27,6 @@ $env:PYTHONNOUSERSITE='1'
 $env:MEDSTORY_MEDICAL_ROOT=Join-Path $root 'medical-ai'
 $env:MEDSTORY_MEDICAL_PYTHON=Join-Path $root 'medical-ai\.venv\Scripts\python.exe'
 $env:MEDSTORY_SAMPLE_PDF=Join-Path $root 'demo\fictional.pdf'
-$offset=if ($AlternatePorts) {10000} else {0}
 $medicalPort=8012+$offset
 $videoPort=8014+$offset
 $backendPort=8000+$offset
@@ -39,9 +39,10 @@ $env:MEDSTORY_BACKEND_URL="http://127.0.0.1:$backendPort"
 $env:MEDSTORY_AZURE_BATCH='1'
 if (!$env:MEDSTORY_TTS_PROVIDER) {$env:MEDSTORY_TTS_PROVIDER='azure'}
 foreach ($port in $medicalPort,$videoPort,$backendPort,$frontendPort) {
-  if (Get-NetTCPConnection -LocalPort $port -State Listen -ErrorAction SilentlyContinue) {
+  $listener=[Net.Sockets.TcpListener]::new([Net.IPAddress]::Loopback,$port)
+  try { $listener.Start() } catch {
     throw "Port $port is in use. Stop the previous services before starting this copy."
-  }
+  } finally { $listener.Stop() }
 }
 function Start-ServiceProcess($name,$folder,$exe,$arguments,$health) {
   $log=Join-Path $run $name
@@ -64,10 +65,11 @@ try {
   Start-ServiceProcess 'medical' 'medical-ai' $env:MEDSTORY_MEDICAL_PYTHON @('-B','-m','medstory.experimental') "$env:MEDICAL_AI_URL/health"
   Start-ServiceProcess 'media' 'video-engine' "$root\video-engine\.venv\Scripts\python.exe" @('-B','-m','uvicorn','service:app','--app-dir','src','--host','127.0.0.1','--port', [string]$videoPort,'--workers','1','--no-access-log') "$env:MULTIMEDIA_URL/health"
   Start-ServiceProcess 'backend' 'backend' "$root\backend\.venv\Scripts\python.exe" @('-B','-m','uvicorn','app.main:app','--host','127.0.0.1','--port', [string]$backendPort,'--workers','1','--no-access-log') "$env:MEDSTORY_BACKEND_URL/api/health"
-  Start-ServiceProcess 'frontend' 'frontend' (Get-Command node.exe).Source @('node_modules/vite/bin/vite.js','--host','127.0.0.1','--port', [string]$frontendPort,'--strictPort') "http://127.0.0.1:$frontendPort/"
+  $env:MEDSTORY_VITE_CACHE=Join-Path $run 'vite-cache'
+  Start-ServiceProcess 'frontend' 'frontend' (Get-Command node.exe).Source @('node_modules/vite/bin/vite.js','--host','127.0.0.1','--port', [string]$frontendPort,'--strictPort','--bypass-lock') "http://127.0.0.1:$frontendPort/"
   if (!$NoBrowser) { Start-Process "http://127.0.0.1:$frontendPort/" }
 } catch {
-  & (Join-Path $root 'stop-all.ps1')
+  & (Join-Path $root 'stop-all.ps1') -PortOffset $offset
   throw
 }
 

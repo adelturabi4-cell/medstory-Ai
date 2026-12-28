@@ -36,6 +36,27 @@ def test_tampering(key):
     if key=='lab':body['verified_facts']['facts'][-2]['measurement']['value']='44'
     with pytest.raises(ValueError):validate(JobRequest(**body))
 
+def test_verified_pain_only_and_animated_patient_sides():
+    from video import pain_frame, pain_layout
+    facts = {"facts": [
+        dict(fact_id="f1", label="symptom_type", text="Pain", assertion="documented", state="verified"),
+        dict(fact_id="f2", label="location", text="left knee", symptom_id="f1", assertion="documented", state="verified"),
+        dict(fact_id="f3", label="location", text="right shoulder", symptom_id="f1", assertion="documented", state="verified"),
+        dict(fact_id="f4", label="location", text="right knee", symptom_id="f1", assertion="documented", state="rejected"),
+    ]}
+    scene = {"scene_id":"symptom", "scene_type":"symptom", "patient_fact_ids":["f1","f2","f3","f4"]}
+    visual = plan_scene(scene, facts)
+    assert visual.shots == ["pain_map"]
+    assert visual.pain_regions == ["left_knee", "right_shoulder"]
+    for lang in ("en","ar"):
+        _, points = pain_layout(tuple(visual.pain_regions),lang)
+        assert points[0][0] < 640 < points[1][0]
+        assert ImageChops.difference(pain_frame(visual.pain_regions,lang,0),
+                                     pain_frame(visual.pain_regions,lang,9)).getbbox()
+    scene["patient_fact_ids"] = ["f1"]
+    assert plan_scene(scene, facts).shots == ["card"]
+
+
 def test_numeric_speech_without_fixture_constants():
     assert spoken('7.09 mg/dL','en')=='7 point zero nine mg/dL'
     assert spoken('٤٫٣','ar')=='أربعة فاصلة ثلاثة'
@@ -56,7 +77,7 @@ def test_documented_condition_visuals_require_a_verified_fact(condition,focus,sh
                      'condition_id':condition}]}
     visual=plan_scene(scene,facts)
     assert visual.focus==focus
-    assert visual.shots==['body']
+    assert visual.shots==[shot]
     assert visual.animation_ids==[]
     assert not visual.illustrations_by_shot
     assert visual.animations==['highlight']
@@ -75,7 +96,7 @@ def test_laboratory_fact_never_establishes_a_condition_or_patient_damage():
                      'patient_fact_ids':['f7'],'anatomical_targets':[]}
     condition_visual=plan_scene(condition_scene,{'facts':[lab]})
     assert condition_visual.focus is None
-    assert condition_visual.shots==['body']
+    assert condition_visual.shots==['card']
     lab_scene={'scene_id':'lab','scene_type':'laboratory',
                'animation_instructions':'highlight_targets','patient_fact_ids':['f7'],
                'anatomical_targets':['myocardium'],'medical_evidence_ids':['lab.troponin']}
@@ -152,9 +173,25 @@ def test_offline_library_and_circulation_variants(monkeypatch):
             visual['variant']=library.variant_for(s)
             assert library.flow_for(visual)==process
             video.prepare_scene_assets({s['scene_id']:visual})
-            assert 'obstruction' not in visual['shots']
+            if s['scene_type']=='disease_mechanism':
+                assert visual['patient_specific_damage'] is False
+                assert 'medstory.vessel-obstruction' in visual['animation_ids']
             assert ImageChops.difference(library.process_frame(process,visual['variant'],.2),
                                         library.process_frame(process,visual['variant'],.7)).getbbox()
+
+def test_narration_segment_timestamps_drive_multi_shot_cuts():
+    from video import _audio_cut_points
+    cues=[
+        {'start':0,'end':48000,'text':'The pancreas makes insulin.'},
+        {'start':48000,'end':96000,'text':'Glucose moves through the bloodstream.'},
+        {'start':96000,'end':144000,'text':'Cells take up the glucose.'},
+    ]
+    cuts=_audio_cut_points(cues,['pancreas','glucose','cellular'],
+                           {'start_frame':0,'end_frame':144})
+
+    assert len(cuts)==2
+    assert cuts[0]<cuts[1]
+    assert cuts==pytest.approx([1/6,1/3])
 
 def test_single_result_without_reference_does_not_draw_scale():
     from video import lab_presentation

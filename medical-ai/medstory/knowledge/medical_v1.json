@@ -112,6 +112,33 @@
       "ar": "قد يؤدي انقطاع تدفق الدم عبر شريان تاجي إلى تقليل الأكسجين الواصل إلى عضلة القلب."
     },
     {
+      "id": "coronary_artery_disease.definition",
+      "url": "https://medlineplus.gov/coronaryarterydisease.html",
+      "publisher": "MedlinePlus",
+      "excerpt": "the blood vessels that carry blood and oxygen to your heart muscle",
+      "locator": "What is coronary artery disease?",
+      "en": "Coronary artery disease affects the vessels that carry blood and oxygen to the heart muscle.",
+      "ar": "يؤثر مرض الشريان التاجي في الأوعية التي تنقل الدم والأكسجين إلى عضلة القلب."
+    },
+    {
+      "id": "coronary_artery_disease.function",
+      "url": "https://medlineplus.gov/coronaryarterydisease.html",
+      "publisher": "MedlinePlus",
+      "excerpt": "coronary arteries, which are the blood vessels that carry blood and oxygen to your heart muscle",
+      "locator": "What is coronary artery disease?",
+      "en": "The coronary arteries carry blood and oxygen to the heart muscle.",
+      "ar": "تنقل الشرايين التاجية الدم والأكسجين إلى عضلة القلب."
+    },
+    {
+      "id": "coronary_artery_disease.mechanism",
+      "url": "https://medlineplus.gov/coronaryarterydisease.html",
+      "publisher": "MedlinePlus",
+      "excerpt": "plaque builds up inside your coronary arteries. As plaque grows, it narrows the arteries and reduces blood flow",
+      "locator": "What causes coronary artery disease?",
+      "en": "Plaque can build up inside coronary arteries, narrowing them and reducing blood flow to the heart muscle.",
+      "ar": "قد تتراكم اللويحات داخل الشرايين التاجية، فتضيّقها وتقلل تدفق الدم إلى عضلة القلب."
+    },
+    {
       "id": "lab.hba1c",
       "url": "https://medlineplus.gov/lab-tests/hemoglobin-a1c-hba1c-test/",
       "publisher": "MedlinePlus",

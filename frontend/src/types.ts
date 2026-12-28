@@ -57,6 +57,8 @@ export interface Review extends Report {
   facts: MedicalFact[]
   evidence: Record<string, Evidence>
   automatic_review?: { accepted: number; rejected: number; left_for_review: number }
+  exclusions?: Record<string,string>
+  source_method?: string
   source_reviewed: boolean
   summary: Bilingual | null
   pages: { page: number; text: string; method?: string; quality?: { warnings: string[] } }[]

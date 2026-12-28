@@ -137,5 +137,6 @@ def test_no_raw_fact_submission_or_empty_review(tmp_path):
 
 
 def test_evidence_sources_present():
-    assert len(index())==21
+    assert len(index())==24
+    assert all("coronary_artery_disease."+suffix in index() for suffix in ("definition","function","mechanism"))
     assert all(card.excerpt and card.locator and card.url.startswith("https://") for card in index().values())

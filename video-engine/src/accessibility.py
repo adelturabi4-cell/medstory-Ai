@@ -3,6 +3,7 @@ import io
 import wave
 import numpy as np
 from piper_tts import PiperVoice, SynthesisConfig
+from medstory.body_map import region_label
 from voice import ROOT, RATE, piper_audio, read_audio
 
 SHOTS = {
@@ -33,7 +34,12 @@ def describe(item, directory, lang):
     settings=SynthesisConfig(length_scale=1.06 if lang=='en' else .84,noise_scale=.48,noise_w_scale=.4)
     pieces=[]
     for scene in item['scenes']:
-        description=' '.join(SHOTS[shot][lang=='ar'] for shot in scene['shots'])
+        if 'pain_map' in scene['shots']:
+            names = [region_label(key,lang) for key in scene['visual_plan']['pain_regions']]
+            description = ('تشير العلامات إلى مواضع الألم المذكورة. ' + '، '.join(names)
+                           if lang=='ar' else 'Markers show reported pain. ' + ', '.join(names))
+        else:
+            description=' '.join(SHOTS[shot][lang=='ar'] for shot in scene['shots'])
         audio=read_audio(directory/scene['audio'])
         if len(audio)!=(scene['end_frame']-scene['start_frame'])*2000:
             raise ValueError('Invalid audio')

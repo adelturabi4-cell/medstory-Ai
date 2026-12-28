@@ -17,6 +17,7 @@ export type PainLocation = {
 
 type PainResult = {
   reportName: string
+  language?: string
   received: boolean
   painLocations: PainLocation[]
 }
@@ -140,6 +141,7 @@ function ReportMap({ id, reducedMotion }: { id?: string; reducedMotion: boolean 
   const [layer, setLayer] = useState<Layer>('all')
   const [selected, setSelected] = useState<string>()
   const locations = result?.painLocations ?? []
+  const ar = result?.language === "Arabic"
   const show = (location: PainLocation) => {
     const [, y, z] = location.point
     setSelected(location.region)
@@ -181,9 +183,9 @@ function ReportMap({ id, reducedMotion }: { id?: string; reducedMotion: boolean 
     return { ...current, zoom, center: zoom <= 1 ? 0 : current.center }
   })
 
-  return <main className="experience map-experience">
+  return <main className="experience map-experience" dir={ar ? "rtl" : undefined}>
     <header className="experience-header">
-      <div><h1>Health map</h1>{result && <p>{result.reportName}</p>}</div>
+      <div><h1>{ar ? "خريطة الجسم" : "Health map"}</h1>{result && <p>{result.reportName}</p>}</div>
       {id && <NavLink className="experience-link" to={`/review/${id}`} state={{ factId: state?.factId }}><ArrowLeft />Review report</NavLink>}
     </header>
     <section className="map-workspace" aria-label="Report pain map">
@@ -215,9 +217,9 @@ function ReportMap({ id, reducedMotion }: { id?: string; reducedMotion: boolean 
         </div> : !result ? <p role="status">Loading pain locations…</p> : !result.received ? <div className="pain-list">
           <h2>Waiting for AI results</h2>
           <button className="experience-link" onClick={refresh}>Check again</button>
-        </div> : !locations.length ? <p role="status">No pain locations in this report.</p> : <div className="pain-list">
-          <h2>Reported pain</h2>
-          {locations.map(location => <button key={location.region} aria-pressed={selected === location.region}
+        </div> : !locations.length ? <p role="status">{ar ? "لم يُحدّد موضع للألم في التقرير." : "No pain locations in this report."}</p> : <div className="pain-list">
+          <h2>{ar ? "مواضع الألم المذكورة" : "Reported pain"}</h2>
+          {locations.map(location => <button key={location.region} dir="auto" aria-pressed={selected === location.region}
             onClick={() => show(location)}>{location.label}</button>)}
         </div>}
         {id && <NavLink className="experience-link" to="/map">Choose another report</NavLink>}

@@ -92,6 +92,7 @@ class ClinicalObservation(TypedDict):
     symptom: Mention
     assertion: str
     location: Mention | None
+    additional_locations: NotRequired[list[Mention]]
     duration: Mention | None
     severity: Mention | None
     pain_score: Mention | None

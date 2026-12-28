@@ -6,7 +6,8 @@ from PIL import Image,ImageChops,ImageDraw,ImageFilter,ImageFont,ImageOps,ImageS
 import arabic_reshaper
 from bidi.algorithm import get_display
 import imageio_ffmpeg
-from scene_planner import plan_scene
+from scene_planner import animation_registry_audit,plan_scene
+from medstory.body_map import MAPPING, region_label
 from medical_asset_registry import asset_by_id, extract_group_meshes, load_groups
 import physiology
 import visual_library as library
@@ -83,6 +84,10 @@ def banner(s,shot,lang,count,fictional,number=1):
     d.text((42,65),rtl(case_label,lang),font=font(17,True),fill=AQUA,anchor='lm')
     d.line((209,19,209,73),fill='#29606B',width=2)
     title=s['title'][lang]
+    if shot=='pain_map':
+        title='مواضع الألم المذكورة' if ar else 'Reported pain locations'
+    elif s['scene_type'] in ('organ_function','disease_mechanism','lab_education','documented_condition') and shot!='card':
+        title+= '  ·  رسم توضيحي عام' if ar else '  ·  General illustration'
     put(d,(1228 if ar else 248,46),title,lang,32,True,maxw=690)
     d.text((250 if ar else 1226,46),f'{number:02d}  /  {count:02d}',font=font(23,True),fill=MUTED,anchor='lm' if ar else 'rm')
     return img
@@ -117,7 +122,7 @@ def card(s,shot,lang):
         rng=lab[2] if len(lab)>2 else ('غير مذكور' if ar else 'Not provided')
         put(d,(x,350),rng,"en" if len(lab)>2 else lang,30,True,WHITE,anchor="rm" if ar else "lm",maxw=376)
     else:
-        if kind in ('organ_function','disease_mechanism'):
+        if kind in ('organ_function','disease_mechanism','lab_education'):
             main=labels(shot,lang)
             put(d,(x,175),'شرح عام' if ar else 'General education',lang,23,False,AQUA,maxw=376)
         elif kind in ('date','documented_condition','follow_up'):
@@ -362,7 +367,7 @@ def rendered_image_is_visible(path):
 def validate_motion_frames(frames,shot):
     if len(frames)<72:
         raise RuntimeError(f'{shot} animation has only {len(frames)} frames; expected at least 72')
-    samples=[Image.open(frames[index]).convert('RGB') for index in (0,len(frames)//2,-1)]
+    samples=[frames[index] for index in (0,len(frames)//2,-1)]
     if any(ImageChops.difference(samples[0],sample).getbbox() is None for sample in samples[1:]):
         raise RuntimeError(f'{shot} animation has no visible frame-to-frame change')
 @lru_cache(None)
@@ -422,7 +427,9 @@ def prepare_scene_assets(visuals):
             elif shot in library.ORGANS:
                 library.organ_image(shot,variant)
                 if shot=='heart' and 'medstory.heartbeat' in visual['animation_ids']:
-                    motion('heart')
+                    validate_motion_frames(motion('heart'),shot)
+                elif shot=='kidneys' and motion(shot):
+                    validate_motion_frames(motion(shot),shot)
             elif shot in ('cellular','filtration'):
                 library.footage(shot,variant)
             elif shot=='blood' and library.flow_for(visual):
@@ -436,7 +443,7 @@ def prepare_scene_assets(visuals):
                 path=asset_render_path(visual['assets_by_shot'][shot])
                 if path.exists():
                     library.still(path)
-            elif shot not in ('laboratory','card','coronary'):
+            elif shot not in ('laboratory','card','coronary','pain_map'):
                 still(shot)
 
 def label(draw,xy,text,lang,color=WHITE):
@@ -501,7 +508,12 @@ def educational_view(shot,t,frame,lang,visual):
             draw.rounded_rectangle((x-108,19,x+108,67),radius=14,fill=BG)
             label(draw,(x,43),text,lang,color)
         return image
-    base=library.body_image(context_targets(visual)) if shot=='body' else library.organ_image(shot,variant)
+    procedural_shots={item['shot'] for item in visual.get('procedural_animation_assets',[])}
+    if shot=='kidneys' and shot in procedural_shots and motion(shot):
+        frames=motion(shot)
+        base=frames[frame%len(frames)]
+    else:
+        base=library.body_image(context_targets(visual)) if shot=='body' else library.organ_image(shot,variant)
     if shot=='body':
         zoom=1+2.35*physiology.smooth((t-.29)/.63)
         width,height=W/zoom,720/zoom
@@ -545,11 +557,13 @@ def educational_view(shot,t,frame,lang,visual):
     canvas=Image.new('RGB',(W,515),BG)
     canvas.paste(image,(183,0))
     draw=ImageDraw.Draw(canvas)
-    if shot=='pancreas':
+    if shot=='pancreas' and not variant:
         label(draw,(174,87),'رأس البنكرياس' if ar else 'Head',lang,GOLD)
         draw.line((225,112,338,201),fill=GOLD,width=2)
         label(draw,(1119,245),'ذيل البنكرياس' if ar else 'Tail',lang,GOLD)
         draw.line((1075,219,986,109),fill=GOLD,width=2)
+    elif shot=='pancreas':
+        label(draw,(185,92),labels(shot,lang),lang,GOLD)
     elif shot=='kidneys':
         label(draw,(134,154),'الكلية اليمنى' if ar else 'Right kidney',lang)
         label(draw,(1146,154),'الكلية اليسرى' if ar else 'Left kidney',lang)
@@ -608,28 +622,80 @@ def view(shot,t,frame,focus=None,asset_id=None,lang='en',visual=None):
     if shot=='kidneys':dy*=.55
     return base.resize((830,467),Image.Resampling.BILINEAR,box=(dx,dy,w-dx,h-dy))
 
+@lru_cache(maxsize=16)
+def pain_layout(regions,lang):
+    """Reuse the cached body outline, with separate anterior and posterior views."""
+    picture=Image.new("RGB",(W,515),BG)
+    draw=ImageDraw.Draw(picture)
+    ar=lang=="ar"
+    views={back:[key for key in regions if (MAPPING["anchors"][key][2]<0)==back]
+           for back in (False,True)}
+    views={k:v for k,v in views.items() if v}
+    source=library.body_image([])
+    mask=ImageChops.difference(source,Image.new("RGB",source.size,BG)).convert("L")
+    mask=mask.point(lambda x: 255 if x>10 else 0).resize((800,450),Image.Resampling.LANCZOS)
+    markers=[]
+    for i,(back,keys) in enumerate(views.items()):
+        width=W//len(views)
+        left=i*width
+        center=left+width//2
+        title=("من الخلف" if back else "من الأمام") if ar else ("Back view" if back else "Front view")
+        put(draw,(center,25),title,lang,22,True,AQUA,anchor="mm")
+        picture.paste("#357384",(center-400,47,center+400,497),mask)
+        if not back:
+            picture.paste(source.resize((800,450),Image.Resampling.LANCZOS),(center-400,47),mask)
+        for side in (-1,1):
+            points=[]
+            for key in keys:
+                x,y,_=MAPPING["anchors"][key]
+                x=x*(-1 if back else 1)
+                if (1 if x>0 else -1)!=side:
+                    continue
+                points.append((round(494-y*256),round(center+x*342),key))
+            points.sort()
+            step=min(47,428/max(1,len(points)))
+            last=32
+            for j,(y,x,key) in enumerate(points):
+                label_y=round(min(max(y,last+step),488-(len(points)-1-j)*step))
+                last=label_y
+                end=center+side*round(width*.23)
+                draw.line((x,y,end-side*20,label_y,end,label_y),fill=MUTED,width=2)
+                put(draw,(end+side*10,label_y),region_label(key,lang),lang,26,True,WHITE,
+                    anchor="lm" if side>0 else "rm",maxw=width*.25)
+                markers.append((x,y))
+    return picture,markers
+
+
+def pain_frame(regions,lang,frame):
+    base,markers=pain_layout(tuple(regions),lang)
+    picture=base.copy()
+    draw=ImageDraw.Draw(picture)
+    radius=round(16+5*math.sin(frame*math.pi/18))
+    for x,y in markers:
+        draw.ellipse((x-radius,y-radius,x+radius,y+radius),outline=GOLD,width=3)
+        draw.ellipse((x-9,y-9,x+9,y+9),fill="#F55036",outline=WHITE,width=2)
+    return picture
+
+
 def compose(s,lang,scene_frame,total,cue,headers,cards,subs,pivot=None,visual=None,active=None):
     visual=visual or plan_scene(s).model_dump()
     shots=visual['shots']
     if not shots:raise ValueError('Unsupported scene: '+s['scene_id'])
     t=scene_frame/max(1,total-1)
-    if shots==['pancreas','illustration','glucose']:
-        pivot=pivot or .37
-        starts=(0,pivot*.72,pivot,1)
-        ix=0 if t<starts[1] else 1 if t<pivot else 2
-        phase=(t-starts[ix])/(starts[ix+1]-starts[ix])
-        previous=shots[ix-1] if ix else None
-        following=None
-    elif len(shots)==2:
-        pivot=pivot or (.47 if s['scene_type']=='organ_function' else .39)
-        ix=int(t>=pivot)
-        phase=(t-pivot)/(1-pivot) if ix else t/pivot
+    if len(shots)==2:
+        cuts = pivot if isinstance(pivot,(list,tuple)) and len(pivot)==1 else None
+        cut = cuts[0] if cuts else (.47 if s['scene_type']=='organ_function' else .39)
+        ix=int(t>=cut)
+        phase=(t-cut)/(1-cut) if ix else t/cut
         previous=shots[0] if ix else None
         following=shots[1] if not ix else None
     elif len(shots)>2:
-        position=t*len(shots)
-        ix=min(int(position),len(shots)-1)
-        phase=min(1,position-ix)
+        cuts = list(pivot) if isinstance(pivot,(list,tuple)) and len(pivot)==len(shots)-1 else [
+            index/len(shots) for index in range(1,len(shots))
+        ]
+        edges=[0.0,*cuts,1.0]
+        ix=next((index for index in range(len(shots)) if t<edges[index+1]),len(shots)-1)
+        phase=min(1,max(0,(t-edges[ix])/(edges[ix+1]-edges[ix])))
         previous=shots[ix-1] if ix>0 and phase<.12 else None
         following=shots[ix+1] if ix<len(shots)-1 and phase>.88 else None
     else:
@@ -640,6 +706,10 @@ def compose(s,lang,scene_frame,total,cue,headers,cards,subs,pivot=None,visual=No
     def is_educational(name):
         return name in ('pancreas','kidneys','cellular','filtration','glucose','illustration','brain','heart','coronary') or (name=='blood' and library.flow_for(visual)) or (
             name=='body' and context_targets(visual))
+    if shot=='pain_map':
+        im.paste(pain_frame(visual['pain_regions'],lang,scene_frame),(0,95))
+        if cue:im.paste(subs[cue],(0,610))
+        return im
     if is_educational(shot) or shot=='laboratory':
         def picture_for(name,progress):
             if name=='coronary':return coronary_chart(lang)
@@ -668,9 +738,15 @@ def compose(s,lang,scene_frame,total,cue,headers,cards,subs,pivot=None,visual=No
         picture=Image.new('RGB',(830,467),BG)
         d=ImageDraw.Draw(picture)
         caption=s['on_screen_text'][lang]
-        lines=wrap(caption,lang,39,700)
+        if s['scene_type']=='symptom':
+            caption=s['narration_'+lang]
+        size=39
+        lines=wrap(caption,lang,size,700)
+        while len(lines)>5 and size>20:
+            size-=1
+            lines=wrap(caption,lang,size,700)
         for i,line in enumerate(lines):
-            put(d,(415,222+(i-(len(lines)-1)/2)*48),line,lang,39,True,WHITE,anchor='mm',maxw=720)
+            put(d,(415,210+(i-(len(lines)-1)/2)*(size+9)),line,lang,size,True,WHITE,anchor='mm',maxw=720)
         d.rectangle((65,355,65+int(700*t),358),fill=AQUA)
     else:
         selected=visual.get('assets_by_shot',{}).get(shot)
@@ -712,13 +788,116 @@ def encoder_options():
         except subprocess.TimeoutExpired:
             continue
 
+SHOT_CUE_TERMS = {
+    'heart': ('heart muscle','myocardium','heart','عضلة القلب','القلب'),
+    'coronary': ('coronary artery','coronary arteries','coronary','الشريان التاجي','الشرايين التاجية'),
+    'blood': ('blood flow','bloodstream','circulation','blood','oxygen','تدفق الدم','الدورة الدموية','الدم','الأكسجين'),
+    'obstruction': ('plaque','narrowing','narrowed','blockage','blocked','obstruction','اللويحات','اللويحة','تضيق','انسداد'),
+    'brain': ('brain cells','brain','cerebral','خلايا الدماغ','الدماغ','الدماغية'),
+    'pancreas': ('pancreatic islets','pancreas','البنكرياس','جزر لانغرهانس'),
+    'glucose': ('blood sugar','blood glucose','glucose','sugar','الجلوكوز','الغلوكوز','سكر الدم','السكر'),
+    'cellular': ('cellular','cells','cell','uptake','transporter','receptor','الخلايا','الخلية','الناقل','المستقبل'),
+    'kidneys': ('kidneys','kidney','nephrons','nephron','الكليتين','الكلى','الكلية','النفرون'),
+    'filtration': ('filtration','filtering','filter','glomerulus','waste','ترشيح','تصفية','الكبيبة','الفضلات'),
+    'lungs': ('lungs','lung','breathing','alveoli','الرئتين','الرئة','التنفس','الحويصلات الهوائية'),
+    'liver': ('liver','hepatic','الكبد'),
+}
+
+
+def _term_matches(text,term):
+    if term.isascii():
+        return list(re.finditer(r'(?<!\w)'+re.escape(term)+r'(?!\w)',text,re.I))
+    return list(re.finditer(re.escape(term),text,re.I))
+
+
+def _ordered_shots(scene,shots,lang):
+    text=scene.get('narration_'+lang,'').casefold()
+    if not text or len(shots)<2:
+        return shots
+    positions={}
+    for shot in shots:
+        terms=SHOT_CUE_TERMS.get(shot,())
+        hits=[match.start() for term in terms for match in _term_matches(text,term.casefold())]
+        if hits:
+            positions[shot]=min(hits)
+    if len(positions)<2 or len(positions)!=len(shots):
+        return shots
+    original={shot:index for index,shot in enumerate(shots)}
+    return sorted(shots,key=lambda shot:(positions.get(shot,len(text)+original[shot]),original[shot]))
+
+
+def _audio_cut_points(cues,shots,timing):
+    if len(shots)<2:
+        return []
+    anchors=[]
+    after=-1.0
+    for shot in shots:
+        terms=SHOT_CUE_TERMS.get(shot,())
+        candidates=[]
+        for cue in cues:
+            text=cue['text'].casefold()
+            if any(_term_matches(text,term.casefold()) for term in terms):
+                tick=cue['start']
+                if tick>after:
+                    candidates.append((tick,0))
+        if not candidates:
+            return [index/len(shots) for index in range(1,len(shots))]
+        tick,_=min(candidates)
+        anchors.append(tick/2000)
+        after=tick
+    start=timing['start_frame']
+    duration=max(1,timing['end_frame']-start)
+    cuts=[]
+    for next_anchor in anchors[1:]:
+        relative=next_anchor-start
+        cuts.append(max(.08,min(.92,relative/duration)))
+    return [max(cuts[index-1]+.04,cut) if index else cut
+            for index,cut in enumerate(cuts)]
+
+
+def _visual_repetition_report(scenes,visuals):
+    educational=[scene for scene in scenes
+                 if scene['scene_type'] in ('organ_function','disease_mechanism','lab_education')]
+    generic=[scene['scene_id'] for scene in educational
+             if visuals[scene['scene_id']]['shots'] in (['body'],['card'])
+             or visuals[scene['scene_id']]['fallback_used']]
+    fingerprints={}
+    for scene in educational:
+        visual=visuals[scene['scene_id']]
+        key=(tuple(visual['shots']),tuple(visual['anatomical_targets']),
+             tuple(visual['animation_ids']),tuple(visual['asset_ids']))
+        fingerprints.setdefault(key,[]).append(scene['scene_id'])
+    duplicates=[ids for ids in fingerprints.values() if len(ids)>2]
+    ratio=len(generic)/max(1,len(educational))
+    warnings=[]
+    if ratio>.5:
+        warnings.append("More than half of educational scenes use a card/body fallback.")
+    if duplicates:
+        warnings.append("The same anatomy and animation combination repeats across multiple educational scenes.")
+    return {
+        "educational_scene_count":len(educational),
+        "generic_fallback_scene_ids":generic,
+        "generic_fallback_ratio":round(ratio,3),
+        "repeated_educational_visual_groups":duplicates,
+        "excessive_repetition":bool(warnings),
+        "warnings":warnings,
+    }
+
+
 def make(lang,only_preview=False,*,plan=None,out=OUT,fictional=True,verified_facts=None,progress=None):
     overall_start=time.monotonic()
     phase_start=overall_start
     meta=json.loads((out/f'timing-{lang}.json').read_text('utf8'))
     cues=meta['cues']
     scenes=(plan or PLAN)['scenes']
-    visuals={s['scene_id']:plan_scene(s,verified_facts).model_dump() for s in scenes}
+    visuals={}
+    for scene in scenes:
+        visual=plan_scene(scene,verified_facts).model_dump()
+        visual['shots']=_ordered_shots(scene,visual['shots'],lang)
+        visuals[scene['scene_id']]=visual
+    visual_quality=_visual_repetition_report(scenes,visuals)
+    if visual_quality['warnings']:
+        print('VISUAL_QUALITY_WARNING',json.dumps(visual_quality,ensure_ascii=False),flush=True)
     planning_seconds=time.monotonic()-phase_start
     phase_start=time.monotonic()
     for s in scenes:
@@ -763,17 +942,8 @@ def make(lang,only_preview=False,*,plan=None,out=OUT,fictional=True,verified_fac
                 visual['summary_measurements']=summary
                 # Reserve the final spoken wrap-up for a combined view.
                 visual['summary_frame']=max(timing['start_frame'],timing['end_frame']-min(192,max(48,round(timing['duration_seconds']*5))))
-        if len(shots)<2:continue
-        phrase=next((c for c in scene_cues if c['text'].startswith(('Insulin helps','When insulin','When kidney','عندما تقل'))),None)
-        if shots==['kidneys','filtration']:
-            phrase=next((c for c in scene_cues if c['text'].startswith(('Blood is filtered','يُرشح الدم'))),phrase)
-        if shots==['pancreas','illustration','glucose']:
-            phrase=next((c for c in scene_cues if c['text'].startswith(('Insulin acts','ويعمل الإنسولين'))),phrase)
-            if phrase:
-                pivots[s['scene_id']]=(phrase['start']/2000-timing['start_frame'])/(timing['end_frame']-timing['start_frame'])
-                continue
-        if phrase:
-            pivots[s['scene_id']]=max(.15,min(.8,(phrase['start']/2000-timing['start_frame'])/(timing['end_frame']-timing['start_frame'])))
+        if len(shots)>1:
+            pivots[s['scene_id']]=_audio_cut_points(scene_cues,shots,timing)
     if only_preview:
         for s,timing in zip(scenes,meta['scenes'],strict=True):
             n=timing['end_frame']-timing['start_frame']
@@ -789,7 +959,13 @@ def make(lang,only_preview=False,*,plan=None,out=OUT,fictional=True,verified_fac
     pipe_write_seconds=0.0
     scene_profiles=[]
     path=out/f'MedStory-{lang.upper()}.mp4'
-    selected_assets=sorted({asset_id for visual in visuals.values() for asset_id in visual['asset_ids']})
+    selected_assets=sorted({
+        asset_id for visual in visuals.values()
+        for asset_id in [
+            *visual['asset_ids'],
+            *(item['asset_id'] for item in visual['procedural_animation_assets']),
+        ]
+    })
     attribution_text='; '.join(sorted({
         record.attribution for asset_id in selected_assets
         if (record:=asset_by_id(asset_id)) is not None and record.attribution
@@ -813,7 +989,9 @@ def make(lang,only_preview=False,*,plan=None,out=OUT,fictional=True,verified_fac
             scene_write=0.0
             timing['shots']=visual['shots']
             timing['visual_plan']=visual
-            timing['cut_frame']=round(timing['start_frame']+n*pivots.get(s['scene_id'],.47)) if len(visual['shots'])>=2 else None
+            cuts=pivots.get(s['scene_id'],[])
+            timing['cut_frames']=[round(timing['start_frame']+n*cut) for cut in cuts]
+            timing['cut_frame']=timing['cut_frames'][0] if timing['cut_frames'] else None
             for at in range(n):
                 compose_start=time.monotonic()
                 cue=current(timing['start_frame']+at)
@@ -868,7 +1046,51 @@ def make(lang,only_preview=False,*,plan=None,out=OUT,fictional=True,verified_fac
         'frame_size_bytes':W*H*3,
         'scenes':scene_profiles,
     }
-    (out/f'render-{lang}.json').write_text(json.dumps(dict(seconds=profile['render_wall_seconds'],profile=profile,fps=FPS,frames=meta['frames'],video=path.name,encoder=encoder,selected_asset_ids=selected_assets,scenes=meta['scenes']),indent=2),'utf8')
+    narration_segments=[{
+        "scene_id":cue["scene_id"],
+        "text":cue["text"],
+        "start_sample":cue["start"],
+        "end_sample":cue["end"],
+        "start_seconds":round(cue["start"]/meta["rate"],3),
+        "end_seconds":round(cue["end"]/meta["rate"],3),
+        "source_fact_ids":next(
+            (scene.get("patient_fact_ids",[]) for scene in scenes
+             if scene["scene_id"]==cue["scene_id"]),[]
+        ),
+    } for cue in cues]
+    selected_targets=sorted({
+        target for visual in visuals.values() for target in visual["anatomical_targets"]
+    })
+    selected_organs=sorted({
+        visual["focus"] for visual in visuals.values() if visual["focus"]
+    })
+    selected_concepts=sorted({
+        evidence_id for visual in visuals.values() for evidence_id in visual["medical_evidence_ids"]
+    })
+    selected_animations=sorted({
+        animation_id for visual in visuals.values()
+        for animation_id in [
+            *visual["animation_ids"],
+            *(item["asset_id"] for item in visual["procedural_animation_assets"]),
+        ]
+    })
+    (out/f'render-{lang}.json').write_text(json.dumps(dict(
+        seconds=profile['render_wall_seconds'],profile=profile,fps=FPS,frames=meta['frames'],
+        video=path.name,encoder=encoder,selected_asset_ids=selected_assets,
+        selected_organs=selected_organs,selected_anatomical_targets=selected_targets,
+        medical_concepts=selected_concepts,
+        selected_animation_assets=selected_animations,
+        generic_fallback_usage={
+            "scene_ids":[scene["scene_id"] for scene in scenes
+                         if visuals[scene["scene_id"]]["fallback_used"]],
+            "reasons":{scene["scene_id"]:visuals[scene["scene_id"]]["fallback_reason"]
+                       for scene in scenes if visuals[scene["scene_id"]]["fallback_used"]},
+        },
+        visual_quality=visual_quality,
+        animation_registry_audit=animation_registry_audit(),
+        narration_segments=narration_segments,
+        scenes=meta['scenes']
+    ),indent=2,ensure_ascii=False),'utf8')
 
 if __name__=='__main__':
     for lang in ('en','ar'):make(lang,'preview' in sys.argv)

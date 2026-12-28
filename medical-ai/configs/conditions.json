@@ -19,6 +19,16 @@
     },
     "reference": "https://medlineplus.gov/heartattack.html"
   },
+  "coronary_artery_disease": {
+    "name": {"en": "Coronary artery disease", "ar": "مرض الشريان التاجي"},
+    "aliases": ["CAD", "coronary heart disease", "مرض الشرايين التاجية", "مرض الشريان التاجي"],
+    "anatomy": {"system": "cardiovascular", "region": "heart"},
+    "definition": {
+      "en": "This condition affects the arteries that supply blood to the heart muscle.",
+      "ar": "تؤثر هذه الحالة في الشرايين التي تمد عضلة القلب بالدم."
+    },
+    "reference": "https://medlineplus.gov/coronaryarterydisease.html"
+  },
   "ckd": {
     "name": {"en": "Chronic kidney disease", "ar": "مرض الكلى المزمن"},
     "aliases": ["CKD", "chronic renal disease", "المرض الكلوي المزمن", "القصور الكلوي المزمن", "مرض كلوي مزمن", "داء الكلى المزمن"],

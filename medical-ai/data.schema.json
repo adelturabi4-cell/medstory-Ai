@@ -133,6 +133,7 @@
           "enum": [
             "ischemic_stroke",
             "myocardial_infarction",
+            "coronary_artery_disease",
             "ckd",
             "t2d",
             null

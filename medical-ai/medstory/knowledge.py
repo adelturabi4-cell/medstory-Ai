@@ -9,7 +9,7 @@ from urllib.parse import urlsplit
 from .schema import Strict
 
 PATH = Path(__file__).with_name("knowledge")/"medical_v1.json"
-DIGEST = "651549376ce41e60d4e9cd51223afa9f332438d743ac0e4a6f49c94a052d7e17"
+DIGEST = "0b1c688bb1047a025ae6f7d2e044ada7884ed0e6b78475638b1c49cf5f315a38"
 HOSTS = {"www.niddk.nih.gov","www.nhlbi.nih.gov","www.cdc.gov","medlineplus.gov"}
 
 

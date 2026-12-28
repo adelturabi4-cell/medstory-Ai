@@ -19,7 +19,8 @@ from .evidence import baseline, condition_mentions
 from .conditions import CATALOG, observations
 from .clinical import structured
 from .completeness import assess, quality
-from .gateway import Gateway, Decision, Review, VerifiedFacts, ScriptRequest, VerifiedScript, SourceReview
+from .gateway import (Gateway, Decision, Review, VerifiedFacts, ScriptRequest, VerifiedScript,
+                     SourceReview, AutomatedSourceValidation)
 from .storytelling import story
 from .planning import PlanningRequest, PlanningError, Understanding, VideoPlan, understand, anchored_plan
 from .explanations import ExplanationRequest, ExplanationResult, generate as explain_scenes, guarded_generate
@@ -238,7 +239,7 @@ def create_app(run=None, device=None, experimental=None):
             raise HTTPException(422,"Written symptoms exceed 5,000 characters")
         page=Source(source_id=req.source_id,source_kind="patient",page=1,text=req.text)
         report=reprocess_source({"source_id":req.source_id},[page],req.mode)
-        token=gateway.start(report,hashlib.sha256(req.text.encode("utf8")).hexdigest(),req.mode)
+        token=gateway.start(report,hashlib.sha256(req.text.encode("utf8")).hexdigest(),req.mode,submitted_text=True)
         return success("fact_review",**gateway.review(token).model_dump())
 
     @api.post("/v1/fact-reviews/{review_id}/source-review",response_model=Result[Review],
@@ -246,6 +247,16 @@ def create_app(run=None, device=None, experimental=None):
     def review_source(review_id:str,req:SourceReview):
         """Attest that every page was checked against the original. Edits reset fact decisions."""
         return success("fact_review",**gateway.source_review(review_id,req,reprocess_source).model_dump())
+
+    @api.post("/v1/fact-reviews/{review_id}/automatic-source-validation",response_model=Result[Review],
+              responses={409:{"model":Result}})
+    def automatic_source_validation(review_id:str,req:AutomatedSourceValidation):
+        """Validate clean native PDF text or an unchanged written statement."""
+        return success("fact_review",**gateway.automated_source_validation(review_id,req).model_dump())
+
+    @api.post("/v1/fact-reviews/{review_id}/automatic-review",response_model=Result[Review])
+    def automatic_review(review_id:str,req:AutomatedSourceValidation):
+        return success("fact_review",**gateway.automatic_review(review_id,req).model_dump())
 
     @api.post("/v1/fact-reviews/{review_id}/publication",response_model=Result[VideoPlan],
               responses={409:{"model":Result}})

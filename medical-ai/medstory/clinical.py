@@ -4,7 +4,7 @@ from .evidence import (BODY, SITE, SYMPTOM, GRADE, DURATION, RULES, pattern, men
                        condition_mentions, NEG, UNCERTAIN, PAIN, negation_only)
 from .laboratory import laboratory
 from .conditions import observations
-from .body_map import ALIASES
+from .body_map import ALIASES, lookup, PAINFUL
 
 ASSERTIONS = ("documented","negated","uncertain","historical","family_history","unknown")
 HEADINGS = {
@@ -185,7 +185,14 @@ def relations(text,items,page):
                 if spread:
                     parts = [m for m in parts if m["label"]!="location" or not
                              (spread["start"]<=m["start"] and m["end"]<=spread["end"])]
-                ambiguous = any(sum(m["label"]==k for m in parts)>1 for k in ("location","duration","spread"))
+                sites = [m for m in parts if m["label"]=="location"]
+                multiple = len(sites)>1 and PAINFUL.fullmatch(s["text"]) and all(
+                    m["start"]>=s["end"] and m["assertion"]=="documented" and lookup(m["text"])
+                    for m in sites) and all(
+                    re.fullmatch(r"\s*(?:,|،|and|و)\s*(?:(?:in|on|at|the|my|في)\s+)*",
+                        text[a["end"]:b["start"]], re.I) for a,b in zip(sites,sites[1:]))
+                ambiguous = (len(sites)>1 and not multiple) or any(
+                    sum(m["label"]==k for m in parts)>1 for k in ("duration","spread"))
                 if len(symptoms)>1 and any(m["label"]=="duration" for m in parts) and sum(
                         m["label"]=="duration" for m in entities)<len(symptoms):
                     ambiguous = True
@@ -199,7 +206,9 @@ def relations(text,items,page):
                        m["label"] in ("duration","pain_severity","location") for m in entities
                        if symptoms[i-1]["end"]<=m["start"]<left):
                     ambiguous = True
-                result.append(dict(page=page,symptom=s,assertion=s["assertion"],location=get("location"),
+                result.append(dict(page=page,symptom=s,assertion=s["assertion"],
+                                   location=sites[0] if multiple else get("location"),
+                                   additional_locations=sites[1:] if multiple else [],
                                    duration=get("duration"),severity=get("pain_severity",False),
                                    pain_score=get("pain_severity",True),spread=get("spread"),
                                    review_required=ambiguous or s["assertion"]=="unknown"))

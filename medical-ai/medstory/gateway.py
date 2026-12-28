@@ -3,6 +3,7 @@ from collections import defaultdict
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
 import re
+import hashlib
 import secrets
 from threading import Lock
 from time import monotonic
@@ -114,11 +115,16 @@ class SourceReview(Strict):
     pages: list[ReviewedPage] = Field(min_length=1,max_length=20)
 
 
+class AutomatedSourceValidation(Strict):
+    revision: int = Field(ge=0)
+
+
 class SourceAudit(Strict):
     revision: int
     before: Report
     decisions: list[AuditEntry]
     pages: list[ReviewedPage]
+    validation_method: Literal["manual_visual", "automated_pdf_text_integrity", "submitted_text_integrity"] = "manual_visual"
 
 
 class Review(Strict):
@@ -128,6 +134,7 @@ class Review(Strict):
     report: Report
     candidates: list[Candidate]
     history: list[AuditEntry]
+    automatic: dict[str, str | None] = Field(default_factory=dict)
     source_reviewed: bool = False
     source_history: list[SourceAudit] = Field(default_factory=list)
 
@@ -248,8 +255,9 @@ def candidates_for(report,checksum):
             if observation["review_required"] or observation["assertion"]!="documented":
                 continue
             parent = anchor(observation["symptom"])
-            for role in ASSOCIATIONS:
-                item = observation[role]
+            associations = [(role,observation[role]) for role in ASSOCIATIONS]
+            associations.extend(("location",item) for item in observation.get("additional_locations",[]))
+            for role,item in associations:
                 if item and item["assertion"]=="documented":
                     parents[anchor(item)].add(parent)
                     if role=="location":
@@ -283,6 +291,8 @@ class Session:
     checksum: str = ""
     mode: str = "experimental"
     source_history: list = field(default_factory=list)
+    submitted_text: bool = False
+    automatic: dict = field(default_factory=dict)
 
     def decide(self,decision):
         if decision.revision!=self.revision:
@@ -346,9 +356,9 @@ class Gateway:
             if self.sessions[token].touched<cutoff:
                 del self.sessions[token]
 
-    def start(self,report,checksum,mode="experimental"):
+    def start(self,report,checksum,mode="experimental",*,submitted_text=False):
         token = secrets.token_hex(24)
-        session = Session(report,candidates_for(report,checksum),checksum=checksum,mode=mode)
+        session = Session(report,candidates_for(report,checksum),checksum=checksum,mode=mode,submitted_text=submitted_text)
         with self.lock:
             self.prune()
             if len(self.sessions)>=32:
@@ -369,11 +379,12 @@ class Gateway:
             session = self.get(token)
             if decision:
                 session.decide(decision)
+                session.automatic.pop(decision.fact_id, None)
             return Review(review_id=token,revision=session.revision,report=session.report,
                           candidates=list(session.facts.values()),history=list(session.history),
-                          source_reviewed=bool(session.source_history),source_history=session.source_history)
+                          automatic=session.automatic.copy(),source_reviewed=bool(session.source_history),source_history=session.source_history)
 
-    def source_review(self,token,request,reprocess):
+    def source_review(self,token,request,reprocess,validation_method="manual_visual"):
         """Source review never accepts a fact. A new transcription invalidates old decisions."""
         with self.lock:
             session = self.get(token)
@@ -401,12 +412,53 @@ class Gateway:
                 updated=reprocess(session.report,request.pages,session.mode)
                 facts=candidates_for(updated,session.checksum)
             session.source_history.append(SourceAudit(revision=session.revision,before=session.report,
-                                                       decisions=list(session.history),pages=request.pages))
+                decisions=list(session.history),pages=request.pages,validation_method=validation_method))
             session.report=updated
             session.facts=facts
             if changed:
                 session.history=[]
+                session.automatic.clear()
             session.revision+=1
+        return self.review(token)
+
+    def automated_source_validation(self,token,request):
+        """Check native PDF integrity or the exact text submitted as a written statement."""
+        with self.lock:
+            session=self.get(token)
+            if request.revision!=session.revision:
+                raise HTTPException(409,"Stale source validation")
+            pages=session.report["pages"]
+            if session.source_history:
+                invalid("Source already reviewed")
+            written = session.submitted_text and len(pages)==1 and pages[0]["method"]=="transcription"
+            if written:
+                if hashlib.sha256(pages[0]["text"].encode("utf8")).hexdigest()!=session.checksum:
+                    invalid("Written source mismatch")
+            elif not pages or any(page.get("method")!="pdf_text" for page in pages):
+                invalid("Automatic source validation requires native PDF text on every page")
+            if any(not page.get("text","").strip()
+                   or page.get("quality",{}).get("warnings")
+                   or page.get("quality",{}).get("requires_source_review")
+                   for page in pages):
+                invalid("The extracted text is not complete enough for automatic source validation")
+            # Candidate offsets and quotes are checked against this immutable extraction
+            # when the fact review is created. This checks integrity, not clinical accuracy.
+            request_pages=[ReviewedPage(page=page["page"],text=page["text"]) for page in pages]
+        review_request=SourceReview(
+            revision=request.revision,source_checked=True,complete=True,pages=request_pages
+        )
+        method = "submitted_text_integrity" if written else "automated_pdf_text_integrity"
+        return self.source_review(token,review_request,lambda *_:None,method)
+
+    def automatic_review(self,token,request):
+        from .automatic import decide_all
+        with self.lock:
+            session = self.get(token)
+            if request.revision != session.revision:
+                raise HTTPException(409,"Stale review")
+            if not session.source_history:
+                raise HTTPException(409,"Check the source first")
+            decide_all(session)
         return self.review(token)
 
     def incomplete(self,token):

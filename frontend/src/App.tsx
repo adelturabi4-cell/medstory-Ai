@@ -9,7 +9,7 @@ import './App.css'
 import HealthMap, { ModelStage, ModelCredit } from './HealthMap'
 import type { View } from './modelView'
 import type { Report } from './types'
-import { ReviewPage, SummaryPage, PlayerPage, SignIn, Sample } from './Workflow'
+import { ReviewPage, SummaryPage, PlayerPage, SignIn, Sample, startStory } from './Workflow'
 
 import { request, send } from './api'
 
@@ -71,9 +71,10 @@ function Landing() {
     <section className="hero">
       <div className="hero-copy">
         <h1>Understand your health, one report at a time.</h1>
-        <p>Upload a report, review extracted findings and explore the body in 3D.</p>
+        <p>Upload a fictional report or describe symptoms. Your guest session is private.</p>
         <div className="hero-actions">
           <button className="btn btn-primary" onClick={() => navigate('/upload')}><Upload />Upload a report</button>
+          <NavLink className="experience-link" to="/upload">Enter symptoms</NavLink>
           <NavLink className="experience-link" to="/review/demo">Try a sample<ArrowRight /></NavLink>
         </div>
       </div>
@@ -89,7 +90,10 @@ function AppShell() {
   const [authError, setAuthError] = useState('')
   useEffect(() => {
     const controller = new AbortController()
-    const signedOut = () => setUser(null)
+    const signedOut = () => {
+      if (import.meta.env.VITE_REQUIRE_LOGIN==='1') setUser(null)
+      else window.location.replace('/app')
+    }
     window.addEventListener('medstory-signin', signedOut)
     const authPath = '/api/auth/' + (import.meta.env.VITE_REQUIRE_LOGIN==='1' ? 'me' : 'guest')
     request<{username: string}>(authPath, { signal: controller.signal, method: authPath.endsWith('guest') ? 'POST' : 'GET' })
@@ -201,10 +205,11 @@ function UploadPage() {
     try {
       if (!files.length) {
         const result = await send<Report>('/api/symptoms', { text:symptoms, language })
-        navigate('/review/'+result.id)
+        await startStory(result,navigate)
         return
       }
       let separate = false
+      let single: Report | undefined
       const completed = new Map(uploaded)
       for (const file of files) {
         if (completed.has(file)) continue
@@ -216,13 +221,14 @@ function UploadPage() {
         body.append('language', language)
         body.append('source_language', sourceLanguage)
         const result = await request<Report>('/api/reports/upload', { method: 'POST', body })
+        single = result
         completed.set(file, result.id)
         separate = separate || !!result.noteId
         if (result.noteError) {setError(result.noteError); return}
         setUploaded(new Map(completed))
       }
       if (completed.size > 1 || separate) navigate('/reports', { state: { uploadedCount: completed.size } })
-      else navigate(`/review/${completed.get(files[0])}`)
+      else if (single) await startStory(single,navigate)
     } catch (reason) {
       setError(`${currentFile}: ${reason instanceof Error ? reason.message : 'Upload failed.'}`)
     } finally {
@@ -278,7 +284,7 @@ function UploadPage() {
         <select id="sourceLanguage" value={sourceLanguage} onChange={e=>setSourceLanguage(e.target.value)}>
           <option value="mixed">Mixed / automatic</option><option value="en">English</option><option value="ar">Arabic</option>
         </select>
-        <label htmlFor="language">Story language</label>
+        <label htmlFor="language">Video language</label>
         <select disabled={uploading || uploaded.size > 0} id="language" value={language} onChange={event => setLanguage(event.target.value)}>
           <option>English</option><option>Arabic</option><option>Both</option>
         </select>
@@ -286,7 +292,7 @@ function UploadPage() {
         <label className="consent"><input type="checkbox" checked={consent} onChange={e=>setConsent(e.target.checked)} />
           I agree to analysis of this fictional source.</label>
         <button className="btn btn-primary" disabled={(!files.length && !symptoms.trim()) || uploading || !consent} onClick={upload}>
-          {uploading ? 'Uploading…' : uploaded.size && uploaded.size < files.length ? 'Retry remaining files' : 'Continue to review'}<ArrowRight />
+          {uploading ? 'Analyzing…' : uploaded.size && uploaded.size < files.length ? 'Retry remaining files' : 'Generate video'}<ArrowRight />
         </button>
       </section>
     </div>
@@ -345,7 +351,7 @@ function ReportsPage({ summaries = false, home = false }: { summaries?: boolean;
         <div className="hero-actions">
           <NavLink className="btn btn-primary" to="/upload"><Upload />Upload a report</NavLink>
           {!loading && !error && <NavLink className="experience-link" to={latest ? (latest.storyStatus === 'generated' ? `/generate/${latest.id}` : `/review/${latest.id}`) : '/review/demo'}>
-            {latest ? (latest.storyStatus === 'generated' ? 'Read summary' : 'Continue review') : 'Try a sample'}<ArrowRight />
+            {latest ? (latest.storyStatus === 'generated' ? 'Read summary' : 'Check source') : 'Try a sample'}<ArrowRight />
           </NavLink>}
         </div>
       </div>

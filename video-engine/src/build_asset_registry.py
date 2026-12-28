@@ -387,7 +387,7 @@ def add_licensed_package_assets(records, groups):
             "file_format": "procedural Blender/PNG animation",
             "local_path": path,
             "camera_presets": ["illustrative-close"],
-            "source_url": "local:MedStory-VideoEngine",
+            "source_url": "local:video-engine",
             "license": "Original project-generated visualization; project owner must confirm distribution terms",
             "license_url": "",
             "attribution": "MedStory AI project",

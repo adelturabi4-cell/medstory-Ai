@@ -67,6 +67,32 @@ def test_session_revocation(accounts):
     assert b.get('/api/reports').status_code==200
 
 
+def test_guest_media_isolation_and_stale_revision(accounts,monkeypatch):
+    from app.models import Job, ReviewLink, Report, ReportContext, User
+    a,b=accounts
+    for client in (a,b):
+        client.post('/api/auth/logout')
+        client.post('/api/auth/guest')
+    from contextlib import contextmanager
+    with contextmanager(main.app.dependency_overrides[get_db])() as db:
+        owner=db.query(User).filter_by(username=a.get('/api/auth/me').json()['username']).one()
+        db.add(Report(id='demo',name='Fictional',stored_name='demo.pdf',mime_type='application/pdf',size=1))
+        db.add(ReportContext(report_id='demo',language='English'))
+        db.add(ReviewLink(report_id='demo',owner=owner.id,source_id='demo',sha256='fictional',
+                          review_id='test-review',revision=3,source_language='en',original={},projection={}))
+        db.add(Job(id='job',owner=owner.id,report_id='demo',revision=3,review_id='test-review',
+                   engine_id='engine',state='ready',languages=['en'],manifest={'media':{'en':{'video':{'path':'video.mp4'}}}}))
+        db.commit()
+        url='/api/reports/demo/jobs/job/media/en/video'
+        monkeypatch.setattr(main,'stream',lambda *args: {'ok':True})
+        assert a.get(url).status_code==200
+        assert b.get(url).status_code==404
+        assert b.get('/api/reports/demo/jobs/job').status_code==404
+        db.get(ReviewLink,'demo').revision=4
+        db.commit()
+        assert a.get(url).status_code==404
+
+
 def test_guest_isolation(accounts):
     a,b=accounts
     for client in (a,b):
@@ -133,11 +159,20 @@ def test_automatic_fact_review_is_source_gated_and_conservative(accounts,monkeyp
                 'source':{'page':1,'start':0,'end':1,'method':item['source']['method']},
             }
         return {'revision':revision,'facts':facts,'evidence':evidence,'summary':None,
+                'automatic_review':{'accepted':2,'rejected':2,'left_for_review':2},
                 'source_reviewed':review['source_reviewed'],
                 'pain':{'revision':revision,'verifiedPainLocations':[]}}
     monkeypatch.setattr(main,'project',fake_project)
     def fake_call(path,data=None,files=None,fields=None):
         if path==main.review_path(type('Link',(),{'review_id':'automatic-review-test'})()):
+            return state['review']
+        if path.endswith('/automatic-source-validation'):
+            raise main.HTTPException(422,'Manual confirmation required')
+        if path.endswith('/automatic-review'):
+            assert data['revision']==state['review']['revision']
+            for item, action in zip(states, ('verified','rejected','requires_review','rejected','verified','requires_review')):
+                item['state']=action
+            state['review']['revision']+=4
             return state['review']
         if path.endswith('/decisions'):
             candidate=next(item for item in state['review']['candidates'] if item['fact_id']==data['fact_id'])

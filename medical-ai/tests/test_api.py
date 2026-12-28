@@ -38,7 +38,8 @@ def requests_for(app):
 
 def test_no_fallback_and_health(client):
     assert not client("/health").json()["data"]["model_ready"]
-    assert len(client("/v1/conditions").json()["data"]["conditions"]) == 4
+    assert set(client("/v1/conditions").json()["data"]["conditions"]) == {
+        "t2d", "ckd", "myocardial_infarction", "ischemic_stroke", "coronary_artery_disease"}
     assert "/v1/documents" in client("/openapi.json").json()["paths"]
     body = dict(source_id="rep", text="Severe chest pain.")
     resp = client("/v1/symptoms", json=body)

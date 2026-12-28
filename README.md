@@ -6,15 +6,15 @@ Use fictional inputs for the competition demonstration. The experimental extract
 
 ## Local setup
 
-Install Python 3.13, Node 24 and npm. Install the backend requirements with `python -m pip install -r backend/requirements.txt` and run `npm ci` in frontend. Configure backend/.env from backend/.env.example, including a private random media bearer token shared with the video host. Set the path of the fictional sample PDF if it is outside backend/samples. Start the medical and video hosts using their handoff commands, then run `python -m uvicorn app.main:app --port 8000` from backend and `npm run dev` from frontend. Open http://127.0.0.1:5173.
+Install Python 3.13, Node 24 and npm. Provision the private resources listed in setup.ps1. Run `./setup.ps1` and `./start-all.ps1` from this directory in PowerShell. Open http://127.0.0.1:5173. Use `-PortOffset 21000` for port 26173 if the defaults are occupied. Use the same offset when stopping the services. The launcher generates private service credentials for the session. Run `./scripts/test-all.ps1` with the local fixtures installed.
 
 The medical host requires the separate epoch 4 checkpoint, matching tokenizer, OCR data and knowledge files. The video host needs its registry, licensed models, pre-rendered animations, Piper voices, FFmpeg and the medical Python environment for verification. See the engine handoff for exact requirements and licenses. Keep these resources in private local storage.
 
 ## Review and playback
 
-Create an account, upload a PDF, PNG or JPEG up to 10 MiB, select the document and story languages separately, and confirm the transcription. Check the evidence for each decision. Review a linked symptom before its location. Only verified sites are mapped. Correct laboratory fields together. Text edits require a new source check. Written observations are separate reports.
+A private guest session opens automatically. Upload a PDF, PNG or JPEG up to 10 MiB, enter written symptoms or try the fictional sample. Choose the video language and confirm consent. A single submission starts analysis and video generation when sufficient verified findings remain. The summary shows automatic decisions and exclusions. Use Review and correct to revise a transcription or a laboratory result. Scans and doubtful text require a source check. Written observations are separate reports.
 
-Generate the summary, select English, Arabic or Both and start the video. The player supports seeking, volume, speed, fullscreen, captions, transcript, WAV and a separately timed described edition. The backend checks owner, revision and job before serving a media stream. A changed review invalidates earlier stories. A deleted report loses platform access immediately. Engine copies may remain.
+Choose English, Arabic or Both for narration. The player supports seeking, volume, speed, fullscreen, captions, transcript, WAV and a separately timed described edition. The backend checks owner, revision and job before serving a media stream. A changed review invalidates earlier stories. A deleted report loses platform access immediately. Engine copies may remain.
 
 ## Deployment
 
@@ -22,5 +22,5 @@ Deploy only the frontend to Vercel. Set VITE_API_URL to the HTTPS platform backe
 
 For temporary hosting use a named Cloudflare Tunnel with Access and a service-token policy for private engine routes. Configure the backend's MEDICAL and MEDIA Access client IDs and secrets separately. Keep the video engine's live callback to the medical service on the trusted host. The browser connects only to the authenticated platform. For permanent deployment use a private network, persistent storage, TLS and a single engine worker per process. The gateway holds in-memory reviews and has a 30-minute inactivity limit. Restarts require renewed review. Do not use serverless functions for inference or rendering.
 
-The standalone handoff reports 312 passing engine tests, 48 mapped region IDs and 17 of 20 supported capabilities. Combined stories, unrestricted edits and downstream deletion are partial. These are engineering results, not clinical accuracy claims.
+The historical standalone handoff reports 312 passing engine tests, 48 mapped region IDs and 17 of 20 supported capabilities. Combined stories, unrestricted edits and downstream deletion are partial. These are engineering results, not clinical accuracy claims.
 

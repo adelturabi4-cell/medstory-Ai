@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { NavLink, useNavigate, useParams } from 'react-router-dom'
+import { NavLink, useLocation, useNavigate, useParams } from 'react-router-dom'
 import { ArrowLeft, ArrowRight, Check, FileText, MapPin, Video } from 'lucide-react'
 import { API, request, send } from './api'
 import type { Review, MedicalFact, Measurement, Story, Bilingual, Language, Report } from './types'
@@ -40,6 +40,20 @@ export function SignIn({ onSuccess }: { onSuccess: (name: string) => void }) {
   </main>
 }
 
+export async function startStory(report: Report, navigate: ReturnType<typeof useNavigate>) {
+  const summary = '/generate/' + report.id
+  if (report.storyStatus !== 'generated') {
+    navigate(summary)
+    return
+  }
+  try {
+    await send(pathFor(report.id) + '/jobs', { revision: report.revision, language: report.language })
+    navigate('/player/' + report.id)
+  } catch (error) {
+    navigate(summary, { state: { generationError: message(error) } })
+  }
+}
+
 export function Sample() {
   const navigate = useNavigate()
   const [error, setError] = useState('')
@@ -51,7 +65,7 @@ export function Sample() {
       setBusy(true)
       try {
         const report = await send<Report>('/api/reports/sample', {})
-        navigate('/review/' + report.id, { replace: true })
+        await startStory(report, navigate)
       } catch (e) { setError(message(e)); setBusy(false) }
     }}> {busy ? 'Analyzing…' : 'Analyze sample'} </button>
     {error && <p role="alert">{error}</p>}
@@ -107,6 +121,27 @@ function LabEdit({ value, save, cancel, busy }: {value: Measurement; save: (valu
     <button className="btn btn-primary" disabled={busy}>Save correction</button>
     <button className="experience-link" type="button" onClick={cancel}>Cancel</button>
   </form>
+}
+
+function reasonText(key: string, ar: boolean) {
+  const reasons: Record<string, [string, string]> = {
+    conflicting_information: ['Conflicting information', 'معلومات متعارضة'],
+    uncertain: ['Uncertain wording', 'صياغة غير مؤكدة'],
+    negated: ['Denied finding', 'نتيجة منفية'],
+    excluded_symptom: ['Linked symptom was excluded', 'استُبعد العرض المرتبط'],
+    unknown: ['Unconfirmed statement', 'معلومة غير مؤكدة'],
+    family_history: ['Family history', 'تاريخ عائلي'],
+    historical: ['Previous history', 'تاريخ سابق'],
+    uncertain_context: ['Uncertain context', 'سياق غير مؤكد'],
+    unconfirmed_model_prediction: ['Unconfirmed prediction', 'تنبؤ غير مؤكد'],
+    medical_validation_failed: ['Medical validation failed', 'تعذر التحقق الطبي'],
+    unsupported_association: ['Unclear association', 'ارتباط غير واضح'],
+    ambiguous_symptom: ['Ambiguous symptom', 'عرض ملتبس'],
+    unmapped_location: ['Unclear location', 'موضع غير واضح'],
+    incomplete_measurement: ['Incomplete measurement', 'قياس غير مكتمل'],
+    source_mismatch: ['Source mismatch', 'عدم تطابق المصدر'],
+  }
+  return reasons[key]?.[ar ? 1 : 0] ?? (ar ? 'تحتاج المعلومة إلى مراجعة' : key.replaceAll('_', ' '))
 }
 
 export function ReviewPage() {
@@ -165,10 +200,13 @@ export function ReviewPage() {
   const parent = evidence?.symptom_id && report.facts.find(f => f.id === evidence.symptom_id)
   const blocked = evidence?.blocked.length || (parent && !['approved','corrected'].includes(parent.status))
   const reviewed = report.facts.length - pending.length
+  const ar = report.language === 'Arabic'
+  const automatic = report.automatic_review
+  const excluded = report.facts.filter(item => report.exclusions?.[item.id])
   return <main className="experience review-experience" dir={report.language === 'Arabic' ? 'rtl' : undefined}>
     <header className="experience-header">
-      <div><h1>{report.written ? 'Review written symptoms' : 'Review report'}</h1><p>{report.name} · Revision {report.revision}</p></div>
-      <NavLink className="experience-link" to={'/map/' + id}><MapPin />Pain locations</NavLink>
+      <div><h1>{ar ? 'مراجعة النتائج' : report.written ? 'Review written symptoms' : 'Review report'}</h1><p>{report.name} · Revision {report.revision}</p></div>
+      <NavLink className="experience-link" to={'/map/' + id}><MapPin />{ar ? 'مواضع الألم' : 'Pain locations'}</NavLink>
       {report.url && <a className="experience-link" href={API + report.url} target="_blank" rel="noreferrer"><FileText />Original</a>}
       {report.source_reviewed && <button className="experience-link" onClick={() => setChecking(!checking)}>{checking ? 'Return to facts' : 'Review transcription'}</button>}
     </header>
@@ -178,13 +216,17 @@ export function ReviewPage() {
     </div>}
     {checking ? <SourceCheck report={report} key={report.revision} busy={busy}
       onSave={pages => change(path+'/source-review',{pages, source_checked:true, complete:true, revision:report.revision})} />
-      : !fact ? <p>No candidates were extracted. Review the transcription for missing information.</p> : <>
+      : !fact ? <p role="alert">{ar ? 'لا توجد معلومات موثقة كافية. راجع النص وصححه.' : 'Too little verified information. Review the transcription and add missing information.'}</p> : <>
       <div className="review-progress"><span role="status">{reviewed} of {report.facts.length} reviewed</span>
         <progress aria-label="Review progress" value={reviewed} max={report.facts.length} /></div>
-      {report.automatic_review && <p role="status" className="review-guidance">
-        Automatic review complete: {report.automatic_review.accepted} accepted, {report.automatic_review.rejected} excluded, and {report.automatic_review.left_for_review} left for review.
+      {automatic && <p role="status" className="review-guidance">
+        {ar ? `المراجعة الآلية · تم اعتماد ${automatic.accepted} واستبعاد ${automatic.rejected} من النتائج.`
+          : `Automatic review approved ${automatic.accepted} findings and excluded ${automatic.rejected}.`}
       </p>}
-      <p className="review-guidance">Clear findings supported by the reviewed source are accepted automatically. Uncertain or flagged findings stay here for correction or rejection.</p>
+      {excluded.length > 0 && <details open className="review-guidance">
+        <summary>{ar ? 'المعلومات المستبعدة من الملخص والفيديو' : 'Excluded from the summary and video'}</summary>
+        <ul>{excluded.map(item => <li key={item.id} dir="auto">{item.source} · {reasonText(report.exclusions![item.id], ar)}</li>)}</ul>
+      </details>}
       <div className="evidence-layout">
         <section className="sample-sheet">
           <h2>Extracted facts</h2>
@@ -207,11 +249,11 @@ export function ReviewPage() {
             {[...evidence.issues,...evidence.blocked].map(issue => <small key={issue}>{issue.replaceAll('_',' ')}</small>)}
             {parent && <small>Review the linked symptom first. {parent.value}</small>}
           </div>
-          {fact.status !== 'pending' ? <p>Decision recorded. To change a text finding, correct the source transcription and review again.</p>
-            : editing && evidence.measurement ? <LabEdit value={evidence.measurement} busy={busy} cancel={() => setEditing(false)} save={v => decide('corrected',v)} />
+          {editing && evidence.measurement ? <LabEdit value={evidence.measurement} busy={busy} cancel={() => setEditing(false)} save={v => decide('corrected',v)} />
+            : fact.status === 'rejected' ? <p>{ar ? 'صحّح النص لتحديث النتيجة.' : 'Correct the transcription to revise this finding.'}</p>
             : <>
               <div className="decision-actions">
-                <button className="btn btn-primary" disabled={busy || !!blocked} onClick={() => decide('approved')}><Check />Approve</button>
+                {fact.status==='pending' && <button className="btn btn-primary" disabled={busy || !!blocked} onClick={() => decide('approved')}><Check />Approve</button>}
                 {evidence.measurement && <button className="btn btn-secondary" disabled={busy || !!blocked} onClick={() => setEditing(true)}>Correct</button>}
                 <button className="btn btn-secondary" disabled={busy} onClick={() => decide('rejected')}>Reject</button>
               </div>
@@ -219,8 +261,8 @@ export function ReviewPage() {
         </section>
       </div>
       <footer className="review-actions">
-        {!pending.length && !report.summary && <p>Keep at least one verified fact to create a summary.</p>}
-        <button className="btn btn-primary" disabled={busy || !!pending.length || !report.summary} onClick={() => navigate('/generate/'+id)}>Continue to summary<ArrowRight /></button>
+        {!report.summary && <p role="alert">{ar ? 'لا توجد معلومات موثقة كافية. صحّح النص للمتابعة.' : 'Too little verified information to generate a story. Review and correct the transcription.'}</p>}
+        <button className="btn btn-primary" disabled={busy || !!pending.length || !report.summary} onClick={() => navigate('/generate/'+id)}>{ar ? 'عرض الملخص' : 'Continue to summary'}<ArrowRight /></button>
       </footer>
     </>}
     {!!report.events?.length && <details className="source-timeline"><summary>Source timeline · dates require review</summary>
@@ -229,12 +271,23 @@ export function ReviewPage() {
   </main>
 }
 
+const arabicTitles: Record<string, string> = {
+  'Symptom type': 'العرض', 'Body region': 'المنطقة', Location: 'الموضع', Condition: 'الحالة',
+  Duration: 'المدة', 'Pain severity': 'شدة الألم', Spread: 'الامتداد', Glucose: 'سكر الدم',
+}
+
 export function SummaryPage() {
   const { id = '' } = useParams()
   const path = pathFor(id)
   const [report, setReport] = useState<Report>()
-  const [summary, setSummary] = useState<{ summary: Bilingual; facts: MedicalFact[] }>()
-  const [error, setError] = useState('')
+  const [summary, setSummary] = useState<{
+    summary: Bilingual
+    facts: MedicalFact[]
+    automatic_review?: Review['automatic_review']
+    excluded?: { source: string; reason: string }[]
+    revision: number
+  }>()
+  const [error, setError] = useState(useLocation().state?.generationError ?? '')
   const [language, setLanguage] = useState<Language>('English')
   const [busy, setBusy] = useState(false)
   const navigate = useNavigate()
@@ -243,15 +296,17 @@ export function SummaryPage() {
     request<Report>(path,{signal:controller.signal}).then(r => {
       setReport(r); setLanguage(r.language)
       if (r.storyStatus==='generated') return request<typeof summary>(path+'/summary',{signal:controller.signal}).then(setSummary)
+      setError(r.language === 'Arabic'
+        ? 'لا توجد معلومات موثقة كافية. راجع النص وصححه للمتابعة.'
+        : 'Too little verified information to generate a story. Check the source and correct the transcription.')
     }).catch(e=>{if(!controller.signal.aborted)setError(message(e))})
     return () => controller.abort()
   },[path])
   const run = async () => {
     setBusy(true); setError('')
     try {
-      if (!summary) setSummary(await send(path+'/generate',{}))
-      else if (report) {
-        await send(path+'/jobs',{revision:report.revision,language})
+      if (summary && report) {
+        await send(path+'/jobs',{revision:summary.revision,language})
         navigate('/player/'+id)
       }
     } catch (e) { setError(message(e)) } finally { setBusy(false) }
@@ -259,23 +314,28 @@ export function SummaryPage() {
   const ar = language==='Arabic'
   return <main className="experience summary-page" dir={ar?'rtl':'ltr'}>
     <header className="experience-header"><div><h1>{ar?'ملخص التقرير':'Medical summary'}</h1><p>{report?.name}</p></div>
-      <NavLink className="experience-link" to={'/review/'+id}><ArrowLeft />Back to review</NavLink></header>
+      <NavLink className="experience-link" to={'/review/'+id}><ArrowLeft />{ar ? 'مراجعة وتصحيح' : 'Review and correct'}</NavLink></header>
     {error && <p role="alert">{error}</p>}
     {summary && <>
+      {!!summary.automatic_review?.accepted && <p role="status">{ar ? 'تم اعتماد النتائج آليًا.' : 'Findings approved automatically.'}</p>}
+      {!!summary.excluded?.length && <details className="review-guidance">
+        <summary>{ar ? 'المعلومات المستبعدة من الملخص والفيديو' : 'Excluded from the summary and video'}</summary>
+        <ul>{summary.excluded.map(({source,reason},i) => <li key={i} dir="auto">{source} · {reasonText(reason,ar)}</li>)}</ul>
+      </details>}
       {language!=='Arabic' && <p lang="en" dir="ltr" className="narrative">{summary.summary.en}</p>}
       {language!=='English' && <p lang="ar" dir="rtl" className="narrative">{summary.summary.ar}</p>}
       <dl className="summary-list">{summary.facts.map(f => <div key={f.id}>
-        <dt>{f.title}</dt><dd dir="auto">{f.value} {f.unit} {f.referenceRange && ' · '+f.referenceRange}</dd>
-        <small>{f.source}</small>
+        <dt>{ar ? (arabicTitles[f.title] ?? f.title) : f.title}</dt><dd dir="auto">{f.value} {f.unit} {f.referenceRange && ' · '+f.referenceRange}</dd>
+        <small dir="auto">{ar ? f.source?.replace('Page ', 'صفحة ') : f.source}</small>
       </div>)}</dl>
-      <label>Story language <select value={language} onChange={e => setLanguage(e.target.value as Language)}>
+      <label>{ar ? 'لغة القصة' : 'Story language'} <select value={language} onChange={e => setLanguage(e.target.value as Language)}>
         <option>English</option><option>Arabic</option><option>Both</option></select></label>
     </>}
     <div className="summary-actions">
-      <NavLink className="experience-link" to={'/map/'+id}><MapPin />Pain locations</NavLink>
+      <NavLink className="experience-link" to={'/map/'+id}><MapPin />{ar ? 'مواضع الألم' : 'Pain locations'}</NavLink>
       {report?.jobId && <NavLink className="experience-link" to={'/player/'+id}><Video />View story</NavLink>}
-      {report && (!report.jobId || !['queued','running'].includes(report.jobState ?? '')) && <button className="btn btn-primary" disabled={busy} onClick={run}>
-        {busy?'Working…':summary?(report.jobId?'Generate another video':'Generate video'):'Create summary'}</button>}
+      {summary && report && (!report.jobId || !['queued','running'].includes(report.jobState ?? '')) && <button className="btn btn-primary" disabled={busy} onClick={run}>
+        {busy?'Working…':report.jobId?'Generate another video':ar?'إنشاء الفيديو':'Generate video'}</button>}
     </div>
   </main>
 }
@@ -285,6 +345,7 @@ export function PlayerPage({ captions }: { captions: boolean }) {
   const path = pathFor(id)
   const [report,setReport] = useState<Report>()
   const [story,setStory] = useState<Story>()
+  const [preview,setPreview] = useState<{summary: Bilingual; revision: number; automatic_review?: Review['automatic_review']; excluded?: {source:string; reason:string}[]}>()
   const [lang,setLang] = useState('en')
   const [mode,setMode] = useState('video')
   const [speed,setSpeed] = useState(1)
@@ -308,7 +369,13 @@ export function PlayerPage({ captions }: { captions: boolean }) {
     if (id) request<Report>(path,{signal:controller.signal}).then(r=>{
       if (!active) return
       setReport(r)
-      if (r.jobId) void poll(r.jobId)
+      setLang(r.language==='Arabic'?'ar':'en')
+      if (r.jobId) {
+        void poll(r.jobId)
+        request<NonNullable<typeof preview>>(path+'/summary',{signal:controller.signal})
+          .then(data=>{if(active && data.revision===r.revision) setPreview(data)})
+          .catch(e=>{if(active)setError(message(e))})
+      }
     }).catch(e=>{if(active)setError(message(e))})
     return ()=>{active=false;controller.abort();window.clearTimeout(timer)}
   },[id,path,retry])
@@ -323,7 +390,8 @@ export function PlayerPage({ captions }: { captions: boolean }) {
     return ()=>controller.abort()
   },[track])
   useEffect(()=>{if(player.current)player.current.playbackRate=speed},[speed,lang,mode,track])
-  return <main className="experience summary-page" dir={lang==='ar'?'rtl':'ltr'} lang={lang}>
+  const ar = lang==='ar'
+  return <main className="experience summary-page" dir={ar?'rtl':'ltr'} lang={lang}>
     <header className="experience-header"><div><h1>{lang==='ar'?'الفيديو التعليمي':'Video explanation'}</h1><p>{report?.name}</p></div>
       <NavLink className="experience-link" to={id?'/generate/'+id:'/stories'}><ArrowLeft />{lang==='ar'?'العودة إلى الملخص':'Back to summary'}</NavLink></header>
     {error && <p role="alert">{error}<button className="experience-link" onClick={()=>{setError('');setRetry(i=>i+1)}}>Retry</button></p>}
@@ -334,10 +402,23 @@ export function PlayerPage({ captions }: { captions: boolean }) {
       {Object.entries(story.frames).map(([key,frame]) => <div key={key}>{key.toUpperCase()} · {frame.submitted} / {frame.total} frames
         <progress aria-label={key+' frames'} value={frame.submitted} max={frame.total} /></div>)}
     </section>}
+    {preview && <details open={!track} className="review-guidance">
+      <summary>{ar ? 'الملخص الطبي' : 'Medical summary'}</summary>
+      {!!preview.automatic_review?.accepted && <p>{ar ? 'تم اعتماد النتائج آليًا.' : 'Findings approved automatically.'}</p>}
+      <p className="narrative" dir={ar?'rtl':'ltr'}>{preview.summary[ar?'ar':'en']}</p>
+      {!!preview.excluded?.length && <details>
+        <summary>{ar ? 'المعلومات المستبعدة من الملخص والفيديو' : 'Excluded from the summary and video'}</summary>
+        <ul>{preview.excluded.map(({source,reason},i) => <li key={i} dir="auto">{source} · {reasonText(reason,ar)}</li>)}</ul>
+      </details>}
+      <NavLink className="experience-link" to={'/review/'+id}>{ar ? 'مراجعة وتصحيح' : 'Review and correct'}</NavLink>
+    </details>}
     {track && <section className="story-controls">
       <div className="summary-actions">
         {Object.keys(story!.tracks).length>1 && <select aria-label="Language" value={lang} onChange={e=>setLang(e.target.value)}>
           <option value="en">English</option><option value="ar">العربية</option></select>}
+        {Object.keys(story!.tracks).length===1 && <NavLink className="experience-link" to={'/generate/'+id}>
+          {ar?'تغيير لغة الفيديو':'Change video language'}
+        </NavLink>}
         <select aria-label="Playback mode" value={mode} onChange={e=>setMode(e.target.value)}>
           <option value="video">{lang==='ar'?'فيديو':'Video'}</option><option value="audio">{lang==='ar'?'صوت فقط':'Audio only'}</option>
           <option value="described">{lang==='ar'?'وصف صوتي':'Audio description'}</option>
@@ -349,7 +430,7 @@ export function PlayerPage({ captions }: { captions: boolean }) {
       {mode==='video' ? <video key={lang} className="real-video" ref={el=>{player.current=el}} crossOrigin="use-credentials"
         controls playsInline preload="metadata" src={API+track.video} onError={()=>setError('Video unavailable.')}>
         <track kind="captions" src={API+track.captions} srcLang={lang} label={lang==='ar'?'العربية':'English'} default={captions} />
-      </video> : <audio key={lang+mode} controls preload="none" ref={el=>{player.current=el}}
+      </video> : <audio key={lang+mode} controls crossOrigin="use-credentials" preload="none" ref={el=>{player.current=el}}
         src={API+(mode==='audio'?track.audio:track.described)} onError={()=>setError('Audio unavailable. Retry in a moment.')} />}
       {mode==='described' && <p>{lang==='ar'?'يتضمن هذا التسجيل وصفًا قبل كل مشهد.':'This edition adds spoken descriptions before each scene and has its own timing.'}</p>}
       <details open><summary>{lang==='ar'?'النص':'Transcript'}</summary><p className="narrative">{transcript}</p></details>

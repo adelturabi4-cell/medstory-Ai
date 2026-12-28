@@ -19,6 +19,7 @@ TARGETS = {
     "ckd": ["kidneys","nephrons"],
     "ischemic_stroke": ["brain","cerebral_arteries"],
     "myocardial_infarction": ["heart","coronary_arteries","myocardium"],
+    "coronary_artery_disease": ["heart","coronary_arteries","bloodstream"],
 }
 SYMBOLS = {
     "lab.hba1c":["bloodstream"],"lab.glucose":["bloodstream"],"lab.creatinine":["kidneys"],

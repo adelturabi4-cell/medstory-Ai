@@ -569,6 +569,135 @@
         }
       }
     },
+    "/v1/fact-reviews/{review_id}/automatic-source-validation": {
+      "post": {
+        "summary": "Automatic Source Validation",
+        "description": "Validate clean native PDF text or an unchanged written statement.",
+        "operationId": "automatic_source_validation_v1_fact_reviews__review_id__automatic_source_validation_post",
+        "parameters": [
+          {
+            "name": "review_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Review Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AutomatedSourceValidation"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result_Review_"
+                }
+              }
+            }
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Unprocessable Content"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Service Unavailable"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Conflict"
+          }
+        }
+      }
+    },
+    "/v1/fact-reviews/{review_id}/automatic-review": {
+      "post": {
+        "summary": "Automatic Review",
+        "operationId": "automatic_review_v1_fact_reviews__review_id__automatic_review_post",
+        "parameters": [
+          {
+            "name": "review_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Review Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AutomatedSourceValidation"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result_Review_"
+                }
+              }
+            }
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Unprocessable Content"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Service Unavailable"
+          }
+        }
+      }
+    },
     "/v1/fact-reviews/{review_id}/publication": {
       "post": {
         "summary": "Publication",
@@ -1293,6 +1422,21 @@
         ],
         "title": "AuditEntry"
       },
+      "AutomatedSourceValidation": {
+        "properties": {
+          "revision": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Revision"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "revision"
+        ],
+        "title": "AutomatedSourceValidation"
+      },
       "Bilingual": {
         "properties": {
           "en": {
@@ -1734,6 +1878,13 @@
                 "type": "null"
               }
             ]
+          },
+          "additional_locations": {
+            "items": {
+              "$ref": "#/components/schemas/Mention"
+            },
+            "type": "array",
+            "title": "Additional Locations"
           },
           "duration": {
             "anyOf": [
@@ -4066,6 +4217,20 @@
             "type": "array",
             "title": "History"
           },
+          "automatic": {
+            "additionalProperties": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": "object",
+            "title": "Automatic"
+          },
           "source_reviewed": {
             "type": "boolean",
             "title": "Source Reviewed",
@@ -4321,6 +4486,16 @@
             },
             "type": "array",
             "title": "Pages"
+          },
+          "validation_method": {
+            "type": "string",
+            "enum": [
+              "manual_visual",
+              "automated_pdf_text_integrity",
+              "submitted_text_integrity"
+            ],
+            "title": "Validation Method",
+            "default": "manual_visual"
           }
         },
         "additionalProperties": false,

@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
 from medical_asset_registry import asset_by_id, load_groups, load_registry, search_assets
-from scene_planner import plan_scene
+from scene_planner import animation_registry_audit,plan_scene
 
 
 def load_case(name):
@@ -54,6 +54,27 @@ def test_registry_indexes_local_anatomy_and_reviewed_subsets():
     assert any(asset.asset_id == "medstory.kidney-filtration" for asset in search_assets("nephron"))
 
 
+def test_every_registered_process_animation_has_a_render_mapping_or_a_rejection_reason():
+    registry = load_registry()
+    report = animation_registry_audit()
+    by_id = {item["asset_id"]: item for item in report}
+    process_assets = {
+        asset.asset_id for asset in registry.assets
+        if asset.media_type == "animation"
+        and asset.animation_kind not in {"camera_motion", "visual_effect"}
+    }
+
+    assert process_assets
+    assert all(by_id[asset_id]["status"] == "available" for asset_id in process_assets)
+    assert all(by_id[asset_id]["reason"] for asset_id in process_assets)
+    assert by_id["medstory.camera-transition"]["status"] == "composition_only"
+    assert by_id["medstory.organ-highlight"]["status"] == "composition_only"
+    assert any(item["asset_id"] == "medstory.pancreas-orbit"
+               and item["status"] == "available" for item in report)
+    assert any(item["asset_id"] == "medstory.kidneys-orbit"
+               and item["status"] == "available" for item in report)
+
+
 def test_commons_illustrations_are_separate_licensed_files_and_topic_indexed():
     illustrations = [
         asset for asset in load_registry().assets
@@ -80,9 +101,9 @@ def test_verified_condition_selects_local_anatomy_and_function_selects_animation
     visual = plan_scene(scene, data["verified_facts"])
 
     assert visual.focus == "heart"
-    assert "bodyparts3d.full_body" in visual.asset_ids
+    assert "bodyparts3d.full_body" not in visual.asset_ids
     assert "bodyparts3d.heart" in visual.asset_ids
-    assert visual.shots == ["body"]
+    assert visual.shots == ["heart"]
     assert not visual.animation_ids
     assert not visual.illustrations_by_shot
     function = next(s for s in data["video_plan"]["scenes"] if s["scene_type"]=="organ_function")
@@ -139,6 +160,77 @@ def test_laboratory_only_story_does_not_select_diagnosis_anatomy():
         "reference_interval": None,
         "reference_unit": None,
     }]
+    assert visual.patient_specific_damage is False
+
+
+def test_lab_education_uses_test_relevant_anatomy_and_filtration_animation():
+    scene = {
+        "scene_id": "egfr-education",
+        "scene_type": "lab_education",
+        "patient_fact_ids": ["lab-1"],
+        "anatomical_targets": ["kidneys"],
+        "medical_evidence_ids": ["lab.egfr"],
+    }
+    facts = {
+        "facts": [{
+            "fact_id": "lab-1",
+            "state": "verified",
+            "label": "laboratory",
+            "measurement": {"name": "eGFR", "value": "43", "unit": "mL/min"},
+        }]
+    }
+
+    visual = plan_scene(scene, facts)
+
+    assert visual.shots == ["kidneys", "filtration"]
+    assert "medstory.kidney-filtration" in visual.animation_ids
+    assert visual.procedural_animation_assets[0]["asset_id"] == "medstory.kidneys-orbit"
+    assert not visual.fallback_used
+    assert visual.patient_specific_damage is False
+
+
+def test_patient_context_without_anatomy_uses_a_card_not_a_forced_body_visual():
+    scene = {
+        "scene_id": "reported-symptom",
+        "scene_type": "symptom",
+        "patient_fact_ids": ["symptom-1"],
+        "anatomical_targets": [],
+        "medical_evidence_ids": [],
+    }
+
+    visual = plan_scene(scene, {"facts": []})
+
+    assert visual.shots == ["card"]
+    assert "bodyparts3d.full_body" not in visual.asset_ids
+    assert not visual.fallback_used
+
+
+def test_verified_coronary_mechanism_selects_blood_flow_and_obstruction():
+    scene = {
+        "scene_id": "coronary-mechanism",
+        "scene_type": "disease_mechanism",
+        "patient_fact_ids": ["condition-1"],
+        "anatomical_targets": ["heart", "coronary arteries", "bloodstream"],
+        "medical_evidence_ids": ["coronary_artery_disease.definition",
+                                 "coronary_artery_disease.mechanism"],
+    }
+    facts = {
+        "facts": [{
+            "fact_id": "condition-1",
+            "state": "verified",
+            "assertion": "documented",
+            "condition_id": "coronary_artery_disease",
+        }]
+    }
+
+    visual = plan_scene(scene, facts)
+
+    assert visual.condition_ids == ["coronary_artery_disease"]
+    assert {"heart", "coronary_vessels", "bloodstream"} <= set(visual.anatomical_targets)
+    assert "medstory.vessel-obstruction" in visual.animation_ids
+    assert "obstruction" in visual.shots
+    assert any(item["asset_id"] == "medstory.vessel-obstruction"
+               and item["status"] == "selected" for item in visual.selection_decisions)
     assert visual.patient_specific_damage is False
 
 

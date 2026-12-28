@@ -31,6 +31,7 @@ function Anatomy({ view, locations, reducedMotion, layer }: Props) {
   const model = useLoader(GLTFLoader, modelUrl, loader => loader.setMeshoptDecoder(MeshoptDecoder))
   const body = useRef<Group>(null)
   const initial = useRef(true)
+  const halos = useRef(new Map<string, Mesh>())
   const requestFrame = useThree(state => state.invalidate)
 
   // A demand-rendered canvas needs a new frame even for camera-only changes.
@@ -47,7 +48,11 @@ function Anatomy({ view, locations, reducedMotion, layer }: Props) {
     return result
   }, [model])
 
-  useFrame(({ camera, invalidate, size }, delta) => {
+  useFrame(({ camera, invalidate, size, clock }, delta) => {
+    for (const halo of halos.current.values()) {
+      halo.scale.setScalar(reducedMotion ? 1 : 1 + .22 * Math.sin(clock.elapsedTime * 4))
+    }
+    if (!reducedMotion && halos.current.size) invalidate()
     if (!body.current) return
     const lens = camera as OrthographicCamera
     const rotation = body.current.rotation
@@ -87,7 +92,10 @@ function Anatomy({ view, locations, reducedMotion, layer }: Props) {
             <sphereGeometry args={[.018, 20, 16]} />
             <meshBasicMaterial color="#ec3e17" depthTest={false} depthWrite={false} />
           </mesh>
-          <mesh renderOrder={4}>
+          <mesh renderOrder={4} ref={mesh => {
+            if (mesh) halos.current.set(region, mesh)
+            else halos.current.delete(region)
+          }}>
             <sphereGeometry args={[.033, 20, 16]} />
             <meshBasicMaterial color="#ffb071" depthTest={false} transparent opacity={.45} depthWrite={false} />
           </mesh>
