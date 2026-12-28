@@ -1,6 +1,6 @@
 # MedStory AI
 
-MedStory turns a checked report into a bilingual educational story. The browser uses an authenticated FastAPI platform. The platform owns the files, reviews and job links. The medical engine extracts findings and publishes a deterministic story from verified facts. The video engine validates the publication and provides dynamically generated media.
+MedStory turns a report into a bilingual educational story. The browser opens a private guest session automatically; no sign-in is required. The FastAPI platform owns each guest's files, reviews and job links. The medical engine extracts findings and publishes a deterministic story from verified facts. The video engine validates the publication and provides dynamically generated media.
 
 Use fictional inputs for the competition demonstration. The experimental extraction checkpoint and generated explanations require source review and have no clinical validation.
 
@@ -29,4 +29,3 @@ Deploy only the frontend to Vercel. Set VITE_API_URL to the HTTPS platform backe
 For temporary hosting use a named Cloudflare Tunnel with Access and a service-token policy for private engine routes. Configure the backend's MEDICAL and MEDIA Access client IDs and secrets separately. Keep the video engine's live callback to the medical service on the trusted host. The browser connects only to the authenticated platform. For permanent deployment use a private network, persistent storage, TLS and a single engine worker per process. The gateway holds in-memory reviews and has a 30-minute inactivity limit. Restarts require renewed review. Do not use serverless functions for inference or rendering.
 
 The historical standalone handoff reports 312 passing engine tests, 48 mapped region IDs and 17 of 20 supported capabilities. Combined stories, unrestricted edits and downstream deletion are partial. These are engineering results, not clinical accuracy claims.
-

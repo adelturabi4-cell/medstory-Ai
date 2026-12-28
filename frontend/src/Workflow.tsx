@@ -8,38 +8,6 @@ const pathFor = (id: string) => '/api/reports/' + encodeURIComponent(id)
 const message = (reason: unknown) => reason instanceof Error ? reason.message : 'Please try again.'
 const labFields = ['name', 'value', 'unit', 'qualifier', 'reference_interval', 'reference_unit', 'flag']
 
-export function SignIn({ onSuccess }: { onSuccess: (name: string) => void }) {
-  const [error, setError] = useState('')
-  const [busy, setBusy] = useState(false)
-  const [register, setRegister] = useState(false)
-  return <main className="experience access-page">
-    <section className="sample-sheet">
-      <h1>{register ? 'Create an account' : 'Sign in to MedStory'}</h1>
-      <p>Use fictional reports for this demonstration.</p>
-      <form className="correction-form" onSubmit={async event => {
-        event.preventDefault()
-        const data = new FormData(event.currentTarget)
-        setError('')
-        setBusy(true)
-        try {
-          const result = await send<{username: string}>('/api/auth/' + (register ? 'register' : 'login'),
-            { username: data.get('username'), password: data.get('password') })
-          onSuccess(result.username)
-        } catch (e) { setError(message(e)) } finally { setBusy(false) }
-      }}>
-        <label>Username<input required name="username" autoComplete="username" minLength={3} maxLength={64} /></label>
-        <label>Password<input required name="password" type="password" minLength={10} maxLength={128}
-          autoComplete={register ? 'new-password' : 'current-password'} /></label>
-        {error && <p role="alert">{error}</p>}
-        <button className="btn btn-primary" disabled={busy}>{register ? 'Create account' : 'Sign in'}</button>
-        <button type="button" className="experience-link" onClick={() => {setRegister(!register); setError('')}}>
-          {register ? 'Back to sign in' : 'Create an account'}
-        </button>
-      </form>
-    </section>
-  </main>
-}
-
 export async function startStory(report: Report, navigate: ReturnType<typeof useNavigate>) {
   const summary = '/generate/' + report.id
   if (report.storyStatus !== 'generated') {

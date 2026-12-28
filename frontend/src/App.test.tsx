@@ -1,11 +1,12 @@
 import { cleanup, fireEvent, render, screen } from '@testing-library/react'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import App from './App'
+import { request } from './api'
 
 vi.mock('./api', async importOriginal => {
   const api = await importOriginal<typeof import('./api')>()
-  return { ...api, request: (path: string, options?: RequestInit) =>
-    path.startsWith('/api/auth/') ? Promise.resolve({ username: 'test' }) : api.request(path, options) }
+  return { ...api, request: vi.fn(<T,>(path: string, options?: RequestInit): Promise<T> =>
+    path.startsWith('/api/auth/') ? Promise.resolve({ username: 'test' } as T) : api.request<T>(path, options)) }
 })
 
 vi.mock('./BodyViewer', () => ({
@@ -18,10 +19,23 @@ vi.mock('./BodyViewer', () => ({
 afterEach(() => {
   cleanup()
   vi.unstubAllGlobals()
+  vi.unstubAllEnvs()
+  vi.clearAllMocks()
   localStorage.removeItem('medstory.preferences')
 })
 
 describe('MedStory routes', () => {
+  it('uses a private guest session even when login was previously enabled', async () => {
+    vi.stubEnv('VITE_REQUIRE_LOGIN', '1')
+    window.history.pushState({}, '', '/upload')
+    render(<App />)
+    expect(await screen.findByRole('heading', { name: /Upload your medical story/i })).toBeInTheDocument()
+    expect(screen.queryByRole('heading', { name: /Sign in to MedStory/i })).toBeNull()
+    expect(screen.queryByLabelText('Username')).toBeNull()
+    expect(request).toHaveBeenCalledWith('/api/auth/guest',
+      expect.objectContaining({ method: 'POST' }))
+  })
+
   it('renders the landing page headline', () => {
     window.history.pushState({}, '', '/')
     render(<App />)

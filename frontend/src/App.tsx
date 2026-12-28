@@ -9,7 +9,7 @@ import './App.css'
 import HealthMap, { ModelStage, ModelCredit } from './HealthMap'
 import type { View } from './modelView'
 import type { Report } from './types'
-import { ReviewPage, SummaryPage, PlayerPage, SignIn, Sample, startStory } from './Workflow'
+import { ReviewPage, SummaryPage, PlayerPage, Sample, startStory } from './Workflow'
 
 import { request, send } from './api'
 
@@ -88,24 +88,28 @@ function AppShell() {
   const { preferences } = useContext(Settings)
   const [user, setUser] = useState<string | null>()
   const [authError, setAuthError] = useState('')
+  const [guestAttempt, setGuestAttempt] = useState(0)
   useEffect(() => {
     const controller = new AbortController()
     const signedOut = () => {
-      if (import.meta.env.VITE_REQUIRE_LOGIN==='1') setUser(null)
-      else window.location.replace('/app')
+      setUser(undefined)
+      setAuthError('Your private guest session expired. Start a new guest session to continue.')
+      setGuestAttempt(attempt => attempt + 1)
     }
     window.addEventListener('medstory-signin', signedOut)
-    const authPath = '/api/auth/' + (import.meta.env.VITE_REQUIRE_LOGIN==='1' ? 'me' : 'guest')
-    request<{username: string}>(authPath, { signal: controller.signal, method: authPath.endsWith('guest') ? 'POST' : 'GET' })
-      .then(account => setUser(account.username))
+    request<{username: string}>('/api/auth/guest', { signal: controller.signal, method: 'POST' })
+      .then(account => {
+        setAuthError('')
+        setUser(account.username)
+      })
       .catch(e => {
         if (!controller.signal.aborted) {
           setUser(null)
-          if (!e.message.includes('Sign in')) setAuthError(e.message)
+          setAuthError(e instanceof Error ? e.message : 'Could not start a private guest session.')
         }
       })
     return () => { controller.abort(); window.removeEventListener('medstory-signin', signedOut) }
-  }, [])
+  }, [guestAttempt])
   const location = useLocation()
   const reducedMotion = useReducedMotion()
   const currentReport = location.pathname.match(/^\/(?:review|generate|player|map)\/([^/]+)$/)?.[1]
@@ -115,8 +119,17 @@ function AppShell() {
   }, [location.pathname])
 
   if (user === undefined) return <main className="experience" role="status">Opening your workspace…</main>
-  if (!user) return <><header className="landing-bar"><Logo /></header>
-    {authError && <p role="alert">{authError}</p>}<SignIn onSuccess={name => {setUser(name); setAuthError('')}} /></>
+  if (!user) return <main className="experience access-page">
+    <section className="sample-sheet">
+      <h1>Guest session unavailable</h1>
+      <p role="alert">{authError || 'Could not start a private guest session.'}</p>
+      <button className="btn btn-primary" onClick={() => {
+        setAuthError('')
+        setUser(undefined)
+        setGuestAttempt(attempt => attempt + 1)
+      }}>Retry guest access</button>
+    </section>
+  </main>
 
   return <div className="app-shell">
     <header className="topbar">
@@ -127,10 +140,6 @@ function AppShell() {
         <NavLink to={mapPath}><SlidersHorizontal /><span>Health map</span></NavLink>
         <NavLink to="/stories"><Video /><span>Stories</span></NavLink>
         <NavLink to="/settings"><SettingsIcon /><span>Settings</span></NavLink>
-        {import.meta.env.VITE_REQUIRE_LOGIN==='1' && <button className="experience-link" title={user} onClick={async () => {
-          try { await request('/api/auth/logout', { method:'POST' }); setUser(null) }
-          catch (e) { setAuthError(e instanceof Error ? e.message : 'Unable to sign out.') }
-        }}>Sign out</button>}
       </nav>
     </header>
     {authError && <p role="alert">{authError}</p>}
