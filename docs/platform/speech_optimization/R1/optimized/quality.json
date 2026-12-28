@@ -1,0 +1,92 @@
+{
+  "source_verified": true,
+  "diagnosis": "Type 2 diabetes mellitus",
+  "symptoms": [
+    "fatigue",
+    "pain"
+  ],
+  "pain_site": "right foot",
+  "follow_up": "Review the recorded laboratory results with the treating clinician.",
+  "lab_graphic_inputs": [
+    [
+      "HbA1c",
+      "7.6",
+      "%",
+      [
+        "4.0",
+        "5.6"
+      ]
+    ],
+    [
+      "Fasting glucose",
+      "156",
+      "mg/dL",
+      [
+        "70",
+        "99"
+      ]
+    ]
+  ],
+  "all_fact_ids_linked": true,
+  "other_case_markers_absent": true,
+  "organ": "pancreas",
+  "shots": [
+    [
+      "body"
+    ],
+    [
+      "pancreas",
+      "cellular"
+    ],
+    [
+      "pancreas",
+      "cellular"
+    ],
+    [
+      "body"
+    ],
+    [
+      "laboratory"
+    ],
+    [
+      "laboratory"
+    ],
+    [
+      "body"
+    ]
+  ],
+  "animations": [
+    "medstory.cellular-processes",
+    "medstory.insulin-activity"
+  ],
+  "decoded_frames": 1920,
+  "subtitle_cues": 21,
+  "minimum_cue_audio_correlation": 0.9999831724907798,
+  "decoded_audio_samples": 3840000,
+  "frame_hashes": [
+    "7106419934cfb2d4a4dd6e77cc6df89b0814bdf5d9e46718725505cdbd78bec9",
+    "68850077a612d20c495c38815b49ea2d0e6b4161425246b29074cf2a46f915e3",
+    "2e248eb74bb4292acec01b57939b06d31784e74faf807f0ed8744659c519e997",
+    "4deb27df946f41b25124f98b06bb45ae7fd072c1054468e1fc3d5401615eae6f",
+    "26a4c1da71b7b25f7e0812f4343fe34d14c71f863b75c302d075eb6f3314e375",
+    "3f55d106753789b001bbcf64e63925aec5ff8757846c49d1ddec3b8cd0dee20c",
+    "542a43103f3a79028076649ac0dde23648d9844fa7753db0d5798eab76b6ecbe",
+    "cf8c1acd603399a2ce73715a0607f8b0b1cd3c5a9afc8524da6e961e60b3e57e",
+    "8806dd3930cc4aaeaf7793ec7fa856d347ac40562396994e9cf3535521d93ab5",
+    "d956fec67420f841190dc11820fce85880553da44be723340e953f4bf264e289",
+    "60d9cf8b98bbbe7d39783dac11fe5aba77ecb3ca711b010c39b48a6e9abee9a3",
+    "9fcdaee4442eac53903599622925c244550b0afab303e24ec8ef95e6af8ad915",
+    "1d013879b37ada3e8395b8d1d109ab668680977f98f7ba4ddbcbab395101d5a4",
+    "14213ccac649e9459917fc8ba8647abcf273f1de00cb0bc6d4b6ad558a9c6857",
+    "93e57cd1c75ad624a2fab547998454c9867d2567d680df6f1e5815cf9ea85e35",
+    "9c3ba835c52073a419cd71b505621ef59c1aa87fe84136ae45141a6561b9bc23",
+    "efb9fee0f9a0b8875472d6bd9f04c0021102e88e43da4b359ad9a48543786d88",
+    "f11a6651cc1b74f0898352406781fcb184e5b4f055006c5901c755ba87ecea22",
+    "4c8f998e768d42746238f82c9f97d3541bcf0dcccb6e85150697cb42c6d9a6b7",
+    "dfb2a08ca6ca2376f98645e8c93cff967a898cee9cde694a23353a39225a0056",
+    "ec8f898892e848656bec2f7200a89841481b77b118d1e9434290864ca3b640ea"
+  ],
+  "contact_sheet": "R1/optimized/contact.png",
+  "transcript_checked": true,
+  "clinical_validation": false
+}

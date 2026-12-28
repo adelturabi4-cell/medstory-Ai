@@ -1,0 +1,24 @@
+{
+  "health": {
+    "status": "up",
+    "model_status": "experimental",
+    "model_ready": false,
+    "device": "cuda",
+    "epoch": 4,
+    "ocr_ready": true,
+    "ollama_enabled": false,
+    "baseline_available": true
+  },
+  "import_ns": 14592676000,
+  "initialization_ns": 2629747700,
+  "checkpoint": {
+    "checkpoint": "runs/weak-02/best",
+    "sha256": "cef634342240ad935540ba946101c1e8f001428cd90cffa9a9bd3bb55b453381",
+    "device": "auto",
+    "mode": "experimental",
+    "host": "127.0.0.1",
+    "port": 8012
+  },
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "clock": "QueryPerformanceCounter()"
+}

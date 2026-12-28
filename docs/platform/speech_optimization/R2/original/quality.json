@@ -1,0 +1,91 @@
+{
+  "source_verified": true,
+  "diagnosis": "مرض الكلى المزمن",
+  "symptoms": [
+    "دوخة",
+    "ألم"
+  ],
+  "pain_site": "اليد اليسرى",
+  "follow_up": "راجع نتائج المختبر المسجلة مع الطبيب المعالج.",
+  "lab_graphic_inputs": [
+    [
+      "Serum creatinine",
+      "1.62",
+      "mg/dL",
+      [
+        "0.6",
+        "1.2"
+      ]
+    ],
+    [
+      "Potassium",
+      "4.3",
+      "mmol/L",
+      [
+        "3.5",
+        "5.1"
+      ]
+    ]
+  ],
+  "all_fact_ids_linked": true,
+  "other_case_markers_absent": true,
+  "organ": "kidneys",
+  "shots": [
+    [
+      "body"
+    ],
+    [
+      "kidneys",
+      "filtration"
+    ],
+    [
+      "kidneys",
+      "filtration"
+    ],
+    [
+      "body"
+    ],
+    [
+      "laboratory"
+    ],
+    [
+      "laboratory"
+    ],
+    [
+      "body"
+    ]
+  ],
+  "animations": [
+    "medstory.kidney-filtration"
+  ],
+  "decoded_frames": 2614,
+  "subtitle_cues": 19,
+  "minimum_cue_audio_correlation": 0.9999032421289006,
+  "decoded_audio_samples": 5228000,
+  "frame_hashes": [
+    "2b1b02f81199ce2148901f7eed6c75a2bb468af9c9035a74168524f45dcedfd6",
+    "68f336c116b9b88e659cde795ec044416813f6b18ba6af6bca4c39710e04e547",
+    "a5726e844237c96884b48044bff60ba55bf8dffd5a0fa7f4871f2bc434c89294",
+    "f83cbb4430a9a81618560b60736de543b8ee1122d852dae0941e29a59ae04bce",
+    "0a59bb44c02b2740a75ecff10546d321d442084b287fe3b9ab3cd1adc9d56f2b",
+    "483bb9b0263719610e78d17373c81790d41629182b9a9466f8d2396131765807",
+    "ea60427ff8421f99303a3e7e5cbfacb7266e008e5ef7ba43b967e4488914c70d",
+    "edd4c11141b6f1cb06214e4e0c0887ef4a205e3ab274f327aea1d2128bae4a77",
+    "a72df1edcf732c6065ae7e7278c334aa984a790aa814550948526ac676469eea",
+    "0632f1b337b8ff472e3bcee7ed81e9501dc94de2aa6cdbe11ef740b83bdf4682",
+    "086e9c550479f923bdfd5115f5d05d338a018d1440b2462450857ae170874281",
+    "02ad9fccc21eb81d19ec2462283b0473a2d27b503eed6677c8523610070a6677",
+    "b0ecb3ad05197e13a8f86716f983b0a3fbed7d98c03a34a06be32a64a32fe30b",
+    "127f0cf2af4d7f703b79b0c50b63a611111b9faeb3be3e37704df718014f1a4c",
+    "e30a4a945762332e191f12188051b4bc09be11281c06ec8151b9b505cb8132f8",
+    "01d3c2c774d25d65dd16d161aae64faf53b5f6746ab894c7b49fa562bde863b7",
+    "1b2a170bc850a19543a80c01df1e6a02ae3a5c9ff4799c6baa0f5d922f2e13db",
+    "0ee402fb878ac11d7d81b1b01fecc7216ff328b75d120d14729bb8a2b78f1e6e",
+    "4103588a4aff1037a38c63a20d8ef79c34330c88ebb73633e3d1f3a22250d001",
+    "2b7df2a1a212a94121926c921586e7ce5c6425cdefb7c14b8b535fd82c307c82",
+    "1aa46563aaee81e8bcc8ce94dee9580dd1caab40459fe36c93fc822b7649271b"
+  ],
+  "contact_sheet": "R2/original/contact.png",
+  "transcript_checked": true,
+  "clinical_validation": false
+}

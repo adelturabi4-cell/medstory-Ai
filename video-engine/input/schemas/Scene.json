@@ -1,0 +1,199 @@
+{
+  "$defs": {
+    "Bilingual": {
+      "additionalProperties": false,
+      "properties": {
+        "en": {
+          "title": "En",
+          "type": "string"
+        },
+        "ar": {
+          "title": "Ar",
+          "type": "string"
+        }
+      },
+      "required": [
+        "en",
+        "ar"
+      ],
+      "title": "Bilingual",
+      "type": "object"
+    },
+    "SourceRef": {
+      "additionalProperties": false,
+      "properties": {
+        "source_id": {
+          "pattern": "^[a-zA-Z0-9_.-]{1,96}$",
+          "title": "Source Id",
+          "type": "string"
+        },
+        "page": {
+          "title": "Page",
+          "type": "integer"
+        },
+        "start": {
+          "title": "Start",
+          "type": "integer"
+        },
+        "end": {
+          "title": "End",
+          "type": "integer"
+        },
+        "method": {
+          "enum": [
+            "pdf_text",
+            "ocr",
+            "transcription"
+          ],
+          "title": "Method",
+          "type": "string"
+        },
+        "document_sha256": {
+          "title": "Document Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "source_id",
+        "page",
+        "start",
+        "end",
+        "method",
+        "document_sha256"
+      ],
+      "title": "SourceRef",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "scene_type": {
+      "enum": [
+        "documented_condition",
+        "organ_function",
+        "disease_mechanism",
+        "symptom",
+        "laboratory",
+        "lab_education",
+        "history",
+        "negation",
+        "date",
+        "follow_up"
+      ],
+      "title": "Scene Type",
+      "type": "string"
+    },
+    "title": {
+      "$ref": "#/$defs/Bilingual"
+    },
+    "narration_en": {
+      "title": "Narration En",
+      "type": "string"
+    },
+    "narration_ar": {
+      "title": "Narration Ar",
+      "type": "string"
+    },
+    "patient_fact_ids": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Patient Fact Ids",
+      "type": "array"
+    },
+    "medical_evidence_ids": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Medical Evidence Ids",
+      "type": "array"
+    },
+    "source_references": {
+      "items": {
+        "$ref": "#/$defs/SourceRef"
+      },
+      "title": "Source References",
+      "type": "array"
+    },
+    "anatomical_targets": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Anatomical Targets",
+      "type": "array"
+    },
+    "comparison": {
+      "anyOf": [
+        {
+          "enum": [
+            "below",
+            "above",
+            "within",
+            "unavailable"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Comparison"
+    },
+    "scene_id": {
+      "title": "Scene Id",
+      "type": "string"
+    },
+    "duration_seconds": {
+      "maximum": 90,
+      "minimum": 4,
+      "title": "Duration Seconds",
+      "type": "integer"
+    },
+    "camera_instructions": {
+      "enum": [
+        "static_card",
+        "focus_semantic_targets"
+      ],
+      "title": "Camera Instructions",
+      "type": "string"
+    },
+    "animation_instructions": {
+      "enum": [
+        "show_text",
+        "highlight_targets",
+        "illustrate_normal_function",
+        "illustrate_general_mechanism"
+      ],
+      "title": "Animation Instructions",
+      "type": "string"
+    },
+    "on_screen_text": {
+      "$ref": "#/$defs/Bilingual"
+    },
+    "review_status": {
+      "const": "requires_review",
+      "default": "requires_review",
+      "title": "Review Status",
+      "type": "string"
+    }
+  },
+  "required": [
+    "scene_type",
+    "title",
+    "narration_en",
+    "narration_ar",
+    "patient_fact_ids",
+    "medical_evidence_ids",
+    "source_references",
+    "anatomical_targets",
+    "scene_id",
+    "duration_seconds",
+    "camera_instructions",
+    "animation_instructions",
+    "on_screen_text"
+  ],
+  "title": "Scene",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

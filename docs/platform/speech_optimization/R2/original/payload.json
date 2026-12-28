@@ -1,0 +1,599 @@
+{
+  "verified_facts": {
+    "schema_version": "1.0",
+    "review_id": "d0fcbc766fcc4af947b51192ca56490a465674b5bd52aa78",
+    "revision": 9,
+    "facts": [
+      {
+        "fact_id": "f1",
+        "state": "verified",
+        "label": "condition",
+        "text": "مرض الكلى المزمن",
+        "assertion": "documented",
+        "condition_id": "ckd",
+        "measurement": null,
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R2",
+          "page": 1,
+          "start": 49,
+          "end": 65,
+          "method": "transcription",
+          "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+        }
+      },
+      {
+        "fact_id": "f2",
+        "state": "verified",
+        "label": "symptom_type",
+        "text": "دوخة",
+        "assertion": "documented",
+        "condition_id": null,
+        "measurement": null,
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R2",
+          "page": 1,
+          "start": 82,
+          "end": 86,
+          "method": "transcription",
+          "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+        }
+      },
+      {
+        "fact_id": "f3",
+        "state": "verified",
+        "label": "symptom_type",
+        "text": "ألم",
+        "assertion": "documented",
+        "condition_id": null,
+        "measurement": null,
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R2",
+          "page": 1,
+          "start": 103,
+          "end": 106,
+          "method": "transcription",
+          "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+        }
+      },
+      {
+        "fact_id": "f4",
+        "state": "verified",
+        "label": "body_region",
+        "text": "اليد",
+        "assertion": "documented",
+        "condition_id": null,
+        "measurement": null,
+        "symptom_id": "f3",
+        "source": {
+          "source_id": "MS-SPEECH-973-R2",
+          "page": 1,
+          "start": 110,
+          "end": 114,
+          "method": "transcription",
+          "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+        }
+      },
+      {
+        "fact_id": "f5",
+        "state": "verified",
+        "label": "location",
+        "text": "اليد اليسرى",
+        "assertion": "documented",
+        "condition_id": null,
+        "measurement": null,
+        "symptom_id": "f3",
+        "source": {
+          "source_id": "MS-SPEECH-973-R2",
+          "page": 1,
+          "start": 110,
+          "end": 121,
+          "method": "transcription",
+          "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+        }
+      },
+      {
+        "fact_id": "f6",
+        "state": "verified",
+        "label": "laboratory",
+        "text": null,
+        "assertion": null,
+        "condition_id": null,
+        "measurement": {
+          "name": "Serum creatinine",
+          "value": "1.62",
+          "unit": "mg/dL",
+          "reference_interval": [
+            "0.6",
+            "1.2"
+          ],
+          "reference_unit": null,
+          "qualifier": null,
+          "flag": null
+        },
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R2",
+          "page": 1,
+          "start": 137,
+          "end": 176,
+          "method": "transcription",
+          "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+        }
+      },
+      {
+        "fact_id": "f7",
+        "state": "verified",
+        "label": "laboratory",
+        "text": null,
+        "assertion": null,
+        "condition_id": null,
+        "measurement": {
+          "name": "Potassium",
+          "value": "4.3",
+          "unit": "mmol/L",
+          "reference_interval": [
+            "3.5",
+            "5.1"
+          ],
+          "reference_unit": null,
+          "qualifier": null,
+          "flag": null
+        },
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R2",
+          "page": 1,
+          "start": 177,
+          "end": 209,
+          "method": "transcription",
+          "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+        }
+      },
+      {
+        "fact_id": "f8",
+        "state": "verified",
+        "label": "follow_up",
+        "text": "راجع نتائج المختبر المسجلة مع الطبيب المعالج.",
+        "assertion": null,
+        "condition_id": null,
+        "measurement": null,
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R2",
+          "page": 1,
+          "start": 223,
+          "end": 268,
+          "method": "transcription",
+          "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+        }
+      }
+    ]
+  },
+  "video_plan": {
+    "schema_version": "1.0",
+    "revision": 9,
+    "strategy": "template",
+    "fallback_reason": null,
+    "scenes": [
+      {
+        "scene_type": "documented_condition",
+        "title": {
+          "en": "Documented conditions",
+          "ar": "الحالات الموثقة"
+        },
+        "narration_en": "Let’s walk through what your report says. Your report lists chronic kidney disease.",
+        "narration_ar": "لنراجع معًا ما ورد في تقريرك. يذكر تقريرك مرض الكلى المزمن.",
+        "patient_fact_ids": [
+          "f1"
+        ],
+        "medical_evidence_ids": [],
+        "source_references": [
+          {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 49,
+            "end": 65,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          }
+        ],
+        "anatomical_targets": [],
+        "comparison": null,
+        "scene_id": "scene-01",
+        "duration_seconds": 8,
+        "camera_instructions": "static_card",
+        "animation_instructions": "show_text",
+        "on_screen_text": {
+          "en": "chronic kidney disease",
+          "ar": "مرض الكلى المزمن"
+        },
+        "review_status": "requires_review"
+      },
+      {
+        "scene_type": "organ_function",
+        "title": {
+          "en": "How it normally works",
+          "ar": "كيف يعمل العضو عادةً"
+        },
+        "narration_en": "How does this organ work? The kidneys filter the blood, removing waste and extra fluid.",
+        "narration_ar": "كيف يعمل هذا العضو عادةً؟ تصفّي الكليتان الدم وتزيلان الفضلات والسوائل الزائدة.",
+        "patient_fact_ids": [],
+        "medical_evidence_ids": [
+          "ckd.function"
+        ],
+        "source_references": [],
+        "anatomical_targets": [
+          "kidneys",
+          "nephrons"
+        ],
+        "comparison": null,
+        "scene_id": "scene-02",
+        "duration_seconds": 7,
+        "camera_instructions": "focus_semantic_targets",
+        "animation_instructions": "illustrate_normal_function",
+        "on_screen_text": {
+          "en": "How it normally works",
+          "ar": "كيف يعمل العضو عادةً"
+        },
+        "review_status": "requires_review"
+      },
+      {
+        "scene_type": "disease_mechanism",
+        "title": {
+          "en": "What can change",
+          "ar": "ما الذي قد يتغيّر"
+        },
+        "narration_en": "What can change? Chronic kidney disease is a long-term problem with the kidneys’ ability to filter blood. When kidney filtering is reduced, waste and extra fluid can build up.",
+        "narration_ar": "ما الذي قد يتغيّر بشكل عام؟ مرض الكلى المزمن مشكلة طويلة الأمد تؤثر في قدرة الكليتين على تصفية الدم. عندما تقل قدرة الكليتين على التصفية، قد تتراكم الفضلات والسوائل الزائدة.",
+        "patient_fact_ids": [],
+        "medical_evidence_ids": [
+          "ckd.definition",
+          "ckd.mechanism"
+        ],
+        "source_references": [],
+        "anatomical_targets": [
+          "kidneys",
+          "nephrons"
+        ],
+        "comparison": null,
+        "scene_id": "scene-03",
+        "duration_seconds": 13,
+        "camera_instructions": "focus_semantic_targets",
+        "animation_instructions": "illustrate_general_mechanism",
+        "on_screen_text": {
+          "en": "What can change",
+          "ar": "ما الذي قد يتغيّر"
+        },
+        "review_status": "requires_review"
+      },
+      {
+        "scene_type": "symptom",
+        "title": {
+          "en": "Reported symptoms",
+          "ar": "الأعراض المذكورة"
+        },
+        "narration_en": "Your report notes dizziness. It also notes pain in the left hand.",
+        "narration_ar": "ورد في التقرير دوخة وألم في اليد اليسرى.",
+        "patient_fact_ids": [
+          "f2",
+          "f3",
+          "f5",
+          "f4"
+        ],
+        "medical_evidence_ids": [],
+        "source_references": [
+          {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 82,
+            "end": 86,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          },
+          {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 103,
+            "end": 106,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          },
+          {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 110,
+            "end": 121,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          },
+          {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 110,
+            "end": 114,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          }
+        ],
+        "anatomical_targets": [],
+        "comparison": null,
+        "scene_id": "scene-04",
+        "duration_seconds": 6,
+        "camera_instructions": "static_card",
+        "animation_instructions": "show_text",
+        "on_screen_text": {
+          "en": "Reported symptoms",
+          "ar": "الأعراض المذكورة"
+        },
+        "review_status": "requires_review"
+      },
+      {
+        "scene_type": "laboratory",
+        "title": {
+          "en": "Serum creatinine",
+          "ar": "كرياتينين المصل"
+        },
+        "narration_en": "Now, your lab results. Creatinine is waste from normal muscle activity. Measuring it helps check kidney function. Your serum creatinine was 1.62 milligrams per deciliter. That’s above the stated range of 0.6 to 1.2.",
+        "narration_ar": "لننتقل إلى نتائج الفحوص. الكرياتينين ناتج عن النشاط الطبيعي للعضلات، ويُستخدم قياسه عند تقييم وظائف الكلى. بلغت نتيجة فحص كرياتينين المصل 1.62 مليغرام لكل ديسيلتر. وهي أعلى من المجال المرجعي من 0.6 إلى 1.2.",
+        "patient_fact_ids": [
+          "f6"
+        ],
+        "medical_evidence_ids": [
+          "lab.creatinine"
+        ],
+        "source_references": [
+          {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 137,
+            "end": 176,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          }
+        ],
+        "anatomical_targets": [
+          "kidneys"
+        ],
+        "comparison": "above",
+        "scene_id": "scene-05",
+        "duration_seconds": 15,
+        "camera_instructions": "focus_semantic_targets",
+        "animation_instructions": "highlight_targets",
+        "on_screen_text": {
+          "en": "Serum creatinine · 1.62 mg/dL · 0.6–1.2",
+          "ar": "كرياتينين المصل · 1.62 mg/dL · 0.6–1.2"
+        },
+        "review_status": "requires_review"
+      },
+      {
+        "scene_type": "laboratory",
+        "title": {
+          "en": "Potassium",
+          "ar": "البوتاسيوم"
+        },
+        "narration_en": "This test measures potassium in your blood. Your potassium was 4.3 millimoles per liter. That’s within the stated range of 3.5 to 5.1.",
+        "narration_ar": "يقيس هذا الفحص كمية البوتاسيوم في الدم. بلغت نتيجة فحص البوتاسيوم 4.3 مليمول لكل لتر. وهي ضمن المجال المرجعي من 3.5 إلى 5.1.",
+        "patient_fact_ids": [
+          "f7"
+        ],
+        "medical_evidence_ids": [
+          "lab.potassium"
+        ],
+        "source_references": [
+          {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 177,
+            "end": 209,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          }
+        ],
+        "anatomical_targets": [
+          "bloodstream"
+        ],
+        "comparison": "within",
+        "scene_id": "scene-06",
+        "duration_seconds": 10,
+        "camera_instructions": "focus_semantic_targets",
+        "animation_instructions": "highlight_targets",
+        "on_screen_text": {
+          "en": "Potassium · 4.3 mmol/L · 3.5–5.1",
+          "ar": "البوتاسيوم · 4.3 mmol/L · 3.5–5.1"
+        },
+        "review_status": "requires_review"
+      },
+      {
+        "scene_type": "follow_up",
+        "title": {
+          "en": "Follow-up and recap",
+          "ar": "المتابعة والخلاصة"
+        },
+        "narration_en": "To recap, your report lists chronic kidney disease. For follow-up, it asks you to review the recorded laboratory results with the treating clinician.",
+        "narration_ar": "باختصار، يذكر تقريرك مرض الكلى المزمن. وفي قسم المتابعة، وردت هذه التوصية. راجع نتائج المختبر المسجلة مع الطبيب المعالج.",
+        "patient_fact_ids": [
+          "f8",
+          "f1"
+        ],
+        "medical_evidence_ids": [],
+        "source_references": [
+          {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 223,
+            "end": 268,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          },
+          {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 49,
+            "end": 65,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          }
+        ],
+        "anatomical_targets": [],
+        "comparison": null,
+        "scene_id": "scene-07",
+        "duration_seconds": 10,
+        "camera_instructions": "static_card",
+        "animation_instructions": "show_text",
+        "on_screen_text": {
+          "en": "Recorded follow-up",
+          "ar": "المتابعة المذكورة"
+        },
+        "review_status": "requires_review"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "ckd.function",
+        "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work",
+        "publisher": "NIDDK",
+        "locator": "L171",
+        "excerpt": "Your kidneys remove wastes and extra fluid from your body.",
+        "en": "The kidneys filter the blood, removing waste and extra fluid.",
+        "ar": "تصفّي الكليتان الدم وتزيلان الفضلات والسوائل الزائدة."
+      },
+      {
+        "id": "ckd.definition",
+        "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/what-is-chronic-kidney-disease",
+        "publisher": "NIDDK",
+        "locator": "L130",
+        "excerpt": "prevents them from filtering blood the way they should",
+        "en": "Chronic kidney disease is a long-term problem with the kidneys’ ability to filter blood.",
+        "ar": "مرض الكلى المزمن مشكلة طويلة الأمد تؤثر في قدرة الكليتين على تصفية الدم."
+      },
+      {
+        "id": "ckd.mechanism",
+        "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/what-is-chronic-kidney-disease",
+        "publisher": "NIDDK",
+        "locator": "L130",
+        "excerpt": "waste and extra fluid can build up in your body",
+        "en": "When kidney filtering is reduced, waste and extra fluid can build up.",
+        "ar": "عندما تقل قدرة الكليتين على التصفية، قد تتراكم الفضلات والسوائل الزائدة."
+      },
+      {
+        "id": "lab.creatinine",
+        "url": "https://medlineplus.gov/lab-tests/creatinine-test/",
+        "publisher": "MedlinePlus",
+        "locator": "L46",
+        "excerpt": "Creatinine is a normal waste product in your body.",
+        "en": "Creatinine is a waste product from normal muscle activity. Its measurement is used when checking kidney function.",
+        "ar": "الكرياتينين ناتج عن النشاط الطبيعي للعضلات، ويُستخدم قياسه عند تقييم وظائف الكلى."
+      },
+      {
+        "id": "lab.potassium",
+        "url": "https://medlineplus.gov/lab-tests/potassium-blood-test/",
+        "publisher": "MedlinePlus",
+        "locator": "L51",
+        "excerpt": "A potassium blood test measures the amount of potassium in your blood.",
+        "en": "This test measures the amount of potassium in the blood.",
+        "ar": "يقيس هذا الفحص كمية البوتاسيوم في الدم."
+      }
+    ],
+    "review_status": "requires_review"
+  },
+  "source": {
+    "fictional": true,
+    "simulated_review": true,
+    "clinical_validation": false,
+    "source_id": "MS-SPEECH-973-R2",
+    "sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e",
+    "source_review": {
+      "revision": 0,
+      "complete": true,
+      "source_checked": true,
+      "pages": [
+        {
+          "page": 1,
+          "text": "تقرير خيالي للاختبار فقط\nالتاريخ المرضي\nالتشخيص: مرض الكلى المزمن.\nيشكو المريض من دوخة.\nيشكو المريض من ألم في اليد اليسرى.\nنتائج المختبر\nSerum creatinine 1.62 mg/dL (0.6 - 1.2)\nPotassium 4.3 mmol/L (3.5 - 5.1)\nخطة المتابعة\nراجع نتائج المختبر المسجلة مع الطبيب المعالج.\nPage 1\n"
+        }
+      ]
+    },
+    "pages": [
+      {
+        "page": 1,
+        "text": "تقرير خيالي للاختبار فقط\nالتاريخ المرضي\nالتشخيص: مرض الكلى المزمن.\nيشكو المريض من دوخة.\nيشكو المريض من ألم في اليد اليسرى.\nنتائج المختبر\nSerum creatinine 1.62 mg/dL (0.6 - 1.2)\nPotassium 4.3 mmol/L (3.5 - 5.1)\nخطة المتابعة\nراجع نتائج المختبر المسجلة مع الطبيب المعالج.\nPage 1\n"
+      }
+    ],
+    "decisions": [
+      {
+        "revision": 1,
+        "fact_id": "f1",
+        "action": "verified",
+        "source_checked": true
+      },
+      {
+        "revision": 2,
+        "fact_id": "f2",
+        "action": "verified",
+        "source_checked": true
+      },
+      {
+        "revision": 3,
+        "fact_id": "f3",
+        "action": "verified",
+        "source_checked": true
+      },
+      {
+        "revision": 4,
+        "fact_id": "f6",
+        "action": "verified",
+        "source_checked": true,
+        "checked_fields": [
+          "flag",
+          "name",
+          "qualifier",
+          "reference_interval",
+          "reference_unit",
+          "unit",
+          "value"
+        ],
+        "decimal_checked": true
+      },
+      {
+        "revision": 5,
+        "fact_id": "f7",
+        "action": "verified",
+        "source_checked": true,
+        "checked_fields": [
+          "flag",
+          "name",
+          "qualifier",
+          "reference_interval",
+          "reference_unit",
+          "unit",
+          "value"
+        ],
+        "decimal_checked": true
+      },
+      {
+        "revision": 6,
+        "fact_id": "f8",
+        "action": "verified",
+        "source_checked": true
+      },
+      {
+        "revision": 7,
+        "fact_id": "f4",
+        "action": "verified",
+        "source_checked": true
+      },
+      {
+        "revision": 8,
+        "fact_id": "f5",
+        "action": "verified",
+        "source_checked": true
+      }
+    ]
+  },
+  "languages": [
+    "ar"
+  ]
+}

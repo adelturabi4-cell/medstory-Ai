@@ -1,0 +1,5289 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "MedStory AI",
+    "description": "Educational use only. Check the original source and review uncertainty before use.",
+    "version": "2.0.0"
+  },
+  "paths": {
+    "/health": {
+      "get": {
+        "summary": "Health",
+        "operationId": "health_health_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result_Health_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/symptoms": {
+      "post": {
+        "summary": "Symptoms",
+        "operationId": "symptoms_v1_symptoms_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SymptomRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result_Symptoms_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/symptoms/pain-locations": {
+      "post": {
+        "summary": "Symptom Locations",
+        "description": "Patient-written text. All returned locations require review.",
+        "operationId": "symptom_locations_v1_symptoms_pain_locations_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SymptomRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/fact-reviews/{review_id}/pain-locations": {
+      "get": {
+        "summary": "Pain Locations",
+        "description": "Return current candidates and a separately verified list.",
+        "operationId": "pain_locations_v1_fact_reviews__review_id__pain_locations_get",
+        "parameters": [
+          {
+            "name": "review_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Review Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Unprocessable Content"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Service Unavailable"
+          }
+        }
+      }
+    },
+    "/v1/fact-reviews/{review_id}/platform": {
+      "get": {
+        "summary": "Platform View",
+        "description": "Project a single revision. A summary requires a complete publication-ready review.",
+        "operationId": "platform_view_v1_fact_reviews__review_id__platform_get",
+        "parameters": [
+          {
+            "name": "review_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Review Id"
+            }
+          },
+          {
+            "name": "revision",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Revision"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Unprocessable Content"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Service Unavailable"
+          }
+        }
+      }
+    },
+    "/v1/conditions": {
+      "get": {
+        "summary": "Conditions",
+        "operationId": "conditions_v1_conditions_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result_CatalogResponse_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/documents": {
+      "post": {
+        "summary": "Documents",
+        "operationId": "documents_v1_documents_post",
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "$ref": "#/components/schemas/Body_documents_v1_documents_post"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result_Report_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/fact-reviews/{review_id}": {
+      "get": {
+        "summary": "Review",
+        "description": "Return the original extraction, including OCR evidence, and all decisions.",
+        "operationId": "review_v1_fact_reviews__review_id__get",
+        "parameters": [
+          {
+            "name": "review_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Review Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result_Review_"
+                }
+              }
+            }
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Unprocessable Content"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Service Unavailable"
+          }
+        }
+      }
+    },
+    "/v1/fact-reviews/{review_id}/decisions": {
+      "post": {
+        "summary": "Decide",
+        "description": "Apply one explicit decision to one fact at the supplied revision.",
+        "operationId": "decide_v1_fact_reviews__review_id__decisions_post",
+        "parameters": [
+          {
+            "name": "review_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Review Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Decision"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result_Review_"
+                }
+              }
+            }
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Unprocessable Content"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Service Unavailable"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Conflict"
+          }
+        }
+      }
+    },
+    "/v1/symptom-reviews": {
+      "post": {
+        "summary": "Symptom Review",
+        "description": "Review a written patient statement as its own one-page transcription.",
+        "operationId": "symptom_review_v1_symptom_reviews_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SymptomRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result_Review_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/fact-reviews/{review_id}/source-review": {
+      "post": {
+        "summary": "Review Source",
+        "description": "Attest that every page was checked against the original. Edits reset fact decisions.",
+        "operationId": "review_source_v1_fact_reviews__review_id__source_review_post",
+        "parameters": [
+          {
+            "name": "review_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Review Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SourceReview"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result_Review_"
+                }
+              }
+            }
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Unprocessable Content"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Service Unavailable"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Conflict"
+          }
+        }
+      }
+    },
+    "/v1/fact-reviews/{review_id}/publication": {
+      "post": {
+        "summary": "Publication",
+        "description": "Return the deterministic export only after source and individual fact review.",
+        "operationId": "publication_v1_fact_reviews__review_id__publication_post",
+        "parameters": [
+          {
+            "name": "review_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Review Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PlanningRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result_VideoPlan_"
+                }
+              }
+            }
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Unprocessable Content"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Service Unavailable"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Conflict"
+          }
+        }
+      }
+    },
+    "/v1/verified-facts/{review_id}": {
+      "get": {
+        "summary": "Facts",
+        "description": "Return accepted patient facts only. Unreviewed evidence stays in the review.",
+        "operationId": "facts_v1_verified_facts__review_id__get",
+        "parameters": [
+          {
+            "name": "review_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Review Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result_VerifiedFacts_"
+                }
+              }
+            }
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Unprocessable Content"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Service Unavailable"
+          }
+        }
+      }
+    },
+    "/v1/fact-reviews/{review_id}/video-script": {
+      "post": {
+        "summary": "Verified Script",
+        "description": "Use only accepted current facts at this revision for patient-specific narration.",
+        "operationId": "verified_script_v1_fact_reviews__review_id__video_script_post",
+        "parameters": [
+          {
+            "name": "review_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Review Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ScriptRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result_VerifiedScript_"
+                }
+              }
+            }
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Unprocessable Content"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Service Unavailable"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Conflict"
+          }
+        }
+      }
+    },
+    "/v1/fact-reviews/{review_id}/understanding": {
+      "post": {
+        "summary": "Understanding",
+        "description": "Bilingual summary and evidence cards for a current, accepted fact snapshot.",
+        "operationId": "understanding_v1_fact_reviews__review_id__understanding_post",
+        "parameters": [
+          {
+            "name": "review_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Review Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PlanningRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result_Understanding_"
+                }
+              }
+            }
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Unprocessable Content"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Service Unavailable"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Conflict"
+          }
+        }
+      }
+    },
+    "/v1/fact-reviews/{review_id}/video-plan": {
+      "post": {
+        "summary": "Video Plan",
+        "description": "Create a bilingual scene plan. No client-supplied facts or free-text prompts.",
+        "operationId": "video_plan_v1_fact_reviews__review_id__video_plan_post",
+        "parameters": [
+          {
+            "name": "review_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Review Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PlanningRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result_VideoPlan_"
+                }
+              }
+            }
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Unprocessable Content"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Service Unavailable"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Conflict"
+          }
+        }
+      }
+    },
+    "/v1/fact-reviews/{review_id}/story": {
+      "post": {
+        "summary": "Medical Story",
+        "description": "Create a deterministic bilingual story using the existing 3D video-plan contract.",
+        "operationId": "medical_story_v1_fact_reviews__review_id__story_post",
+        "parameters": [
+          {
+            "name": "review_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Review Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PlanningRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result_VideoPlan_"
+                }
+              }
+            }
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Unprocessable Content"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Service Unavailable"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Conflict"
+          }
+        }
+      }
+    },
+    "/v1/fact-reviews/{review_id}/experimental-explanations": {
+      "post": {
+        "summary": "Experimental Explanations",
+        "description": "Opt-in bilingual drafting. Return only validated narration and fallback reasons.",
+        "operationId": "experimental_explanations_v1_fact_reviews__review_id__experimental_explanations_post",
+        "parameters": [
+          {
+            "name": "review_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Review Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ExplanationRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result_ExplanationResult_"
+                }
+              }
+            }
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Unprocessable Content"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Service Unavailable"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            },
+            "description": "Conflict"
+          }
+        }
+      }
+    },
+    "/v1/transcription": {
+      "post": {
+        "summary": "Transcription",
+        "description": "Recompute offsets for edited pages. Original PDF boxes no longer apply.",
+        "operationId": "transcription_v1_transcription_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TimelineRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result_Report_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/timeline": {
+      "post": {
+        "summary": "Organize",
+        "operationId": "organize_v1_timeline_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TimelineRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result_Timeline_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/explain": {
+      "post": {
+        "summary": "Explain",
+        "operationId": "explain_v1_explain_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EducationRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result_EducationResponse_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/video-script": {
+      "post": {
+        "summary": "Script",
+        "description": "General educational examples. Patient-specific scripts require an accepted review.",
+        "operationId": "script_v1_video_script_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EducationRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result_VideoResponse_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Anatomy": {
+        "properties": {
+          "system": {
+            "type": "string",
+            "title": "System"
+          },
+          "region": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Region"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "system",
+          "region"
+        ],
+        "title": "Anatomy"
+      },
+      "AuditEntry": {
+        "properties": {
+          "revision": {
+            "type": "integer",
+            "title": "Revision"
+          },
+          "timestamp": {
+            "type": "string",
+            "title": "Timestamp"
+          },
+          "decision": {
+            "$ref": "#/components/schemas/Decision"
+          },
+          "before": {
+            "$ref": "#/components/schemas/Fact"
+          },
+          "after": {
+            "$ref": "#/components/schemas/Fact"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "revision",
+          "timestamp",
+          "decision",
+          "before",
+          "after"
+        ],
+        "title": "AuditEntry"
+      },
+      "Bilingual": {
+        "properties": {
+          "en": {
+            "type": "string",
+            "title": "En"
+          },
+          "ar": {
+            "type": "string",
+            "title": "Ar"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "en",
+          "ar"
+        ],
+        "title": "Bilingual"
+      },
+      "Body_documents_v1_documents_post": {
+        "properties": {
+          "file": {
+            "type": "string",
+            "format": "binary",
+            "contentMediaType": "application/octet-stream",
+            "title": "File"
+          },
+          "source_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_.-]{1,96}$",
+            "title": "Source Id"
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "text_only",
+              "trained",
+              "synthetic_demo",
+              "baseline_rules",
+              "experimental"
+            ],
+            "title": "Mode",
+            "default": "text_only"
+          },
+          "language": {
+            "type": "string",
+            "enum": [
+              "en",
+              "ar",
+              "mixed"
+            ],
+            "title": "Language",
+            "default": "mixed"
+          },
+          "force_ocr": {
+            "type": "boolean",
+            "title": "Force Ocr",
+            "default": false
+          },
+          "fact_review": {
+            "type": "boolean",
+            "title": "Fact Review",
+            "default": false
+          }
+        },
+        "type": "object",
+        "required": [
+          "file",
+          "source_id"
+        ],
+        "title": "Body_documents_v1_documents_post"
+      },
+      "Candidate": {
+        "properties": {
+          "fact_id": {
+            "type": "string",
+            "title": "Fact Id"
+          },
+          "state": {
+            "type": "string",
+            "enum": [
+              "extracted",
+              "requires_review",
+              "verified",
+              "corrected",
+              "rejected"
+            ],
+            "title": "State"
+          },
+          "label": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "body_region",
+                  "symptom_type",
+                  "location",
+                  "pain_severity",
+                  "duration",
+                  "spread",
+                  "condition"
+                ]
+              },
+              {
+                "type": "string",
+                "enum": [
+                  "laboratory",
+                  "event_date",
+                  "follow_up"
+                ]
+              }
+            ],
+            "title": "Label"
+          },
+          "text": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Text"
+          },
+          "assertion": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "documented",
+                  "negated",
+                  "uncertain",
+                  "historical",
+                  "family_history",
+                  "unknown"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Assertion"
+          },
+          "condition_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Condition Id"
+          },
+          "measurement": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Measurement"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "symptom_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Symptom Id"
+          },
+          "source": {
+            "$ref": "#/components/schemas/SourceRef"
+          },
+          "issues": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Issues"
+          },
+          "blocked": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Blocked"
+          },
+          "original_quote": {
+            "type": "string",
+            "title": "Original Quote"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "fact_id",
+          "state",
+          "label",
+          "text",
+          "assertion",
+          "condition_id",
+          "measurement",
+          "symptom_id",
+          "source",
+          "issues",
+          "blocked",
+          "original_quote"
+        ],
+        "title": "Candidate"
+      },
+      "CatalogEntry": {
+        "properties": {
+          "name": {
+            "additionalProperties": {
+              "type": "string"
+            },
+            "type": "object",
+            "title": "Name"
+          },
+          "aliases": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Aliases"
+          },
+          "anatomy": {
+            "$ref": "#/components/schemas/Anatomy"
+          },
+          "definition": {
+            "additionalProperties": {
+              "type": "string"
+            },
+            "type": "object",
+            "title": "Definition"
+          },
+          "reference": {
+            "type": "string",
+            "title": "Reference"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "name",
+          "aliases",
+          "anatomy",
+          "definition",
+          "reference"
+        ],
+        "title": "CatalogEntry"
+      },
+      "CatalogResponse": {
+        "properties": {
+          "conditions": {
+            "additionalProperties": {
+              "$ref": "#/components/schemas/CatalogEntry"
+            },
+            "type": "object",
+            "title": "Conditions"
+          },
+          "scope": {
+            "type": "string",
+            "const": "general_education",
+            "title": "Scope"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "conditions",
+          "scope"
+        ],
+        "title": "CatalogResponse"
+      },
+      "Cell": {
+        "properties": {
+          "start": {
+            "type": "integer",
+            "title": "Start"
+          },
+          "end": {
+            "type": "integer",
+            "title": "End"
+          },
+          "text": {
+            "type": "string",
+            "title": "Text"
+          },
+          "box": {
+            "items": {
+              "type": "number"
+            },
+            "type": "array",
+            "title": "Box"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "start",
+          "end",
+          "text"
+        ],
+        "title": "Cell"
+      },
+      "Check": {
+        "properties": {
+          "scene_id": {
+            "type": "string",
+            "title": "Scene Id"
+          },
+          "language": {
+            "type": "string",
+            "enum": [
+              "en",
+              "ar"
+            ],
+            "title": "Language"
+          },
+          "result": {
+            "type": "string",
+            "enum": [
+              "accepted",
+              "template_fallback"
+            ],
+            "title": "Result"
+          },
+          "reasons": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Reasons"
+          },
+          "latency_ms": {
+            "type": "number",
+            "title": "Latency Ms"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "scene_id",
+          "language",
+          "result",
+          "reasons",
+          "latency_ms"
+        ],
+        "title": "Check"
+      },
+      "Citation": {
+        "properties": {
+          "start": {
+            "type": "integer",
+            "title": "Start"
+          },
+          "end": {
+            "type": "integer",
+            "title": "End"
+          },
+          "quote": {
+            "type": "string",
+            "title": "Quote"
+          },
+          "page": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Page"
+          },
+          "source_id": {
+            "type": "string",
+            "title": "Source Id"
+          },
+          "source_kind": {
+            "type": "string",
+            "enum": [
+              "patient",
+              "document"
+            ],
+            "title": "Source Kind"
+          },
+          "event_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Event Date"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "start",
+          "end",
+          "quote",
+          "page",
+          "source_id",
+          "source_kind",
+          "event_date"
+        ],
+        "title": "Citation"
+      },
+      "ClinicalObservation": {
+        "properties": {
+          "page": {
+            "type": "integer",
+            "title": "Page"
+          },
+          "symptom": {
+            "$ref": "#/components/schemas/Mention"
+          },
+          "assertion": {
+            "type": "string",
+            "title": "Assertion"
+          },
+          "location": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Mention"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "duration": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Mention"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "severity": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Mention"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "pain_score": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Mention"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "spread": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Mention"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "review_required": {
+            "type": "boolean",
+            "title": "Review Required"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "page",
+          "symptom",
+          "assertion",
+          "location",
+          "duration",
+          "severity",
+          "pain_score",
+          "spread",
+          "review_required"
+        ],
+        "title": "ClinicalObservation"
+      },
+      "Correction": {
+        "properties": {
+          "start": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Start"
+          },
+          "text": {
+            "type": "string",
+            "maxLength": 500,
+            "minLength": 1,
+            "title": "Text"
+          },
+          "label": {
+            "type": "string",
+            "enum": [
+              "condition",
+              "symptom_type",
+              "duration",
+              "location",
+              "body_region",
+              "spread",
+              "pain_severity"
+            ],
+            "title": "Label"
+          },
+          "assertion": {
+            "type": "string",
+            "enum": [
+              "documented",
+              "negated",
+              "uncertain",
+              "historical",
+              "family_history",
+              "unknown"
+            ],
+            "title": "Assertion"
+          },
+          "excluded": {
+            "type": "boolean",
+            "title": "Excluded",
+            "default": false
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "start",
+          "text",
+          "label",
+          "assertion"
+        ],
+        "title": "Correction"
+      },
+      "Decision": {
+        "properties": {
+          "revision": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Revision"
+          },
+          "fact_id": {
+            "type": "string",
+            "pattern": "^f[1-9][0-9]*$",
+            "title": "Fact Id"
+          },
+          "action": {
+            "type": "string",
+            "enum": [
+              "verified",
+              "corrected",
+              "rejected"
+            ],
+            "title": "Action"
+          },
+          "source_checked": {
+            "type": "boolean",
+            "title": "Source Checked"
+          },
+          "decimal_checked": {
+            "type": "boolean",
+            "title": "Decimal Checked",
+            "default": false
+          },
+          "checked_fields": {
+            "items": {
+              "type": "string",
+              "enum": [
+                "name",
+                "value",
+                "qualifier",
+                "unit",
+                "reference_interval",
+                "reference_unit",
+                "flag"
+              ]
+            },
+            "type": "array",
+            "maxItems": 7,
+            "title": "Checked Fields"
+          },
+          "correction": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/LabCorrection"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "revision",
+          "fact_id",
+          "action",
+          "source_checked"
+        ],
+        "title": "Decision"
+      },
+      "Definition": {
+        "properties": {
+          "term": {
+            "type": "string",
+            "title": "Term"
+          },
+          "condition_id": {
+            "type": "string",
+            "title": "Condition Id"
+          },
+          "general_meaning": {
+            "type": "string",
+            "title": "General Meaning"
+          },
+          "reference": {
+            "type": "string",
+            "title": "Reference"
+          },
+          "scope": {
+            "type": "string",
+            "const": "general_education",
+            "title": "Scope"
+          },
+          "anatomy": {
+            "$ref": "#/components/schemas/Anatomy"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "term",
+          "condition_id",
+          "general_meaning",
+          "reference",
+          "scope",
+          "anatomy"
+        ],
+        "title": "Definition"
+      },
+      "EducationRequest": {
+        "properties": {
+          "sources": {
+            "items": {
+              "$ref": "#/components/schemas/ReviewedSource"
+            },
+            "type": "array",
+            "maxItems": 10,
+            "minItems": 1,
+            "title": "Sources"
+          },
+          "language": {
+            "type": "string",
+            "enum": [
+              "ar",
+              "en"
+            ],
+            "title": "Language"
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "template",
+              "ollama"
+            ],
+            "title": "Mode",
+            "default": "template"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "sources",
+          "language"
+        ],
+        "title": "EducationRequest"
+      },
+      "EducationResponse": {
+        "properties": {
+          "language": {
+            "type": "string",
+            "enum": [
+              "ar",
+              "en"
+            ],
+            "title": "Language"
+          },
+          "generator": {
+            "type": "string",
+            "title": "Generator"
+          },
+          "review_required": {
+            "type": "boolean",
+            "title": "Review Required"
+          },
+          "explanations": {
+            "items": {
+              "$ref": "#/components/schemas/Explanation"
+            },
+            "type": "array",
+            "title": "Explanations"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "language",
+          "generator",
+          "review_required",
+          "explanations"
+        ],
+        "title": "EducationResponse"
+      },
+      "Event": {
+        "properties": {
+          "start": {
+            "type": "integer",
+            "title": "Start"
+          },
+          "end": {
+            "type": "integer",
+            "title": "End"
+          },
+          "text": {
+            "type": "string",
+            "title": "Text"
+          },
+          "source_id": {
+            "type": "string",
+            "title": "Source Id"
+          },
+          "source_kind": {
+            "type": "string",
+            "enum": [
+              "patient",
+              "document"
+            ],
+            "title": "Source Kind"
+          },
+          "page": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Page"
+          },
+          "event_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Event Date"
+          },
+          "date_basis": {
+            "type": "string",
+            "enum": [
+              "text_date_unconfirmed",
+              "unknown",
+              "invalid",
+              "ambiguous",
+              "provided"
+            ],
+            "title": "Date Basis"
+          },
+          "condition_mentions": {
+            "items": {
+              "$ref": "#/components/schemas/Mention"
+            },
+            "type": "array",
+            "title": "Condition Mentions"
+          },
+          "observations": {
+            "items": {
+              "$ref": "#/components/schemas/Observation"
+            },
+            "type": "array",
+            "title": "Observations"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "start",
+          "end",
+          "text",
+          "source_id",
+          "source_kind",
+          "page",
+          "event_date",
+          "date_basis",
+          "condition_mentions",
+          "observations"
+        ],
+        "title": "Event"
+      },
+      "Evidence": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "url": {
+            "type": "string",
+            "title": "Url"
+          },
+          "publisher": {
+            "type": "string",
+            "title": "Publisher"
+          },
+          "locator": {
+            "type": "string",
+            "title": "Locator"
+          },
+          "excerpt": {
+            "type": "string",
+            "title": "Excerpt"
+          },
+          "en": {
+            "type": "string",
+            "title": "En"
+          },
+          "ar": {
+            "type": "string",
+            "title": "Ar"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "url",
+          "publisher",
+          "locator",
+          "excerpt",
+          "en",
+          "ar"
+        ],
+        "title": "Evidence"
+      },
+      "Explanation": {
+        "properties": {
+          "warnings": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Warnings"
+          },
+          "corrections": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "type": "array",
+            "title": "Corrections"
+          },
+          "source": {
+            "$ref": "#/components/schemas/Citation"
+          },
+          "simplified": {
+            "type": "string",
+            "title": "Simplified"
+          },
+          "glossary": {
+            "items": {
+              "$ref": "#/components/schemas/Gloss"
+            },
+            "type": "array",
+            "title": "Glossary"
+          },
+          "question": {
+            "type": "string",
+            "title": "Question"
+          },
+          "condition_mentions": {
+            "items": {
+              "$ref": "#/components/schemas/Mention"
+            },
+            "type": "array",
+            "title": "Condition Mentions"
+          },
+          "educational_definitions": {
+            "items": {
+              "$ref": "#/components/schemas/Definition"
+            },
+            "type": "array",
+            "title": "Educational Definitions"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "warnings",
+          "corrections",
+          "source",
+          "simplified",
+          "glossary",
+          "question",
+          "condition_mentions",
+          "educational_definitions"
+        ],
+        "title": "Explanation"
+      },
+      "ExplanationRequest": {
+        "properties": {
+          "revision": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Revision"
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "free",
+              "constrained"
+            ],
+            "title": "Mode",
+            "default": "constrained"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "revision"
+        ],
+        "title": "ExplanationRequest"
+      },
+      "ExplanationResult": {
+        "properties": {
+          "schema_version": {
+            "type": "string",
+            "const": "1.0",
+            "title": "Schema Version",
+            "default": "1.0"
+          },
+          "revision": {
+            "type": "integer",
+            "title": "Revision"
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "free",
+              "constrained"
+            ],
+            "title": "Mode"
+          },
+          "video_plan": {
+            "$ref": "#/components/schemas/VideoPlan"
+          },
+          "summary": {
+            "items": {
+              "$ref": "#/components/schemas/SummaryItem"
+            },
+            "type": "array",
+            "title": "Summary"
+          },
+          "checks": {
+            "items": {
+              "$ref": "#/components/schemas/Check"
+            },
+            "type": "array",
+            "title": "Checks"
+          },
+          "review_status": {
+            "type": "string",
+            "const": "requires_review",
+            "title": "Review Status",
+            "default": "requires_review"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "revision",
+          "mode",
+          "video_plan",
+          "summary",
+          "checks"
+        ],
+        "title": "ExplanationResult"
+      },
+      "Fact": {
+        "properties": {
+          "fact_id": {
+            "type": "string",
+            "title": "Fact Id"
+          },
+          "state": {
+            "type": "string",
+            "enum": [
+              "extracted",
+              "requires_review",
+              "verified",
+              "corrected",
+              "rejected"
+            ],
+            "title": "State"
+          },
+          "label": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "body_region",
+                  "symptom_type",
+                  "location",
+                  "pain_severity",
+                  "duration",
+                  "spread",
+                  "condition"
+                ]
+              },
+              {
+                "type": "string",
+                "enum": [
+                  "laboratory",
+                  "event_date",
+                  "follow_up"
+                ]
+              }
+            ],
+            "title": "Label"
+          },
+          "text": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Text"
+          },
+          "assertion": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "documented",
+                  "negated",
+                  "uncertain",
+                  "historical",
+                  "family_history",
+                  "unknown"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Assertion"
+          },
+          "condition_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Condition Id"
+          },
+          "measurement": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Measurement"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "symptom_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Symptom Id"
+          },
+          "source": {
+            "$ref": "#/components/schemas/SourceRef"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "fact_id",
+          "state",
+          "label",
+          "text",
+          "assertion",
+          "condition_id",
+          "measurement",
+          "symptom_id",
+          "source"
+        ],
+        "title": "Fact"
+      },
+      "Gloss": {
+        "properties": {
+          "term": {
+            "type": "string",
+            "title": "Term"
+          },
+          "plain": {
+            "type": "string",
+            "title": "Plain"
+          },
+          "start": {
+            "type": "integer",
+            "title": "Start"
+          },
+          "end": {
+            "type": "integer",
+            "title": "End"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "term",
+          "plain",
+          "start",
+          "end"
+        ],
+        "title": "Gloss"
+      },
+      "Health": {
+        "properties": {
+          "status": {
+            "type": "string",
+            "title": "Status"
+          },
+          "model_status": {
+            "type": "string",
+            "enum": [
+              "trained",
+              "synthetic_demo",
+              "missing",
+              "load_error",
+              "experimental"
+            ],
+            "title": "Model Status"
+          },
+          "model_ready": {
+            "type": "boolean",
+            "title": "Model Ready"
+          },
+          "device": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Device"
+          },
+          "epoch": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Epoch"
+          },
+          "ocr_ready": {
+            "type": "boolean",
+            "title": "Ocr Ready"
+          },
+          "ollama_enabled": {
+            "type": "boolean",
+            "title": "Ollama Enabled"
+          },
+          "baseline_available": {
+            "type": "boolean",
+            "title": "Baseline Available"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "status",
+          "model_status",
+          "model_ready",
+          "device",
+          "epoch",
+          "ocr_ready",
+          "ollama_enabled",
+          "baseline_available"
+        ],
+        "title": "Health"
+      },
+      "LabCorrection": {
+        "properties": {
+          "value": {
+            "type": "string",
+            "maxLength": 32,
+            "minLength": 1,
+            "title": "Value"
+          },
+          "unit": {
+            "type": "string",
+            "maxLength": 64,
+            "minLength": 1,
+            "title": "Unit"
+          },
+          "reference_interval": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array",
+                "maxItems": 2,
+                "minItems": 2
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reference Interval"
+          },
+          "reference_unit": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 64
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reference Unit"
+          },
+          "qualifier": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "<",
+                  ">",
+                  "≤",
+                  "≥"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Qualifier"
+          },
+          "flag": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "H",
+                  "L",
+                  "High",
+                  "Low",
+                  "high",
+                  "low",
+                  "abnormal",
+                  "مرتفع",
+                  "منخفض",
+                  "غير طبيعي",
+                  "↑",
+                  "↓"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Flag"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "value",
+          "unit",
+          "reference_interval"
+        ],
+        "title": "LabCorrection"
+      },
+      "Laboratory": {
+        "properties": {
+          "start": {
+            "type": "integer",
+            "title": "Start"
+          },
+          "end": {
+            "type": "integer",
+            "title": "End"
+          },
+          "text": {
+            "type": "string",
+            "title": "Text"
+          },
+          "kind": {
+            "type": "string",
+            "title": "Kind"
+          },
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "value": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Value"
+          },
+          "qualifier": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Qualifier"
+          },
+          "unit": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Unit"
+          },
+          "reference_interval": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reference Interval"
+          },
+          "reference_unit": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reference Unit"
+          },
+          "flag": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Flag"
+          },
+          "comparison": {
+            "type": "string",
+            "enum": [
+              "unavailable",
+              "above",
+              "below",
+              "within"
+            ],
+            "title": "Comparison"
+          },
+          "page": {
+            "type": "integer",
+            "title": "Page"
+          },
+          "cells": {
+            "items": {
+              "$ref": "#/components/schemas/Cell"
+            },
+            "type": "array",
+            "title": "Cells"
+          },
+          "review_required": {
+            "type": "boolean",
+            "title": "Review Required"
+          },
+          "issues": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Issues"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "start",
+          "end",
+          "text",
+          "kind",
+          "name",
+          "value",
+          "qualifier",
+          "unit",
+          "reference_interval",
+          "reference_unit",
+          "flag",
+          "comparison",
+          "page",
+          "cells",
+          "review_required",
+          "issues"
+        ],
+        "title": "Laboratory"
+      },
+      "Measurement": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "value": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Value"
+          },
+          "unit": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Unit"
+          },
+          "reference_interval": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reference Interval"
+          },
+          "reference_unit": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reference Unit"
+          },
+          "qualifier": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Qualifier"
+          },
+          "flag": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Flag"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "name",
+          "value",
+          "unit",
+          "reference_interval",
+          "reference_unit",
+          "qualifier",
+          "flag"
+        ],
+        "title": "Measurement"
+      },
+      "Mention": {
+        "properties": {
+          "start": {
+            "type": "integer",
+            "title": "Start"
+          },
+          "end": {
+            "type": "integer",
+            "title": "End"
+          },
+          "text": {
+            "type": "string",
+            "title": "Text"
+          },
+          "label": {
+            "type": "string",
+            "enum": [
+              "body_region",
+              "symptom_type",
+              "location",
+              "pain_severity",
+              "duration",
+              "spread",
+              "condition"
+            ],
+            "title": "Label"
+          },
+          "context": {
+            "type": "string",
+            "title": "Context"
+          },
+          "flags": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Flags"
+          },
+          "confidence": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Confidence"
+          },
+          "status": {
+            "type": "string",
+            "const": "unverified_mention",
+            "title": "Status"
+          },
+          "condition_id": {
+            "type": "string",
+            "title": "Condition Id"
+          },
+          "educational_anatomy": {
+            "$ref": "#/components/schemas/Anatomy"
+          },
+          "method": {
+            "type": "string",
+            "const": "literal_dictionary",
+            "title": "Method"
+          },
+          "assertion": {
+            "type": "string",
+            "enum": [
+              "documented",
+              "negated",
+              "uncertain",
+              "historical",
+              "family_history",
+              "unknown"
+            ],
+            "title": "Assertion"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "start",
+          "end",
+          "text",
+          "label",
+          "context",
+          "flags",
+          "confidence",
+          "status"
+        ],
+        "title": "Mention"
+      },
+      "OCREvidence": {
+        "properties": {
+          "engine": {
+            "type": "string",
+            "title": "Engine"
+          },
+          "angle": {
+            "type": "number",
+            "title": "Angle"
+          },
+          "width": {
+            "type": "integer",
+            "title": "Width"
+          },
+          "height": {
+            "type": "integer",
+            "title": "Height"
+          },
+          "warnings": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Warnings"
+          },
+          "readings": {
+            "items": {
+              "$ref": "#/components/schemas/OCRReading"
+            },
+            "type": "array",
+            "title": "Readings"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "engine",
+          "angle",
+          "width",
+          "height",
+          "warnings",
+          "readings"
+        ],
+        "title": "OCREvidence"
+      },
+      "OCRReading": {
+        "properties": {
+          "engine": {
+            "type": "string",
+            "title": "Engine"
+          },
+          "raw_text": {
+            "type": "string",
+            "title": "Raw Text"
+          },
+          "text": {
+            "type": "string",
+            "title": "Text"
+          },
+          "confidence": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Confidence"
+          },
+          "words": {
+            "items": {
+              "$ref": "#/components/schemas/OCRWord"
+            },
+            "type": "array",
+            "title": "Words"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "engine",
+          "raw_text",
+          "text",
+          "confidence",
+          "words"
+        ],
+        "title": "OCRReading"
+      },
+      "OCRWord": {
+        "properties": {
+          "text": {
+            "type": "string",
+            "title": "Text"
+          },
+          "start": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Start"
+          },
+          "end": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "End"
+          },
+          "box": {
+            "items": {
+              "type": "number"
+            },
+            "type": "array",
+            "title": "Box"
+          },
+          "confidence": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Confidence"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "text",
+          "start",
+          "end",
+          "box",
+          "confidence"
+        ],
+        "title": "OCRWord"
+      },
+      "Observation": {
+        "properties": {
+          "start": {
+            "type": "integer",
+            "title": "Start"
+          },
+          "end": {
+            "type": "integer",
+            "title": "End"
+          },
+          "text": {
+            "type": "string",
+            "title": "Text"
+          },
+          "kind": {
+            "type": "string",
+            "title": "Kind"
+          },
+          "method": {
+            "type": "string",
+            "const": "literal_rules",
+            "title": "Method"
+          },
+          "status": {
+            "type": "string",
+            "const": "unverified_mention",
+            "title": "Status"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "start",
+          "end",
+          "text",
+          "kind",
+          "method",
+          "status"
+        ],
+        "title": "Observation"
+      },
+      "Page": {
+        "properties": {
+          "quality": {
+            "$ref": "#/components/schemas/PageQuality"
+          },
+          "ocr_evidence": {
+            "$ref": "#/components/schemas/OCREvidence"
+          },
+          "page": {
+            "type": "integer",
+            "title": "Page"
+          },
+          "text": {
+            "type": "string",
+            "title": "Text"
+          },
+          "method": {
+            "type": "string",
+            "enum": [
+              "ocr",
+              "pdf_text",
+              "transcription"
+            ],
+            "title": "Method"
+          },
+          "ocr_confidence": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Ocr Confidence"
+          },
+          "needs_review": {
+            "type": "boolean",
+            "title": "Needs Review"
+          },
+          "mentions": {
+            "anyOf": [
+              {
+                "items": {
+                  "$ref": "#/components/schemas/Mention"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Mentions"
+          },
+          "condition_mentions": {
+            "items": {
+              "$ref": "#/components/schemas/Mention"
+            },
+            "type": "array",
+            "title": "Condition Mentions"
+          },
+          "observations": {
+            "items": {
+              "$ref": "#/components/schemas/Observation"
+            },
+            "type": "array",
+            "title": "Observations"
+          },
+          "layout": {
+            "items": {
+              "items": {
+                "$ref": "#/components/schemas/Cell"
+              },
+              "type": "array"
+            },
+            "type": "array",
+            "title": "Layout"
+          },
+          "sections": {
+            "items": {
+              "$ref": "#/components/schemas/Section"
+            },
+            "type": "array",
+            "title": "Sections"
+          },
+          "laboratory": {
+            "items": {
+              "$ref": "#/components/schemas/Laboratory"
+            },
+            "type": "array",
+            "title": "Laboratory"
+          },
+          "clinical_observations": {
+            "items": {
+              "$ref": "#/components/schemas/ClinicalObservation"
+            },
+            "type": "array",
+            "title": "Clinical Observations"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "page",
+          "text",
+          "method",
+          "ocr_confidence",
+          "needs_review",
+          "mentions",
+          "condition_mentions",
+          "observations",
+          "layout",
+          "sections",
+          "laboratory",
+          "clinical_observations"
+        ],
+        "title": "Page"
+      },
+      "PageQuality": {
+        "properties": {
+          "warnings": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Warnings"
+          },
+          "native_text": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Native Text"
+          },
+          "recovered_text": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Recovered Text"
+          },
+          "requires_source_review": {
+            "type": "boolean",
+            "title": "Requires Source Review"
+          },
+          "classification": {
+            "type": "string",
+            "title": "Classification"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "warnings",
+          "native_text",
+          "recovered_text",
+          "requires_source_review",
+          "classification"
+        ],
+        "title": "PageQuality"
+      },
+      "PlanningRequest": {
+        "properties": {
+          "revision": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Revision"
+          },
+          "strategy": {
+            "type": "string",
+            "enum": [
+              "template",
+              "local"
+            ],
+            "title": "Strategy",
+            "default": "template"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "revision"
+        ],
+        "title": "PlanningRequest"
+      },
+      "Problem": {
+        "properties": {
+          "code": {
+            "type": "string",
+            "title": "Code"
+          },
+          "message": {
+            "type": "string",
+            "title": "Message"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "code",
+          "message"
+        ],
+        "title": "Problem"
+      },
+      "Report": {
+        "properties": {
+          "events": {
+            "items": {
+              "$ref": "#/components/schemas/Event"
+            },
+            "type": "array",
+            "title": "Events"
+          },
+          "review_id": {
+            "type": "string",
+            "title": "Review Id"
+          },
+          "source_id": {
+            "type": "string",
+            "title": "Source Id"
+          },
+          "source_kind": {
+            "type": "string",
+            "const": "document",
+            "title": "Source Kind"
+          },
+          "pages": {
+            "items": {
+              "$ref": "#/components/schemas/Page"
+            },
+            "type": "array",
+            "title": "Pages"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "events",
+          "source_id",
+          "source_kind",
+          "pages"
+        ],
+        "title": "Report"
+      },
+      "Result": {
+        "properties": {
+          "ok": {
+            "type": "boolean",
+            "title": "Ok"
+          },
+          "mode": {
+            "type": "string",
+            "title": "Mode"
+          },
+          "data": {
+            "anyOf": [
+              {},
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Data"
+          },
+          "error": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Problem"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "notice": {
+            "type": "string",
+            "title": "Notice"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "ok",
+          "mode",
+          "data",
+          "error",
+          "notice"
+        ],
+        "title": "Result"
+      },
+      "Result_CatalogResponse_": {
+        "properties": {
+          "ok": {
+            "type": "boolean",
+            "title": "Ok"
+          },
+          "mode": {
+            "type": "string",
+            "title": "Mode"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/CatalogResponse"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "error": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Problem"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "notice": {
+            "type": "string",
+            "title": "Notice"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "ok",
+          "mode",
+          "data",
+          "error",
+          "notice"
+        ],
+        "title": "Result[CatalogResponse]"
+      },
+      "Result_EducationResponse_": {
+        "properties": {
+          "ok": {
+            "type": "boolean",
+            "title": "Ok"
+          },
+          "mode": {
+            "type": "string",
+            "title": "Mode"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/EducationResponse"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "error": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Problem"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "notice": {
+            "type": "string",
+            "title": "Notice"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "ok",
+          "mode",
+          "data",
+          "error",
+          "notice"
+        ],
+        "title": "Result[EducationResponse]"
+      },
+      "Result_ExplanationResult_": {
+        "properties": {
+          "ok": {
+            "type": "boolean",
+            "title": "Ok"
+          },
+          "mode": {
+            "type": "string",
+            "title": "Mode"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ExplanationResult"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "error": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Problem"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "notice": {
+            "type": "string",
+            "title": "Notice"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "ok",
+          "mode",
+          "data",
+          "error",
+          "notice"
+        ],
+        "title": "Result[ExplanationResult]"
+      },
+      "Result_Health_": {
+        "properties": {
+          "ok": {
+            "type": "boolean",
+            "title": "Ok"
+          },
+          "mode": {
+            "type": "string",
+            "title": "Mode"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Health"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "error": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Problem"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "notice": {
+            "type": "string",
+            "title": "Notice"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "ok",
+          "mode",
+          "data",
+          "error",
+          "notice"
+        ],
+        "title": "Result[Health]"
+      },
+      "Result_Report_": {
+        "properties": {
+          "ok": {
+            "type": "boolean",
+            "title": "Ok"
+          },
+          "mode": {
+            "type": "string",
+            "title": "Mode"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Report"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "error": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Problem"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "notice": {
+            "type": "string",
+            "title": "Notice"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "ok",
+          "mode",
+          "data",
+          "error",
+          "notice"
+        ],
+        "title": "Result[Report]"
+      },
+      "Result_Review_": {
+        "properties": {
+          "ok": {
+            "type": "boolean",
+            "title": "Ok"
+          },
+          "mode": {
+            "type": "string",
+            "title": "Mode"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Review"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "error": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Problem"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "notice": {
+            "type": "string",
+            "title": "Notice"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "ok",
+          "mode",
+          "data",
+          "error",
+          "notice"
+        ],
+        "title": "Result[Review]"
+      },
+      "Result_Symptoms_": {
+        "properties": {
+          "ok": {
+            "type": "boolean",
+            "title": "Ok"
+          },
+          "mode": {
+            "type": "string",
+            "title": "Mode"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Symptoms"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "error": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Problem"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "notice": {
+            "type": "string",
+            "title": "Notice"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "ok",
+          "mode",
+          "data",
+          "error",
+          "notice"
+        ],
+        "title": "Result[Symptoms]"
+      },
+      "Result_Timeline_": {
+        "properties": {
+          "ok": {
+            "type": "boolean",
+            "title": "Ok"
+          },
+          "mode": {
+            "type": "string",
+            "title": "Mode"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Timeline"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "error": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Problem"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "notice": {
+            "type": "string",
+            "title": "Notice"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "ok",
+          "mode",
+          "data",
+          "error",
+          "notice"
+        ],
+        "title": "Result[Timeline]"
+      },
+      "Result_Understanding_": {
+        "properties": {
+          "ok": {
+            "type": "boolean",
+            "title": "Ok"
+          },
+          "mode": {
+            "type": "string",
+            "title": "Mode"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Understanding"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "error": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Problem"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "notice": {
+            "type": "string",
+            "title": "Notice"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "ok",
+          "mode",
+          "data",
+          "error",
+          "notice"
+        ],
+        "title": "Result[Understanding]"
+      },
+      "Result_VerifiedFacts_": {
+        "properties": {
+          "ok": {
+            "type": "boolean",
+            "title": "Ok"
+          },
+          "mode": {
+            "type": "string",
+            "title": "Mode"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/VerifiedFacts"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "error": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Problem"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "notice": {
+            "type": "string",
+            "title": "Notice"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "ok",
+          "mode",
+          "data",
+          "error",
+          "notice"
+        ],
+        "title": "Result[VerifiedFacts]"
+      },
+      "Result_VerifiedScript_": {
+        "properties": {
+          "ok": {
+            "type": "boolean",
+            "title": "Ok"
+          },
+          "mode": {
+            "type": "string",
+            "title": "Mode"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/VerifiedScript"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "error": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Problem"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "notice": {
+            "type": "string",
+            "title": "Notice"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "ok",
+          "mode",
+          "data",
+          "error",
+          "notice"
+        ],
+        "title": "Result[VerifiedScript]"
+      },
+      "Result_VideoPlan_": {
+        "properties": {
+          "ok": {
+            "type": "boolean",
+            "title": "Ok"
+          },
+          "mode": {
+            "type": "string",
+            "title": "Mode"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/VideoPlan"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "error": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Problem"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "notice": {
+            "type": "string",
+            "title": "Notice"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "ok",
+          "mode",
+          "data",
+          "error",
+          "notice"
+        ],
+        "title": "Result[VideoPlan]"
+      },
+      "Result_VideoResponse_": {
+        "properties": {
+          "ok": {
+            "type": "boolean",
+            "title": "Ok"
+          },
+          "mode": {
+            "type": "string",
+            "title": "Mode"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/VideoResponse"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "error": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Problem"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "notice": {
+            "type": "string",
+            "title": "Notice"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "ok",
+          "mode",
+          "data",
+          "error",
+          "notice"
+        ],
+        "title": "Result[VideoResponse]"
+      },
+      "Review": {
+        "properties": {
+          "schema_version": {
+            "type": "string",
+            "const": "1.0",
+            "title": "Schema Version",
+            "default": "1.0"
+          },
+          "review_id": {
+            "type": "string",
+            "title": "Review Id"
+          },
+          "revision": {
+            "type": "integer",
+            "title": "Revision"
+          },
+          "report": {
+            "$ref": "#/components/schemas/Report"
+          },
+          "candidates": {
+            "items": {
+              "$ref": "#/components/schemas/Candidate"
+            },
+            "type": "array",
+            "title": "Candidates"
+          },
+          "history": {
+            "items": {
+              "$ref": "#/components/schemas/AuditEntry"
+            },
+            "type": "array",
+            "title": "History"
+          },
+          "source_reviewed": {
+            "type": "boolean",
+            "title": "Source Reviewed",
+            "default": false
+          },
+          "source_history": {
+            "items": {
+              "$ref": "#/components/schemas/SourceAudit"
+            },
+            "type": "array",
+            "title": "Source History"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "review_id",
+          "revision",
+          "report",
+          "candidates",
+          "history"
+        ],
+        "title": "Review"
+      },
+      "ReviewedPage": {
+        "properties": {
+          "page": {
+            "type": "integer",
+            "maximum": 20.0,
+            "minimum": 1.0,
+            "title": "Page"
+          },
+          "text": {
+            "type": "string",
+            "maxLength": 30000,
+            "minLength": 1,
+            "title": "Text"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "page",
+          "text"
+        ],
+        "title": "ReviewedPage"
+      },
+      "ReviewedSource": {
+        "properties": {
+          "source_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_.-]{1,96}$",
+            "title": "Source Id"
+          },
+          "source_kind": {
+            "type": "string",
+            "enum": [
+              "patient",
+              "document"
+            ],
+            "title": "Source Kind"
+          },
+          "page": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Page"
+          },
+          "text": {
+            "type": "string",
+            "maxLength": 30000,
+            "minLength": 1,
+            "pattern": "\\S",
+            "title": "Text"
+          },
+          "event_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Event Date"
+          },
+          "confirmed": {
+            "type": "boolean",
+            "const": true,
+            "title": "Confirmed"
+          },
+          "corrections": {
+            "anyOf": [
+              {
+                "items": {
+                  "$ref": "#/components/schemas/Correction"
+                },
+                "type": "array",
+                "maxItems": 100
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Corrections"
+          },
+          "start": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Start",
+            "description": "Offset of the excerpt in the original source page",
+            "default": 0
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "source_id",
+          "source_kind",
+          "text",
+          "confirmed"
+        ],
+        "title": "ReviewedSource"
+      },
+      "ScriptRequest": {
+        "properties": {
+          "revision": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Revision"
+          },
+          "language": {
+            "type": "string",
+            "enum": [
+              "en",
+              "ar"
+            ],
+            "title": "Language"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "revision",
+          "language"
+        ],
+        "title": "ScriptRequest"
+      },
+      "Section": {
+        "properties": {
+          "start": {
+            "type": "integer",
+            "title": "Start"
+          },
+          "end": {
+            "type": "integer",
+            "title": "End"
+          },
+          "kind": {
+            "type": "string",
+            "title": "Kind"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "start",
+          "end",
+          "kind"
+        ],
+        "title": "Section"
+      },
+      "Source": {
+        "properties": {
+          "source_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_.-]{1,96}$",
+            "title": "Source Id"
+          },
+          "source_kind": {
+            "type": "string",
+            "enum": [
+              "patient",
+              "document"
+            ],
+            "title": "Source Kind"
+          },
+          "page": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Page"
+          },
+          "text": {
+            "type": "string",
+            "maxLength": 30000,
+            "minLength": 1,
+            "pattern": "\\S",
+            "title": "Text"
+          },
+          "event_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Event Date"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "source_id",
+          "source_kind",
+          "text"
+        ],
+        "title": "Source"
+      },
+      "SourceAudit": {
+        "properties": {
+          "revision": {
+            "type": "integer",
+            "title": "Revision"
+          },
+          "before": {
+            "$ref": "#/components/schemas/Report"
+          },
+          "decisions": {
+            "items": {
+              "$ref": "#/components/schemas/AuditEntry"
+            },
+            "type": "array",
+            "title": "Decisions"
+          },
+          "pages": {
+            "items": {
+              "$ref": "#/components/schemas/ReviewedPage"
+            },
+            "type": "array",
+            "title": "Pages"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "revision",
+          "before",
+          "decisions",
+          "pages"
+        ],
+        "title": "SourceAudit"
+      },
+      "SourceRef": {
+        "properties": {
+          "source_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_.-]{1,96}$",
+            "title": "Source Id"
+          },
+          "page": {
+            "type": "integer",
+            "title": "Page"
+          },
+          "start": {
+            "type": "integer",
+            "title": "Start"
+          },
+          "end": {
+            "type": "integer",
+            "title": "End"
+          },
+          "method": {
+            "type": "string",
+            "enum": [
+              "pdf_text",
+              "ocr",
+              "transcription"
+            ],
+            "title": "Method"
+          },
+          "document_sha256": {
+            "type": "string",
+            "title": "Document Sha256"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "source_id",
+          "page",
+          "start",
+          "end",
+          "method",
+          "document_sha256"
+        ],
+        "title": "SourceRef"
+      },
+      "SourceReview": {
+        "properties": {
+          "revision": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Revision"
+          },
+          "source_checked": {
+            "type": "boolean",
+            "const": true,
+            "title": "Source Checked"
+          },
+          "complete": {
+            "type": "boolean",
+            "const": true,
+            "title": "Complete"
+          },
+          "pages": {
+            "items": {
+              "$ref": "#/components/schemas/ReviewedPage"
+            },
+            "type": "array",
+            "maxItems": 20,
+            "minItems": 1,
+            "title": "Pages"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "revision",
+          "source_checked",
+          "complete",
+          "pages"
+        ],
+        "title": "SourceReview"
+      },
+      "Statement": {
+        "properties": {
+          "scene_type": {
+            "type": "string",
+            "enum": [
+              "documented_condition",
+              "organ_function",
+              "disease_mechanism",
+              "symptom",
+              "laboratory",
+              "lab_education",
+              "history",
+              "negation",
+              "date",
+              "follow_up"
+            ],
+            "title": "Scene Type"
+          },
+          "title": {
+            "$ref": "#/components/schemas/Bilingual"
+          },
+          "narration_en": {
+            "type": "string",
+            "title": "Narration En"
+          },
+          "narration_ar": {
+            "type": "string",
+            "title": "Narration Ar"
+          },
+          "patient_fact_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Patient Fact Ids"
+          },
+          "medical_evidence_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Medical Evidence Ids"
+          },
+          "source_references": {
+            "items": {
+              "$ref": "#/components/schemas/SourceRef"
+            },
+            "type": "array",
+            "title": "Source References"
+          },
+          "anatomical_targets": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Anatomical Targets"
+          },
+          "comparison": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "below",
+                  "above",
+                  "within",
+                  "unavailable"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Comparison"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "scene_type",
+          "title",
+          "narration_en",
+          "narration_ar",
+          "patient_fact_ids",
+          "medical_evidence_ids",
+          "source_references",
+          "anatomical_targets"
+        ],
+        "title": "Statement"
+      },
+      "SummaryItem": {
+        "properties": {
+          "scene_id": {
+            "type": "string",
+            "title": "Scene Id"
+          },
+          "patient_fact_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Patient Fact Ids"
+          },
+          "medical_evidence_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Medical Evidence Ids"
+          },
+          "en": {
+            "type": "string",
+            "title": "En"
+          },
+          "ar": {
+            "type": "string",
+            "title": "Ar"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "scene_id",
+          "patient_fact_ids",
+          "medical_evidence_ids",
+          "en",
+          "ar"
+        ],
+        "title": "SummaryItem"
+      },
+      "SymptomRequest": {
+        "properties": {
+          "source_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_.-]{1,96}$",
+            "title": "Source Id"
+          },
+          "text": {
+            "type": "string",
+            "maxLength": 30000,
+            "minLength": 1,
+            "pattern": "\\S",
+            "title": "Text"
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "trained",
+              "synthetic_demo",
+              "baseline_rules",
+              "experimental"
+            ],
+            "title": "Mode",
+            "default": "trained"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "source_id",
+          "text"
+        ],
+        "title": "SymptomRequest"
+      },
+      "Symptoms": {
+        "properties": {
+          "source_id": {
+            "type": "string",
+            "title": "Source Id"
+          },
+          "source_kind": {
+            "type": "string",
+            "const": "patient",
+            "title": "Source Kind"
+          },
+          "text": {
+            "type": "string",
+            "title": "Text"
+          },
+          "mentions": {
+            "items": {
+              "$ref": "#/components/schemas/Mention"
+            },
+            "type": "array",
+            "title": "Mentions"
+          },
+          "condition_mentions": {
+            "items": {
+              "$ref": "#/components/schemas/Mention"
+            },
+            "type": "array",
+            "title": "Condition Mentions"
+          },
+          "clinical_observations": {
+            "items": {
+              "$ref": "#/components/schemas/ClinicalObservation"
+            },
+            "type": "array",
+            "title": "Clinical Observations"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "source_id",
+          "source_kind",
+          "text",
+          "mentions",
+          "condition_mentions",
+          "clinical_observations"
+        ],
+        "title": "Symptoms"
+      },
+      "Timeline": {
+        "properties": {
+          "events": {
+            "items": {
+              "$ref": "#/components/schemas/Event"
+            },
+            "type": "array",
+            "title": "Events"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "events"
+        ],
+        "title": "Timeline"
+      },
+      "TimelineRequest": {
+        "properties": {
+          "sources": {
+            "items": {
+              "$ref": "#/components/schemas/Source"
+            },
+            "type": "array",
+            "maxItems": 60,
+            "minItems": 1,
+            "title": "Sources"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "sources"
+        ],
+        "title": "TimelineRequest"
+      },
+      "Understanding": {
+        "properties": {
+          "schema_version": {
+            "type": "string",
+            "const": "1.0",
+            "title": "Schema Version",
+            "default": "1.0"
+          },
+          "revision": {
+            "type": "integer",
+            "title": "Revision"
+          },
+          "summary": {
+            "$ref": "#/components/schemas/Bilingual"
+          },
+          "statements": {
+            "items": {
+              "$ref": "#/components/schemas/Statement"
+            },
+            "type": "array",
+            "title": "Statements"
+          },
+          "evidence": {
+            "items": {
+              "$ref": "#/components/schemas/Evidence"
+            },
+            "type": "array",
+            "title": "Evidence"
+          },
+          "limitations": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Limitations"
+          },
+          "review_status": {
+            "type": "string",
+            "const": "requires_review",
+            "title": "Review Status",
+            "default": "requires_review"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "revision",
+          "summary",
+          "statements",
+          "evidence",
+          "limitations"
+        ],
+        "title": "Understanding"
+      },
+      "VerifiedFact": {
+        "properties": {
+          "fact_id": {
+            "type": "string",
+            "title": "Fact Id"
+          },
+          "state": {
+            "type": "string",
+            "enum": [
+              "verified",
+              "corrected"
+            ],
+            "title": "State"
+          },
+          "label": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "body_region",
+                  "symptom_type",
+                  "location",
+                  "pain_severity",
+                  "duration",
+                  "spread",
+                  "condition"
+                ]
+              },
+              {
+                "type": "string",
+                "enum": [
+                  "laboratory",
+                  "event_date",
+                  "follow_up"
+                ]
+              }
+            ],
+            "title": "Label"
+          },
+          "text": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Text"
+          },
+          "assertion": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "documented",
+                  "negated",
+                  "uncertain",
+                  "historical",
+                  "family_history",
+                  "unknown"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Assertion"
+          },
+          "condition_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Condition Id"
+          },
+          "measurement": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Measurement"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "symptom_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Symptom Id"
+          },
+          "source": {
+            "$ref": "#/components/schemas/SourceRef"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "fact_id",
+          "state",
+          "label",
+          "text",
+          "assertion",
+          "condition_id",
+          "measurement",
+          "symptom_id",
+          "source"
+        ],
+        "title": "VerifiedFact"
+      },
+      "VerifiedFacts": {
+        "properties": {
+          "schema_version": {
+            "type": "string",
+            "const": "1.0",
+            "title": "Schema Version",
+            "default": "1.0"
+          },
+          "review_id": {
+            "type": "string",
+            "title": "Review Id"
+          },
+          "revision": {
+            "type": "integer",
+            "title": "Revision"
+          },
+          "facts": {
+            "items": {
+              "$ref": "#/components/schemas/VerifiedFact"
+            },
+            "type": "array",
+            "title": "Facts"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "review_id",
+          "revision",
+          "facts"
+        ],
+        "title": "VerifiedFacts"
+      },
+      "VerifiedScene": {
+        "properties": {
+          "scene": {
+            "type": "integer",
+            "title": "Scene"
+          },
+          "narration": {
+            "type": "string",
+            "title": "Narration"
+          },
+          "fact_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Fact Ids"
+          },
+          "sources": {
+            "items": {
+              "$ref": "#/components/schemas/SourceRef"
+            },
+            "type": "array",
+            "title": "Sources"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "scene",
+          "narration",
+          "fact_ids",
+          "sources"
+        ],
+        "title": "VerifiedScene"
+      },
+      "VerifiedScript": {
+        "properties": {
+          "review_id": {
+            "type": "string",
+            "title": "Review Id"
+          },
+          "revision": {
+            "type": "integer",
+            "title": "Revision"
+          },
+          "language": {
+            "type": "string",
+            "enum": [
+              "en",
+              "ar"
+            ],
+            "title": "Language"
+          },
+          "scenes": {
+            "items": {
+              "$ref": "#/components/schemas/VerifiedScene"
+            },
+            "type": "array",
+            "title": "Scenes"
+          },
+          "scope": {
+            "type": "string",
+            "const": "verified_patient_facts",
+            "title": "Scope",
+            "default": "verified_patient_facts"
+          },
+          "review_required": {
+            "type": "boolean",
+            "const": true,
+            "title": "Review Required",
+            "default": true
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "review_id",
+          "revision",
+          "language",
+          "scenes"
+        ],
+        "title": "VerifiedScript"
+      },
+      "VideoPlan": {
+        "properties": {
+          "schema_version": {
+            "type": "string",
+            "const": "1.0",
+            "title": "Schema Version",
+            "default": "1.0"
+          },
+          "revision": {
+            "type": "integer",
+            "title": "Revision"
+          },
+          "strategy": {
+            "type": "string",
+            "enum": [
+              "template",
+              "local",
+              "template_fallback"
+            ],
+            "title": "Strategy"
+          },
+          "fallback_reason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Fallback Reason"
+          },
+          "scenes": {
+            "items": {
+              "$ref": "#/components/schemas/medstory__planning__Scene"
+            },
+            "type": "array",
+            "title": "Scenes"
+          },
+          "evidence": {
+            "items": {
+              "$ref": "#/components/schemas/Evidence"
+            },
+            "type": "array",
+            "title": "Evidence"
+          },
+          "review_status": {
+            "type": "string",
+            "const": "requires_review",
+            "title": "Review Status",
+            "default": "requires_review"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "revision",
+          "strategy",
+          "fallback_reason",
+          "scenes",
+          "evidence"
+        ],
+        "title": "VideoPlan"
+      },
+      "VideoResponse": {
+        "properties": {
+          "language": {
+            "type": "string",
+            "enum": [
+              "ar",
+              "en"
+            ],
+            "title": "Language"
+          },
+          "generator": {
+            "type": "string",
+            "title": "Generator"
+          },
+          "review_required": {
+            "type": "boolean",
+            "title": "Review Required"
+          },
+          "scope": {
+            "type": "string",
+            "const": "general_education",
+            "title": "Scope"
+          },
+          "scenes": {
+            "items": {
+              "$ref": "#/components/schemas/medstory__responses__Scene"
+            },
+            "type": "array",
+            "title": "Scenes"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "language",
+          "generator",
+          "review_required",
+          "scope",
+          "scenes"
+        ],
+        "title": "VideoResponse"
+      },
+      "medstory__planning__Scene": {
+        "properties": {
+          "scene_type": {
+            "type": "string",
+            "enum": [
+              "documented_condition",
+              "organ_function",
+              "disease_mechanism",
+              "symptom",
+              "laboratory",
+              "lab_education",
+              "history",
+              "negation",
+              "date",
+              "follow_up"
+            ],
+            "title": "Scene Type"
+          },
+          "title": {
+            "$ref": "#/components/schemas/Bilingual"
+          },
+          "narration_en": {
+            "type": "string",
+            "title": "Narration En"
+          },
+          "narration_ar": {
+            "type": "string",
+            "title": "Narration Ar"
+          },
+          "patient_fact_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Patient Fact Ids"
+          },
+          "medical_evidence_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Medical Evidence Ids"
+          },
+          "source_references": {
+            "items": {
+              "$ref": "#/components/schemas/SourceRef"
+            },
+            "type": "array",
+            "title": "Source References"
+          },
+          "anatomical_targets": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Anatomical Targets"
+          },
+          "comparison": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "below",
+                  "above",
+                  "within",
+                  "unavailable"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Comparison"
+          },
+          "scene_id": {
+            "type": "string",
+            "title": "Scene Id"
+          },
+          "duration_seconds": {
+            "type": "integer",
+            "maximum": 90.0,
+            "minimum": 4.0,
+            "title": "Duration Seconds"
+          },
+          "camera_instructions": {
+            "type": "string",
+            "enum": [
+              "static_card",
+              "focus_semantic_targets"
+            ],
+            "title": "Camera Instructions"
+          },
+          "animation_instructions": {
+            "type": "string",
+            "enum": [
+              "show_text",
+              "highlight_targets",
+              "illustrate_normal_function",
+              "illustrate_general_mechanism"
+            ],
+            "title": "Animation Instructions"
+          },
+          "on_screen_text": {
+            "$ref": "#/components/schemas/Bilingual"
+          },
+          "review_status": {
+            "type": "string",
+            "const": "requires_review",
+            "title": "Review Status",
+            "default": "requires_review"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "scene_type",
+          "title",
+          "narration_en",
+          "narration_ar",
+          "patient_fact_ids",
+          "medical_evidence_ids",
+          "source_references",
+          "anatomical_targets",
+          "scene_id",
+          "duration_seconds",
+          "camera_instructions",
+          "animation_instructions",
+          "on_screen_text"
+        ],
+        "title": "Scene"
+      },
+      "medstory__responses__Scene": {
+        "properties": {
+          "warnings": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Warnings"
+          },
+          "corrections": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "type": "array",
+            "title": "Corrections"
+          },
+          "source": {
+            "$ref": "#/components/schemas/Citation"
+          },
+          "simplified": {
+            "type": "string",
+            "title": "Simplified"
+          },
+          "glossary": {
+            "items": {
+              "$ref": "#/components/schemas/Gloss"
+            },
+            "type": "array",
+            "title": "Glossary"
+          },
+          "question": {
+            "type": "string",
+            "title": "Question"
+          },
+          "condition_mentions": {
+            "items": {
+              "$ref": "#/components/schemas/Mention"
+            },
+            "type": "array",
+            "title": "Condition Mentions"
+          },
+          "educational_definitions": {
+            "items": {
+              "$ref": "#/components/schemas/Definition"
+            },
+            "type": "array",
+            "title": "Educational Definitions"
+          },
+          "scene": {
+            "type": "integer",
+            "title": "Scene"
+          },
+          "visual": {
+            "type": "string",
+            "enum": [
+              "terms",
+              "timeline",
+              "source_card"
+            ],
+            "title": "Visual"
+          },
+          "narration": {
+            "type": "string",
+            "title": "Narration"
+          },
+          "captions": {
+            "type": "string",
+            "title": "Captions"
+          },
+          "estimated_seconds": {
+            "type": "integer",
+            "title": "Estimated Seconds"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "warnings",
+          "corrections",
+          "source",
+          "simplified",
+          "glossary",
+          "question",
+          "condition_mentions",
+          "educational_definitions",
+          "scene",
+          "visual",
+          "narration",
+          "captions",
+          "estimated_seconds"
+        ],
+        "title": "Scene"
+      }
+    }
+  }
+}

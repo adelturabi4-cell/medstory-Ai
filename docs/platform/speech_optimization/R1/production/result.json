@@ -1,0 +1,1028 @@
+{
+  "id": "R1",
+  "mode": "production",
+  "language": "en",
+  "condition": "t2d",
+  "input": "reports/R1.pdf",
+  "stages_s": {
+    "upload": 0.0178299,
+    "pdf": 0.1391017,
+    "entities": 0.9832363,
+    "symptoms": 0.0453166,
+    "labs": 0.003911,
+    "validation": 1.5089632,
+    "summary": 0.000902,
+    "knowledge": 0.0180496,
+    "story": 0.0038815,
+    "azure": 11.2912162,
+    "subtitles": 0.1325547,
+    "visual": 0.1683903,
+    "assets": 0.5091547,
+    "graphics": 0.3953792,
+    "compose": 48.8496013,
+    "media_check": 4.3787527
+  },
+  "analysis_s": 1.3130002,
+  "summarization_s": 0.0270159,
+  "audio_s": 11.3009707,
+  "video_s": 50.0453257,
+  "end_to_end_s": 68.4924049,
+  "duration_s": 79.70833333333333,
+  "rtf": 0.8592878816518558,
+  "video_rtf": 0.6278556282279143,
+  "review_ready_s": 1.212415,
+  "summary_ready_s": 1.3400236,
+  "body_ready_s": 1.3130077,
+  "audio_ready_s": 14.058572,
+  "playable_s": 68.4924049,
+  "encoded_s": 64.1136522,
+  "provider": "azure",
+  "voice": "en-US-AvaMultilingualNeural",
+  "requests": 1,
+  "azure_events": [
+    {
+      "start_ns": 624901171688200,
+      "language": "en",
+      "samples": 3446826,
+      "end_ns": 624911732998400,
+      "offsets": [
+        0,
+        123284,
+        276884,
+        374274,
+        496295,
+        694042,
+        770653,
+        1036042,
+        1266063,
+        1359663,
+        1477895,
+        1574653,
+        1802653,
+        1888800,
+        2096716,
+        2326105,
+        2500547,
+        2741937,
+        2927116,
+        3126821,
+        3347242,
+        3446826
+      ]
+    }
+  ],
+  "encoder": "h264_qsv",
+  "video": "R1/production/media/MedStory-EN.mp4",
+  "audio": "R1/production/media/narration-en.wav",
+  "transcript": "R1/production/media/transcript-en.txt",
+  "subtitles": "R1/production/media/subtitles-en.srt",
+  "frames": 1913,
+  "cues": 21,
+  "start_ns": 624898391117100,
+  "end_ns": 624966883522000,
+  "media_start_ns": 624899773114400,
+  "encoded_ns": 624962504769300,
+  "cache_stats": {
+    "result_frame": {
+      "hits": 742,
+      "misses": 50,
+      "maxsize": 32,
+      "currsize": 32
+    },
+    "lab_frame": {
+      "hits": 68,
+      "misses": 1,
+      "maxsize": 24,
+      "currsize": 1
+    }
+  },
+  "render_profile": {
+    "planning_seconds": 0.165,
+    "asset_preparation_seconds": 0.509,
+    "layout_seconds": 0.196,
+    "frame_composition_seconds": 34.237,
+    "encoder_backpressure_seconds": 11.62,
+    "ffmpeg_finalize_seconds": 0.095,
+    "render_wall_seconds": 45.99,
+    "total_wall_seconds": 50.027,
+    "frame_count": 1913,
+    "frame_size_bytes": 2764800,
+    "scenes": [
+      {
+        "scene_id": "scene-01",
+        "frames": 159,
+        "composition_seconds": 3.646,
+        "encoder_backpressure_seconds": 2.303
+      },
+      {
+        "scene_id": "scene-02",
+        "frames": 237,
+        "composition_seconds": 6.637,
+        "encoder_backpressure_seconds": 1.206
+      },
+      {
+        "scene_id": "scene-03",
+        "frames": 314,
+        "composition_seconds": 8.832,
+        "encoder_backpressure_seconds": 1.495
+      },
+      {
+        "scene_id": "scene-04",
+        "frames": 127,
+        "composition_seconds": 2.221,
+        "encoder_backpressure_seconds": 0.566
+      },
+      {
+        "scene_id": "scene-05",
+        "frames": 463,
+        "composition_seconds": 2.585,
+        "encoder_backpressure_seconds": 2.241
+      },
+      {
+        "scene_id": "scene-06",
+        "frames": 329,
+        "composition_seconds": 1.863,
+        "encoder_backpressure_seconds": 1.441
+      },
+      {
+        "scene_id": "scene-07",
+        "frames": 284,
+        "composition_seconds": 8.452,
+        "encoder_backpressure_seconds": 2.368
+      }
+    ]
+  },
+  "analysis": {
+    "start_ns": 624898391117100,
+    "ready_ns": 624899603532100,
+    "analysis_ns": 624899704117300,
+    "body_ns": 624899704124800,
+    "summary_ns": 624899731140700,
+    "published_ns": 624899745056600,
+    "stages_ns": {
+      "upload": 17829900,
+      "pdf": 139101700,
+      "entities": 983236300,
+      "symptoms": 45316600,
+      "labs": 3911000,
+      "validation": 1508963200,
+      "summary": 902000,
+      "knowledge": 18049600,
+      "story": 3881500,
+      "azure": 11291216200,
+      "subtitles": 132554700,
+      "visual": 168390300,
+      "assets": 509154700,
+      "graphics": 395379200,
+      "compose": 48849601300,
+      "media_check": 4378752700
+    },
+    "raw_ns": {
+      "ingestion_start": 624898408947000,
+      "pdf": 139101700,
+      "neural": 983061700,
+      "lab": 3911000,
+      "condition": 174600,
+      "relations": 525600,
+      "structured": 49402200,
+      "candidates": 3169300,
+      "knowledge": 18049600,
+      "understand": 18951600,
+      "story": 3881500
+    },
+    "sites": [
+      "right foot"
+    ],
+    "missing": [],
+    "method": "pdf_text",
+    "source_transcribed": false,
+    "accepted": 8,
+    "rejected": 0,
+    "initial_candidates": 8,
+    "summary": "Documented condition — Your report documents Type 2 diabetes mellitus.\nReported symptoms — Your report notes fatigue.\nReported symptoms — Your report notes pain. Location — right foot.\nHbA1c — 7.6 %. This is above the stated reference interval of 4.0–5.6.\nFasting glucose — 156 mg/dL. This is above the stated reference interval of 70–99.\nRecorded follow-up — Review the recorded laboratory results with the treating clinician."
+  },
+  "media": {
+    "language": "en",
+    "direction": "ltr",
+    "status": "rendered_and_decoded",
+    "duration_seconds": 79.70833333333333,
+    "video": {
+      "path": "MedStory-EN.mp4",
+      "bytes": 3717094,
+      "sha256": "f3ef26e0cbac454cbbfbf865e7f7b2d2c15609bcdba89955ac0a614dc074693f"
+    },
+    "audio": {
+      "path": "narration-en.wav",
+      "bytes": 7652044,
+      "sha256": "60f9a8dc5c0a9ae54afbeb237fe7244ddde05da9c74cd41277b20cb66a074605"
+    },
+    "subtitles": {
+      "srt": {
+        "path": "subtitles-en.srt",
+        "bytes": 1699,
+        "sha256": "569a19cc0e213ebc060481a60e64984628a9bf3dc9b0f7751dcd7356f99ca5b9"
+      },
+      "vtt": {
+        "path": "subtitles-en.vtt",
+        "bytes": 1634,
+        "sha256": "ab16904a8f555918032a219ecc14eb6bb7e3d6eb24c48544a86f13b58fbaa96a"
+      }
+    },
+    "embedded_subtitles": "mov_text",
+    "burned_captions": true,
+    "transcript": {
+      "path": "transcript-en.txt",
+      "bytes": 929,
+      "sha256": "3ffc9b0d66210777d228186746a937d0c52efbdf9857fe703cdd072f7e03d324"
+    },
+    "timing": {
+      "path": "timing-en.json",
+      "bytes": 6084,
+      "sha256": "28dc6dbf5b12dab514cb4ff5e5eb37c1a11df05a94154f0d23cd7276b7140de0"
+    },
+    "ffprobe": {
+      "path": "ffprobe-en.json",
+      "bytes": 4967,
+      "sha256": "bc69358aa096a3b1de6a600bd6e06b1f34762d83834d3de07ca0ada966101862"
+    },
+    "pronunciation": {
+      "path": "pronunciation-en.json",
+      "bytes": 5947,
+      "sha256": "4ff32909e540f8e2ea2947cb2abc63be30b21af00b3f80a37f057cf19ee0277b"
+    },
+    "frames": 1913,
+    "render_seconds": 45.99,
+    "audio_sample_rate": 48000,
+    "audio_peak": 0.7332470417022705,
+    "cue_count": 21,
+    "scenes": [
+      {
+        "scene_id": "scene-01",
+        "start_frame": 0,
+        "end_frame": 159,
+        "duration_seconds": 6.625,
+        "audio": "scenes/en/scene-01.wav",
+        "shots": [
+          "body"
+        ],
+        "visual_plan": {
+          "schema_version": "1.0",
+          "scene_id": "scene-01",
+          "shots": [
+            "body"
+          ],
+          "focus": "pancreas",
+          "camera_moves": [
+            "establish"
+          ],
+          "camera_presets": [
+            "body-establish"
+          ],
+          "animations": [
+            "highlight"
+          ],
+          "animation_ids": [],
+          "asset_ids": [
+            "bodyparts3d.full_body",
+            "bodyparts3d.pancreas"
+          ],
+          "assets_by_shot": {},
+          "illustrations_by_shot": {},
+          "laboratory_fact_ids": [],
+          "laboratory_measurements": [],
+          "asset_selections": [
+            {
+              "asset_id": "bodyparts3d.full_body",
+              "name": "Full-body transparent anatomy",
+              "organ_systems": [
+                "integumentary",
+                "cardiovascular",
+                "nervous",
+                "respiratory",
+                "digestive",
+                "urinary",
+                "skeletal"
+              ],
+              "concept_tags": [],
+              "reason": "Stable whole-body context for an establishing scene.",
+              "license": "CC BY 4.0",
+              "license_status": "verified",
+              "commercial_use_compatible": true,
+              "visual_relevance_validation": {
+                "validated": true,
+                "method": "anatomical target or supported animation registry match",
+                "clinical_review": "anatomical_source_only_not_clinician_reviewed"
+              }
+            },
+            {
+              "asset_id": "bodyparts3d.pancreas",
+              "name": "Pancreas and adjacent structures",
+              "organ_systems": [
+                "digestive",
+                "endocrine"
+              ],
+              "concept_tags": [],
+              "reason": "Registry anatomy group matched the narrated target: pancreas.",
+              "license": "CC BY 4.0",
+              "license_status": "verified",
+              "commercial_use_compatible": true,
+              "visual_relevance_validation": {
+                "validated": true,
+                "method": "anatomical target or supported animation registry match",
+                "clinical_review": "anatomical_source_only_not_clinician_reviewed"
+              }
+            }
+          ],
+          "patient_specific_damage": false,
+          "source_fact_ids": [
+            "f1"
+          ],
+          "medical_evidence_ids": [],
+          "variant": 0
+        },
+        "cut_frame": null,
+        "start_seconds": 0.0,
+        "end_seconds": 6.625,
+        "narration": "Let’s walk through what your report says. Your report lists type 2 diabetes.",
+        "on_screen": "type 2 diabetes",
+        "scene_type": "documented_condition",
+        "camera_instructions": "static_card",
+        "animation_instructions": "show_text",
+        "anatomical_targets": [],
+        "patient_fact_ids": [
+          "f1"
+        ],
+        "medical_evidence_ids": [],
+        "source_references": [
+          {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 62,
+            "end": 86,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          }
+        ],
+        "audio_sha256": "32e8aeb8e66301c1d907e29797eab91d1400cd8883a4758b7a539dda24122655"
+      },
+      {
+        "scene_id": "scene-02",
+        "start_frame": 159,
+        "end_frame": 396,
+        "duration_seconds": 9.875,
+        "audio": "scenes/en/scene-02.wav",
+        "shots": [
+          "pancreas",
+          "cellular"
+        ],
+        "visual_plan": {
+          "schema_version": "1.0",
+          "scene_id": "scene-02",
+          "shots": [
+            "pancreas",
+            "cellular"
+          ],
+          "focus": "pancreas",
+          "camera_moves": [
+            "establish",
+            "push_in"
+          ],
+          "camera_presets": [
+            "upper-abdomen-close",
+            "cellular-close"
+          ],
+          "animations": [
+            "insulin_activity",
+            "cellular_transport"
+          ],
+          "animation_ids": [
+            "medstory.insulin-activity",
+            "medstory.cellular-processes"
+          ],
+          "asset_ids": [
+            "bodyparts3d.pancreas",
+            "medstory.cellular-processes",
+            "medstory.insulin-activity"
+          ],
+          "assets_by_shot": {},
+          "illustrations_by_shot": {},
+          "laboratory_fact_ids": [],
+          "laboratory_measurements": [],
+          "asset_selections": [
+            {
+              "asset_id": "bodyparts3d.pancreas",
+              "name": "Pancreas and adjacent structures",
+              "organ_systems": [
+                "digestive",
+                "endocrine"
+              ],
+              "concept_tags": [],
+              "reason": "Registry anatomy group matched the narrated target: pancreas.",
+              "license": "CC BY 4.0",
+              "license_status": "verified",
+              "commercial_use_compatible": true,
+              "visual_relevance_validation": {
+                "validated": true,
+                "method": "anatomical target or supported animation registry match",
+                "clinical_review": "anatomical_source_only_not_clinician_reviewed"
+              }
+            },
+            {
+              "asset_id": "medstory.cellular-processes",
+              "name": "Cellular glucose uptake",
+              "organ_systems": [
+                "cellular"
+              ],
+              "concept_tags": [],
+              "reason": "Animation is supported by this scene's anatomical target and medical evidence: t2d.function.",
+              "license": "Original project-generated visualization; project owner must confirm distribution terms",
+              "license_status": "project_generated",
+              "commercial_use_compatible": true,
+              "visual_relevance_validation": {
+                "validated": true,
+                "method": "anatomical target or supported animation registry match",
+                "clinical_review": "educational_schematic_not_patient_specific"
+              }
+            },
+            {
+              "asset_id": "medstory.insulin-activity",
+              "name": "Insulin activity",
+              "organ_systems": [
+                "endocrine"
+              ],
+              "concept_tags": [],
+              "reason": "Animation is supported by this scene's anatomical target and medical evidence: t2d.function.",
+              "license": "Original project-generated visualization; project owner must confirm distribution terms",
+              "license_status": "project_generated",
+              "commercial_use_compatible": true,
+              "visual_relevance_validation": {
+                "validated": true,
+                "method": "anatomical target or supported animation registry match",
+                "clinical_review": "educational_schematic_not_patient_specific"
+              }
+            }
+          ],
+          "patient_specific_damage": false,
+          "source_fact_ids": [],
+          "medical_evidence_ids": [
+            "t2d.function"
+          ],
+          "variant": 0
+        },
+        "cut_frame": 283,
+        "start_seconds": 6.625,
+        "end_seconds": 16.5,
+        "narration": "How does this organ work? The pancreas makes insulin. Insulin helps sugar move from the blood into cells for energy.",
+        "on_screen": "How it normally works",
+        "scene_type": "organ_function",
+        "camera_instructions": "focus_semantic_targets",
+        "animation_instructions": "illustrate_normal_function",
+        "anatomical_targets": [
+          "pancreas",
+          "bloodstream",
+          "cells"
+        ],
+        "patient_fact_ids": [],
+        "medical_evidence_ids": [
+          "t2d.function"
+        ],
+        "source_references": [],
+        "audio_sha256": "c9739fee99735481b146d786963cf749da7f0ffbf8034f73eaf5b584c3a77dfd"
+      },
+      {
+        "scene_id": "scene-03",
+        "start_frame": 396,
+        "end_frame": 710,
+        "duration_seconds": 13.083333333333334,
+        "audio": "scenes/en/scene-03.wav",
+        "shots": [
+          "pancreas",
+          "cellular"
+        ],
+        "visual_plan": {
+          "schema_version": "1.0",
+          "scene_id": "scene-03",
+          "shots": [
+            "pancreas",
+            "cellular"
+          ],
+          "focus": "pancreas",
+          "camera_moves": [
+            "establish",
+            "push_in"
+          ],
+          "camera_presets": [
+            "upper-abdomen-close",
+            "cellular-close"
+          ],
+          "animations": [
+            "insulin_activity",
+            "cellular_transport"
+          ],
+          "animation_ids": [
+            "medstory.insulin-activity",
+            "medstory.cellular-processes"
+          ],
+          "asset_ids": [
+            "bodyparts3d.pancreas",
+            "medstory.cellular-processes",
+            "medstory.insulin-activity"
+          ],
+          "assets_by_shot": {},
+          "illustrations_by_shot": {},
+          "laboratory_fact_ids": [],
+          "laboratory_measurements": [],
+          "asset_selections": [
+            {
+              "asset_id": "bodyparts3d.pancreas",
+              "name": "Pancreas and adjacent structures",
+              "organ_systems": [
+                "digestive",
+                "endocrine"
+              ],
+              "concept_tags": [],
+              "reason": "Registry anatomy group matched the narrated target: pancreas.",
+              "license": "CC BY 4.0",
+              "license_status": "verified",
+              "commercial_use_compatible": true,
+              "visual_relevance_validation": {
+                "validated": true,
+                "method": "anatomical target or supported animation registry match",
+                "clinical_review": "anatomical_source_only_not_clinician_reviewed"
+              }
+            },
+            {
+              "asset_id": "medstory.cellular-processes",
+              "name": "Cellular glucose uptake",
+              "organ_systems": [
+                "cellular"
+              ],
+              "concept_tags": [],
+              "reason": "Animation is supported by this scene's anatomical target and medical evidence: t2d.definition, t2d.mechanism.",
+              "license": "Original project-generated visualization; project owner must confirm distribution terms",
+              "license_status": "project_generated",
+              "commercial_use_compatible": true,
+              "visual_relevance_validation": {
+                "validated": true,
+                "method": "anatomical target or supported animation registry match",
+                "clinical_review": "educational_schematic_not_patient_specific"
+              }
+            },
+            {
+              "asset_id": "medstory.insulin-activity",
+              "name": "Insulin activity",
+              "organ_systems": [
+                "endocrine"
+              ],
+              "concept_tags": [],
+              "reason": "Animation is supported by this scene's anatomical target and medical evidence: t2d.definition, t2d.mechanism.",
+              "license": "Original project-generated visualization; project owner must confirm distribution terms",
+              "license_status": "project_generated",
+              "commercial_use_compatible": true,
+              "visual_relevance_validation": {
+                "validated": true,
+                "method": "anatomical target or supported animation registry match",
+                "clinical_review": "educational_schematic_not_patient_specific"
+              }
+            }
+          ],
+          "patient_specific_damage": false,
+          "source_fact_ids": [],
+          "medical_evidence_ids": [
+            "t2d.definition",
+            "t2d.mechanism"
+          ],
+          "variant": 1
+        },
+        "cut_frame": 581,
+        "start_seconds": 16.5,
+        "end_seconds": 29.583333333333332,
+        "narration": "What can change? Type 2 diabetes involves problems using insulin or making enough of it. When insulin works less effectively, more sugar can remain in the blood.",
+        "on_screen": "What can change",
+        "scene_type": "disease_mechanism",
+        "camera_instructions": "focus_semantic_targets",
+        "animation_instructions": "illustrate_general_mechanism",
+        "anatomical_targets": [
+          "pancreas",
+          "bloodstream",
+          "cells"
+        ],
+        "patient_fact_ids": [],
+        "medical_evidence_ids": [
+          "t2d.definition",
+          "t2d.mechanism"
+        ],
+        "source_references": [],
+        "audio_sha256": "90027e7b4c9eef5ac1263ef1817eb7b95619a89fefdaf158214ce52090639945"
+      },
+      {
+        "scene_id": "scene-04",
+        "start_frame": 710,
+        "end_frame": 837,
+        "duration_seconds": 5.291666666666667,
+        "audio": "scenes/en/scene-04.wav",
+        "shots": [
+          "body"
+        ],
+        "visual_plan": {
+          "schema_version": "1.0",
+          "scene_id": "scene-04",
+          "shots": [
+            "body"
+          ],
+          "focus": null,
+          "camera_moves": [
+            "establish"
+          ],
+          "camera_presets": [
+            "body-establish"
+          ],
+          "animations": [
+            "none"
+          ],
+          "animation_ids": [],
+          "asset_ids": [
+            "bodyparts3d.full_body"
+          ],
+          "assets_by_shot": {},
+          "illustrations_by_shot": {},
+          "laboratory_fact_ids": [],
+          "laboratory_measurements": [],
+          "asset_selections": [
+            {
+              "asset_id": "bodyparts3d.full_body",
+              "name": "Full-body transparent anatomy",
+              "organ_systems": [
+                "integumentary",
+                "cardiovascular",
+                "nervous",
+                "respiratory",
+                "digestive",
+                "urinary",
+                "skeletal"
+              ],
+              "concept_tags": [],
+              "reason": "Stable whole-body context for an establishing scene.",
+              "license": "CC BY 4.0",
+              "license_status": "verified",
+              "commercial_use_compatible": true,
+              "visual_relevance_validation": {
+                "validated": true,
+                "method": "anatomical target or supported animation registry match",
+                "clinical_review": "anatomical_source_only_not_clinician_reviewed"
+              }
+            }
+          ],
+          "patient_specific_damage": false,
+          "source_fact_ids": [
+            "f2",
+            "f3",
+            "f4",
+            "f5"
+          ],
+          "medical_evidence_ids": [],
+          "variant": 0
+        },
+        "cut_frame": null,
+        "start_seconds": 29.583333333333332,
+        "end_seconds": 34.875,
+        "narration": "Your report notes fatigue. It also notes pain in the right foot.",
+        "on_screen": "Reported symptoms",
+        "scene_type": "symptom",
+        "camera_instructions": "static_card",
+        "animation_instructions": "show_text",
+        "anatomical_targets": [],
+        "patient_fact_ids": [
+          "f2",
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "medical_evidence_ids": [],
+        "source_references": [
+          {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 104,
+            "end": 111,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          },
+          {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 129,
+            "end": 133,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          },
+          {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 141,
+            "end": 151,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          },
+          {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 147,
+            "end": 151,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          }
+        ],
+        "audio_sha256": "5f576e8041b9a4c0cd0674fdaff993b6f1e137912aed7906c152b6cb66885e0c"
+      },
+      {
+        "scene_id": "scene-05",
+        "start_frame": 837,
+        "end_frame": 1300,
+        "duration_seconds": 19.291666666666668,
+        "audio": "scenes/en/scene-05.wav",
+        "shots": [
+          "laboratory"
+        ],
+        "visual_plan": {
+          "schema_version": "1.0",
+          "scene_id": "scene-05",
+          "shots": [
+            "laboratory"
+          ],
+          "focus": null,
+          "camera_moves": [
+            "establish"
+          ],
+          "camera_presets": [],
+          "animations": [
+            "none"
+          ],
+          "animation_ids": [],
+          "asset_ids": [],
+          "assets_by_shot": {},
+          "illustrations_by_shot": {},
+          "laboratory_fact_ids": [
+            "f6"
+          ],
+          "laboratory_measurements": [
+            {
+              "fact_id": "f6",
+              "name": "HbA1c",
+              "value": "7.6",
+              "unit": "%",
+              "reference_interval": [
+                "4.0",
+                "5.6"
+              ],
+              "reference_unit": null
+            }
+          ],
+          "asset_selections": [],
+          "patient_specific_damage": false,
+          "source_fact_ids": [
+            "f6"
+          ],
+          "medical_evidence_ids": [
+            "lab.hba1c"
+          ],
+          "variant": 0
+        },
+        "cut_frame": null,
+        "start_seconds": 34.875,
+        "end_seconds": 54.166666666666664,
+        "narration": "Now, your lab results. H B A one C reflects average blood sugar over roughly the past two to three months. Your H B A one C was 7.6 percent. That’s above the stated range of 4.0 to 5.6.",
+        "on_screen": "HbA1c · 7.6 % · 4.0–5.6",
+        "scene_type": "laboratory",
+        "camera_instructions": "focus_semantic_targets",
+        "animation_instructions": "highlight_targets",
+        "anatomical_targets": [
+          "bloodstream"
+        ],
+        "patient_fact_ids": [
+          "f6"
+        ],
+        "medical_evidence_ids": [
+          "lab.hba1c"
+        ],
+        "source_references": [
+          {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 172,
+            "end": 195,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          }
+        ],
+        "audio_sha256": "0c28b57719204e1bbdfd2aac10d7e29881c2a5d7f63ec2b7bb7a3211b762d8d0"
+      },
+      {
+        "scene_id": "scene-06",
+        "start_frame": 1300,
+        "end_frame": 1629,
+        "duration_seconds": 13.708333333333334,
+        "audio": "scenes/en/scene-06.wav",
+        "shots": [
+          "laboratory"
+        ],
+        "visual_plan": {
+          "schema_version": "1.0",
+          "scene_id": "scene-06",
+          "shots": [
+            "laboratory"
+          ],
+          "focus": null,
+          "camera_moves": [
+            "establish"
+          ],
+          "camera_presets": [],
+          "animations": [
+            "none"
+          ],
+          "animation_ids": [],
+          "asset_ids": [],
+          "assets_by_shot": {},
+          "illustrations_by_shot": {},
+          "laboratory_fact_ids": [
+            "f7"
+          ],
+          "laboratory_measurements": [
+            {
+              "fact_id": "f7",
+              "name": "Fasting glucose",
+              "value": "156",
+              "unit": "mg/dL",
+              "reference_interval": [
+                "70",
+                "99"
+              ],
+              "reference_unit": null
+            }
+          ],
+          "asset_selections": [],
+          "patient_specific_damage": false,
+          "source_fact_ids": [
+            "f7"
+          ],
+          "medical_evidence_ids": [
+            "lab.glucose"
+          ],
+          "variant": 0,
+          "summary_measurements": [
+            {
+              "fact_id": "f6",
+              "name": "HbA1c",
+              "value": "7.6",
+              "unit": "%",
+              "reference_interval": [
+                "4.0",
+                "5.6"
+              ],
+              "reference_unit": null
+            },
+            {
+              "fact_id": "f7",
+              "name": "Fasting glucose",
+              "value": "156",
+              "unit": "mg/dL",
+              "reference_interval": [
+                "70",
+                "99"
+              ],
+              "reference_unit": null
+            }
+          ],
+          "summary_frame": 1560
+        },
+        "cut_frame": null,
+        "start_seconds": 54.166666666666664,
+        "end_seconds": 67.875,
+        "narration": "This test measures blood sugar at the time of sampling. Your fasting glucose was 156 milligrams per deciliter. That’s above the stated range of 70 to 99.",
+        "on_screen": "Fasting glucose · 156 mg/dL · 70–99",
+        "scene_type": "laboratory",
+        "camera_instructions": "focus_semantic_targets",
+        "animation_instructions": "highlight_targets",
+        "anatomical_targets": [
+          "bloodstream"
+        ],
+        "patient_fact_ids": [
+          "f7"
+        ],
+        "medical_evidence_ids": [
+          "lab.glucose"
+        ],
+        "source_references": [
+          {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 196,
+            "end": 231,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          }
+        ],
+        "audio_sha256": "220c328e0cc96e2fa42b21c3820dbfb28a307955b86b54fff1c8f1a96ace065c"
+      },
+      {
+        "scene_id": "scene-07",
+        "start_frame": 1629,
+        "end_frame": 1913,
+        "duration_seconds": 11.833333333333334,
+        "audio": "scenes/en/scene-07.wav",
+        "shots": [
+          "body"
+        ],
+        "visual_plan": {
+          "schema_version": "1.0",
+          "scene_id": "scene-07",
+          "shots": [
+            "body"
+          ],
+          "focus": null,
+          "camera_moves": [
+            "establish"
+          ],
+          "camera_presets": [
+            "body-establish"
+          ],
+          "animations": [
+            "none"
+          ],
+          "animation_ids": [],
+          "asset_ids": [
+            "bodyparts3d.full_body"
+          ],
+          "assets_by_shot": {},
+          "illustrations_by_shot": {},
+          "laboratory_fact_ids": [],
+          "laboratory_measurements": [],
+          "asset_selections": [
+            {
+              "asset_id": "bodyparts3d.full_body",
+              "name": "Full-body transparent anatomy",
+              "organ_systems": [
+                "integumentary",
+                "cardiovascular",
+                "nervous",
+                "respiratory",
+                "digestive",
+                "urinary",
+                "skeletal"
+              ],
+              "concept_tags": [],
+              "reason": "Stable whole-body context for an establishing scene.",
+              "license": "CC BY 4.0",
+              "license_status": "verified",
+              "commercial_use_compatible": true,
+              "visual_relevance_validation": {
+                "validated": true,
+                "method": "anatomical target or supported animation registry match",
+                "clinical_review": "anatomical_source_only_not_clinician_reviewed"
+              }
+            }
+          ],
+          "patient_specific_damage": false,
+          "source_fact_ids": [
+            "f1"
+          ],
+          "medical_evidence_ids": [],
+          "variant": 0
+        },
+        "cut_frame": null,
+        "start_seconds": 67.875,
+        "end_seconds": 79.70833333333333,
+        "narration": "To recap, your report lists type 2 diabetes. For follow-up, it asks you to review the recorded laboratory results with the treating clinician.",
+        "on_screen": "Recorded follow-up",
+        "scene_type": "follow_up",
+        "camera_instructions": "static_card",
+        "animation_instructions": "show_text",
+        "anatomical_targets": [],
+        "patient_fact_ids": [
+          "f8",
+          "f1"
+        ],
+        "medical_evidence_ids": [],
+        "source_references": [
+          {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 251,
+            "end": 318,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          },
+          {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 62,
+            "end": 86,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          }
+        ],
+        "audio_sha256": "eeb6d02b989dd4deb0cc75e49cdbdd1d10a378058ba12b9d8ec9665313089df2"
+      }
+    ]
+  }
+}

@@ -1,0 +1,659 @@
+[
+  {
+    "id": "R1",
+    "language": "en",
+    "mode": "original",
+    "audio_s": 61.1694581,
+    "video_s": 26.5634147,
+    "end_to_end_s": 92.962501,
+    "requests": 21,
+    "frames": 1851,
+    "cues": 21,
+    "duration_s": 77.125,
+    "voice": "en-US-AvaMultilingualNeural",
+    "encoder": "h264_qsv",
+    "video": "R1/original/media/MedStory-EN.mp4",
+    "audio": "R1/original/media/narration-en.wav",
+    "subtitles": "R1/original/media/subtitles-en.srt",
+    "transcript": "R1/original/media/transcript-en.txt",
+    "quality": {
+      "source_verified": true,
+      "diagnosis": "Type 2 diabetes mellitus",
+      "symptoms": [
+        "fatigue",
+        "pain"
+      ],
+      "pain_site": "right foot",
+      "follow_up": "Review the recorded laboratory results with the treating clinician.",
+      "lab_graphic_inputs": [
+        [
+          "HbA1c",
+          "7.6",
+          "%",
+          [
+            "4.0",
+            "5.6"
+          ]
+        ],
+        [
+          "Fasting glucose",
+          "156",
+          "mg/dL",
+          [
+            "70",
+            "99"
+          ]
+        ]
+      ],
+      "all_fact_ids_linked": true,
+      "other_case_markers_absent": true,
+      "organ": "pancreas",
+      "shots": [
+        [
+          "body"
+        ],
+        [
+          "pancreas",
+          "cellular"
+        ],
+        [
+          "pancreas",
+          "cellular"
+        ],
+        [
+          "body"
+        ],
+        [
+          "laboratory"
+        ],
+        [
+          "laboratory"
+        ],
+        [
+          "body"
+        ]
+      ],
+      "animations": [
+        "medstory.cellular-processes",
+        "medstory.insulin-activity"
+      ],
+      "decoded_frames": 1851,
+      "subtitle_cues": 21,
+      "minimum_cue_audio_correlation": 0.9999768443613295,
+      "decoded_audio_samples": 3702000,
+      "frame_hashes": [
+        "7106419934cfb2d4a4dd6e77cc6df89b0814bdf5d9e46718725505cdbd78bec9",
+        "77d20ea3975fad1ee455922102804b83ca2eddf70dc172169ad0d2b40eda1efd",
+        "b5c57ace9a34c96dac9f99466d6624eab252b0cdbc02a3aa688dd8a2774412e1",
+        "43f5d2714f55247b65a97a047cee51be9bb0515c618ce0fe9ef7305d913c7e69",
+        "cd32102f6b621dbefaff12aff044a9f4b3bcf5a639b14bb278c54aab91d52fc2",
+        "dc651b5ba4ab2a702258fbb6eb7bb23b99c757d0d34fe48718a6d96fbc0ce2b3",
+        "2396d38ad02541d971ac36ba40481bd7638f893fef5048a27cd2e149d0788193",
+        "4c5f6bcce74f0b8722772b9a31ae4e6ae9b02fbd83a66ad2bbc9a7d35245b615",
+        "86323a44d9d7d5b7136c98c89d3bd0856ba8393b6990f24d06709d548e616bf9",
+        "407d7c00a315ae1fe6dea87149a7dec3a84a383b57df43b5ca814d08c4fe461a",
+        "a4ed36e4468472193a0b3e7500fd7652e2b4bc0466be7370d6aabd4a6acfc0cb",
+        "6f7ac234559d2c989ab6fcafe3b413021aab92825a9cb040fbeaa0a4716b8458",
+        "e27dee2bec948e4c3897507c10af04f87d968b8ec4a3785a8f3e832ebb1ae09c",
+        "dc7ba23ea62c39df95613cf3ec541e9c5b1b471896ebe854ffbe68157ec598cf",
+        "0bca6b743fb08f7343890cdc25a69a1feeb8cde077ee27f0ec7a3ecd646d375f",
+        "7e26cbcb2afd64be1b285d127ca87c9dc38c35b67d9608059b1577baf498d096",
+        "293b6d8d990e50c43e098a84d626d747bcf4f4fc4a0a5384e397c6ff70950d3a",
+        "64c082a8bd2f2e794fd8f0468985f022eeb2cce58048260b0b57b43e14b6fb1f",
+        "d8f2f3d01c6e4f3b37fa15a85b3b36bb712799a6395220ef3f863aa4ddadd3e3",
+        "0ddb7022988909176c6a1d4eda52720d80037a0bfcaef25bf1002d135d0b2513",
+        "95df47ffbc5b9f26f66f0cfb4925ed3fde6460fb7c60197c2c4c06674c4ec300"
+      ],
+      "contact_sheet": "R1/original/contact.png",
+      "transcript_checked": true,
+      "clinical_validation": false
+    }
+  },
+  {
+    "id": "R1",
+    "language": "en",
+    "mode": "optimized",
+    "audio_s": 10.6443224,
+    "video_s": 26.321207,
+    "end_to_end_s": 40.7691173,
+    "requests": 1,
+    "frames": 1920,
+    "cues": 21,
+    "duration_s": 80.0,
+    "voice": "en-US-AvaMultilingualNeural",
+    "encoder": "h264_qsv",
+    "video": "R1/optimized/media/MedStory-EN.mp4",
+    "audio": "R1/optimized/media/narration-en.wav",
+    "subtitles": "R1/optimized/media/subtitles-en.srt",
+    "transcript": "R1/optimized/media/transcript-en.txt",
+    "quality": {
+      "source_verified": true,
+      "diagnosis": "Type 2 diabetes mellitus",
+      "symptoms": [
+        "fatigue",
+        "pain"
+      ],
+      "pain_site": "right foot",
+      "follow_up": "Review the recorded laboratory results with the treating clinician.",
+      "lab_graphic_inputs": [
+        [
+          "HbA1c",
+          "7.6",
+          "%",
+          [
+            "4.0",
+            "5.6"
+          ]
+        ],
+        [
+          "Fasting glucose",
+          "156",
+          "mg/dL",
+          [
+            "70",
+            "99"
+          ]
+        ]
+      ],
+      "all_fact_ids_linked": true,
+      "other_case_markers_absent": true,
+      "organ": "pancreas",
+      "shots": [
+        [
+          "body"
+        ],
+        [
+          "pancreas",
+          "cellular"
+        ],
+        [
+          "pancreas",
+          "cellular"
+        ],
+        [
+          "body"
+        ],
+        [
+          "laboratory"
+        ],
+        [
+          "laboratory"
+        ],
+        [
+          "body"
+        ]
+      ],
+      "animations": [
+        "medstory.cellular-processes",
+        "medstory.insulin-activity"
+      ],
+      "decoded_frames": 1920,
+      "subtitle_cues": 21,
+      "minimum_cue_audio_correlation": 0.9999831724907798,
+      "decoded_audio_samples": 3840000,
+      "frame_hashes": [
+        "7106419934cfb2d4a4dd6e77cc6df89b0814bdf5d9e46718725505cdbd78bec9",
+        "68850077a612d20c495c38815b49ea2d0e6b4161425246b29074cf2a46f915e3",
+        "2e248eb74bb4292acec01b57939b06d31784e74faf807f0ed8744659c519e997",
+        "4deb27df946f41b25124f98b06bb45ae7fd072c1054468e1fc3d5401615eae6f",
+        "26a4c1da71b7b25f7e0812f4343fe34d14c71f863b75c302d075eb6f3314e375",
+        "3f55d106753789b001bbcf64e63925aec5ff8757846c49d1ddec3b8cd0dee20c",
+        "542a43103f3a79028076649ac0dde23648d9844fa7753db0d5798eab76b6ecbe",
+        "cf8c1acd603399a2ce73715a0607f8b0b1cd3c5a9afc8524da6e961e60b3e57e",
+        "8806dd3930cc4aaeaf7793ec7fa856d347ac40562396994e9cf3535521d93ab5",
+        "d956fec67420f841190dc11820fce85880553da44be723340e953f4bf264e289",
+        "60d9cf8b98bbbe7d39783dac11fe5aba77ecb3ca711b010c39b48a6e9abee9a3",
+        "9fcdaee4442eac53903599622925c244550b0afab303e24ec8ef95e6af8ad915",
+        "1d013879b37ada3e8395b8d1d109ab668680977f98f7ba4ddbcbab395101d5a4",
+        "14213ccac649e9459917fc8ba8647abcf273f1de00cb0bc6d4b6ad558a9c6857",
+        "93e57cd1c75ad624a2fab547998454c9867d2567d680df6f1e5815cf9ea85e35",
+        "9c3ba835c52073a419cd71b505621ef59c1aa87fe84136ae45141a6561b9bc23",
+        "efb9fee0f9a0b8875472d6bd9f04c0021102e88e43da4b359ad9a48543786d88",
+        "f11a6651cc1b74f0898352406781fcb184e5b4f055006c5901c755ba87ecea22",
+        "4c8f998e768d42746238f82c9f97d3541bcf0dcccb6e85150697cb42c6d9a6b7",
+        "dfb2a08ca6ca2376f98645e8c93cff967a898cee9cde694a23353a39225a0056",
+        "ec8f898892e848656bec2f7200a89841481b77b118d1e9434290864ca3b640ea"
+      ],
+      "contact_sheet": "R1/optimized/contact.png",
+      "transcript_checked": true,
+      "clinical_validation": false
+    }
+  },
+  {
+    "id": "R1",
+    "language": "en",
+    "mode": "production",
+    "audio_s": 11.3009707,
+    "video_s": 50.0453257,
+    "end_to_end_s": 68.4924049,
+    "requests": 1,
+    "frames": 1913,
+    "cues": 21,
+    "duration_s": 79.70833333333333,
+    "voice": "en-US-AvaMultilingualNeural",
+    "encoder": "h264_qsv",
+    "video": "R1/production/media/MedStory-EN.mp4",
+    "audio": "R1/production/media/narration-en.wav",
+    "subtitles": "R1/production/media/subtitles-en.srt",
+    "transcript": "R1/production/media/transcript-en.txt",
+    "quality": {
+      "source_verified": true,
+      "diagnosis": "Type 2 diabetes mellitus",
+      "symptoms": [
+        "fatigue",
+        "pain"
+      ],
+      "pain_site": "right foot",
+      "follow_up": "Review the recorded laboratory results with the treating clinician.",
+      "lab_graphic_inputs": [
+        [
+          "HbA1c",
+          "7.6",
+          "%",
+          [
+            "4.0",
+            "5.6"
+          ]
+        ],
+        [
+          "Fasting glucose",
+          "156",
+          "mg/dL",
+          [
+            "70",
+            "99"
+          ]
+        ]
+      ],
+      "all_fact_ids_linked": true,
+      "other_case_markers_absent": true,
+      "organ": "pancreas",
+      "shots": [
+        [
+          "body"
+        ],
+        [
+          "pancreas",
+          "cellular"
+        ],
+        [
+          "pancreas",
+          "cellular"
+        ],
+        [
+          "body"
+        ],
+        [
+          "laboratory"
+        ],
+        [
+          "laboratory"
+        ],
+        [
+          "body"
+        ]
+      ],
+      "animations": [
+        "medstory.cellular-processes",
+        "medstory.insulin-activity"
+      ],
+      "decoded_frames": 1913,
+      "subtitle_cues": 21,
+      "minimum_cue_audio_correlation": 0.9999877900289058,
+      "decoded_audio_samples": 3826000,
+      "frame_hashes": [
+        "7106419934cfb2d4a4dd6e77cc6df89b0814bdf5d9e46718725505cdbd78bec9",
+        "a67e3e9ed188f0508d2017f30ba0606b23c6692cbf953cf68692a3e1e481843d",
+        "f7228639c04f2511dc0325442892c72369ed02b85e480da81947f8a3ac1552d1",
+        "2949fbc8ea206f7600324566ad244aa03bbbe9e6f296e6a39365e1b5521c4947",
+        "c6f62d19c2ff6ff04a09af6ceb272a5e2228b32c18e951e3fbe1f24760873fb1",
+        "dab410ea28aece8ca1816bd1f31cc07e41c719fcdc445846dd8e915bd69892a3",
+        "a7161b102f64dc53d7d25c7d1230f4f1cb11982b5da20f004951c0b9725d4e24",
+        "111d9127ec8c69ebb8b24fa7a1d4f2ad57f083a2a4268c8cfad748437bf7a21d",
+        "9e17bb5c9987477c9af3cbf7c8803d5656d69b7a6a4af45780c4320e8f8298e6",
+        "b8ecf3cc8bf62379ea74788a6d7e38266354b79c4f61edde4183f993f2aaeceb",
+        "4c52baf4695e16af3f1b154529e99b68415e18ba180280605112272f06904809",
+        "a35df1e353a1c39adee353b923c6e36218e91911c1d63783185a5b139cbf4dc7",
+        "fca269f6693153050438c2288f747d186c3c3cf3a752c0f02a267969861f7936",
+        "14213ccac649e9459917fc8ba8647abcf273f1de00cb0bc6d4b6ad558a9c6857",
+        "93e57cd1c75ad624a2fab547998454c9867d2567d680df6f1e5815cf9ea85e35",
+        "f8b23e6f44a54e0211ae01dde65d067089136597474d7e42f7cc3feda3363888",
+        "efb9fee0f9a0b8875472d6bd9f04c0021102e88e43da4b359ad9a48543786d88",
+        "b4958fcaec6206db0766c6ddb1573381bcf2886e8e80fac08b97dd376b57a629",
+        "0402325377460e2d559a935af48b980f6801bca85e0df8a75d6cba0c7d188081",
+        "0839ebf32d7eeb71de48958980ce29b03cf38c700e6fb99711ca932f15f6d0a2",
+        "292ba606ef01f110ae92592cb8fed7595b35b10dc67264ab7907aff959008f9a"
+      ],
+      "contact_sheet": "R1/production/contact.png",
+      "transcript_checked": true,
+      "clinical_validation": false
+    }
+  },
+  {
+    "id": "R2",
+    "language": "ar",
+    "mode": "original",
+    "audio_s": 61.1702506,
+    "video_s": 54.2742822,
+    "end_to_end_s": 122.5639428,
+    "requests": 19,
+    "frames": 2614,
+    "cues": 19,
+    "duration_s": 108.91666666666667,
+    "voice": "ar-SA-ZariyahNeural",
+    "encoder": "h264_qsv",
+    "video": "R2/original/media/MedStory-AR.mp4",
+    "audio": "R2/original/media/narration-ar.wav",
+    "subtitles": "R2/original/media/subtitles-ar.srt",
+    "transcript": "R2/original/media/transcript-ar.txt",
+    "quality": {
+      "source_verified": true,
+      "diagnosis": "مرض الكلى المزمن",
+      "symptoms": [
+        "دوخة",
+        "ألم"
+      ],
+      "pain_site": "اليد اليسرى",
+      "follow_up": "راجع نتائج المختبر المسجلة مع الطبيب المعالج.",
+      "lab_graphic_inputs": [
+        [
+          "Serum creatinine",
+          "1.62",
+          "mg/dL",
+          [
+            "0.6",
+            "1.2"
+          ]
+        ],
+        [
+          "Potassium",
+          "4.3",
+          "mmol/L",
+          [
+            "3.5",
+            "5.1"
+          ]
+        ]
+      ],
+      "all_fact_ids_linked": true,
+      "other_case_markers_absent": true,
+      "organ": "kidneys",
+      "shots": [
+        [
+          "body"
+        ],
+        [
+          "kidneys",
+          "filtration"
+        ],
+        [
+          "kidneys",
+          "filtration"
+        ],
+        [
+          "body"
+        ],
+        [
+          "laboratory"
+        ],
+        [
+          "laboratory"
+        ],
+        [
+          "body"
+        ]
+      ],
+      "animations": [
+        "medstory.kidney-filtration"
+      ],
+      "decoded_frames": 2614,
+      "subtitle_cues": 19,
+      "minimum_cue_audio_correlation": 0.9999032421289006,
+      "decoded_audio_samples": 5228000,
+      "frame_hashes": [
+        "2b1b02f81199ce2148901f7eed6c75a2bb468af9c9035a74168524f45dcedfd6",
+        "68f336c116b9b88e659cde795ec044416813f6b18ba6af6bca4c39710e04e547",
+        "a5726e844237c96884b48044bff60ba55bf8dffd5a0fa7f4871f2bc434c89294",
+        "f83cbb4430a9a81618560b60736de543b8ee1122d852dae0941e29a59ae04bce",
+        "0a59bb44c02b2740a75ecff10546d321d442084b287fe3b9ab3cd1adc9d56f2b",
+        "483bb9b0263719610e78d17373c81790d41629182b9a9466f8d2396131765807",
+        "ea60427ff8421f99303a3e7e5cbfacb7266e008e5ef7ba43b967e4488914c70d",
+        "edd4c11141b6f1cb06214e4e0c0887ef4a205e3ab274f327aea1d2128bae4a77",
+        "a72df1edcf732c6065ae7e7278c334aa984a790aa814550948526ac676469eea",
+        "0632f1b337b8ff472e3bcee7ed81e9501dc94de2aa6cdbe11ef740b83bdf4682",
+        "086e9c550479f923bdfd5115f5d05d338a018d1440b2462450857ae170874281",
+        "02ad9fccc21eb81d19ec2462283b0473a2d27b503eed6677c8523610070a6677",
+        "b0ecb3ad05197e13a8f86716f983b0a3fbed7d98c03a34a06be32a64a32fe30b",
+        "127f0cf2af4d7f703b79b0c50b63a611111b9faeb3be3e37704df718014f1a4c",
+        "e30a4a945762332e191f12188051b4bc09be11281c06ec8151b9b505cb8132f8",
+        "01d3c2c774d25d65dd16d161aae64faf53b5f6746ab894c7b49fa562bde863b7",
+        "1b2a170bc850a19543a80c01df1e6a02ae3a5c9ff4799c6baa0f5d922f2e13db",
+        "0ee402fb878ac11d7d81b1b01fecc7216ff328b75d120d14729bb8a2b78f1e6e",
+        "4103588a4aff1037a38c63a20d8ef79c34330c88ebb73633e3d1f3a22250d001",
+        "2b7df2a1a212a94121926c921586e7ce5c6425cdefb7c14b8b535fd82c307c82",
+        "1aa46563aaee81e8bcc8ce94dee9580dd1caab40459fe36c93fc822b7649271b"
+      ],
+      "contact_sheet": "R2/original/contact.png",
+      "transcript_checked": true,
+      "clinical_validation": false
+    }
+  },
+  {
+    "id": "R2",
+    "language": "ar",
+    "mode": "optimized",
+    "audio_s": 6.8005224,
+    "video_s": 50.5367778,
+    "end_to_end_s": 61.3447374,
+    "requests": 1,
+    "frames": 2654,
+    "cues": 19,
+    "duration_s": 110.58333333333333,
+    "voice": "ar-SA-ZariyahNeural",
+    "encoder": "h264_qsv",
+    "video": "R2/optimized/media/MedStory-AR.mp4",
+    "audio": "R2/optimized/media/narration-ar.wav",
+    "subtitles": "R2/optimized/media/subtitles-ar.srt",
+    "transcript": "R2/optimized/media/transcript-ar.txt",
+    "quality": {
+      "source_verified": true,
+      "diagnosis": "مرض الكلى المزمن",
+      "symptoms": [
+        "دوخة",
+        "ألم"
+      ],
+      "pain_site": "اليد اليسرى",
+      "follow_up": "راجع نتائج المختبر المسجلة مع الطبيب المعالج.",
+      "lab_graphic_inputs": [
+        [
+          "Serum creatinine",
+          "1.62",
+          "mg/dL",
+          [
+            "0.6",
+            "1.2"
+          ]
+        ],
+        [
+          "Potassium",
+          "4.3",
+          "mmol/L",
+          [
+            "3.5",
+            "5.1"
+          ]
+        ]
+      ],
+      "all_fact_ids_linked": true,
+      "other_case_markers_absent": true,
+      "organ": "kidneys",
+      "shots": [
+        [
+          "body"
+        ],
+        [
+          "kidneys",
+          "filtration"
+        ],
+        [
+          "kidneys",
+          "filtration"
+        ],
+        [
+          "body"
+        ],
+        [
+          "laboratory"
+        ],
+        [
+          "laboratory"
+        ],
+        [
+          "body"
+        ]
+      ],
+      "animations": [
+        "medstory.kidney-filtration"
+      ],
+      "decoded_frames": 2654,
+      "subtitle_cues": 19,
+      "minimum_cue_audio_correlation": 0.9998477022066344,
+      "decoded_audio_samples": 5308000,
+      "frame_hashes": [
+        "2b1b02f81199ce2148901f7eed6c75a2bb468af9c9035a74168524f45dcedfd6",
+        "6ab2eb3f43ec618fd6d386f2b03cfe437e17955c3ea8a8d14dfdcf85d1125a42",
+        "0c3c6e910d4471b49f9d2c35f3bd3c516cc58344f582475b4403586df46b2d5c",
+        "fc6c925b1a798433765263090c52d37136ce251fde1ec931b66e4e09f100a59d",
+        "6bccc2666558016e4fe9913d2678819dc410dba84c8061a0caabb69f1cec7697",
+        "7745ba4596e30760d9dfdd911da4644dd295c228ba22e0769d6cf8d41af7828b",
+        "bc303a21f1ae488ad2b97ac1679bdb9d3cb5a3e9050ea5009e7825791b0445cc",
+        "4540d6408a2d2f156863059c6d9f14aa670f0da29b52de4c27c30c913c3bd2e5",
+        "0a244606632db6a68bd6ae49e7be303eb8cf06e8429c9ca8deae9b3dcc6f16c2",
+        "5e0298676ad55c9a2f7fdb40c2480c59a0c1073afda2b82cd8bcd1b24e9f598f",
+        "d079169886c81dc20d40d3b2206efc110d61ddb71ad6bea773b1420dcd58c31f",
+        "90e5f75fc8c33576c68f7828281d78e30438152f5f692bd4de776b07c84954aa",
+        "6ef37ac8638f428f8c45bb67f034f3fcc3d187f3eedfe4cbc23ab1b87076786f",
+        "127f0cf2af4d7f703b79b0c50b63a611111b9faeb3be3e37704df718014f1a4c",
+        "e30a4a945762332e191f12188051b4bc09be11281c06ec8151b9b505cb8132f8",
+        "7c8ca122e385af892dcc9ee58e5eb3a4b9e95ffa121bdd751471c309280501e0",
+        "a81010fefe361c7d7f08fffb0865401e6df2d0ff60ec23c3d1d7f6474048eeb4",
+        "377c1fb7e556827028a3dd36bb8d6640088f4eec3317c34fc9058bca855e2e5a",
+        "d2f8e56445f4d36feca6b5b9310ef24971f16e68ba5acf72b0836d73717fdd1f",
+        "942b70cae51ca4e063cb89f15f35ef8ed693f805a84793bfd58b99ad3de08a52",
+        "f4d1d736442886f2ce3b793b18e15b14239436eac10ab460cfee3c10eacb4b67"
+      ],
+      "contact_sheet": "R2/optimized/contact.png",
+      "transcript_checked": true,
+      "clinical_validation": false
+    }
+  },
+  {
+    "id": "R2",
+    "language": "ar",
+    "mode": "production",
+    "audio_s": 3.0886218,
+    "video_s": 69.5844405,
+    "end_to_end_s": 82.3098849,
+    "requests": 1,
+    "frames": 2654,
+    "cues": 19,
+    "duration_s": 110.58333333333333,
+    "voice": "ar-SA-ZariyahNeural",
+    "encoder": "h264_qsv",
+    "video": "R2/production/media/MedStory-AR.mp4",
+    "audio": "R2/production/media/narration-ar.wav",
+    "subtitles": "R2/production/media/subtitles-ar.srt",
+    "transcript": "R2/production/media/transcript-ar.txt",
+    "quality": {
+      "source_verified": true,
+      "diagnosis": "مرض الكلى المزمن",
+      "symptoms": [
+        "دوخة",
+        "ألم"
+      ],
+      "pain_site": "اليد اليسرى",
+      "follow_up": "راجع نتائج المختبر المسجلة مع الطبيب المعالج.",
+      "lab_graphic_inputs": [
+        [
+          "Serum creatinine",
+          "1.62",
+          "mg/dL",
+          [
+            "0.6",
+            "1.2"
+          ]
+        ],
+        [
+          "Potassium",
+          "4.3",
+          "mmol/L",
+          [
+            "3.5",
+            "5.1"
+          ]
+        ]
+      ],
+      "all_fact_ids_linked": true,
+      "other_case_markers_absent": true,
+      "organ": "kidneys",
+      "shots": [
+        [
+          "body"
+        ],
+        [
+          "kidneys",
+          "filtration"
+        ],
+        [
+          "kidneys",
+          "filtration"
+        ],
+        [
+          "body"
+        ],
+        [
+          "laboratory"
+        ],
+        [
+          "laboratory"
+        ],
+        [
+          "body"
+        ]
+      ],
+      "animations": [
+        "medstory.kidney-filtration"
+      ],
+      "decoded_frames": 2654,
+      "subtitle_cues": 19,
+      "minimum_cue_audio_correlation": 0.9998317732562912,
+      "decoded_audio_samples": 5308000,
+      "frame_hashes": [
+        "2b1b02f81199ce2148901f7eed6c75a2bb468af9c9035a74168524f45dcedfd6",
+        "6ab2eb3f43ec618fd6d386f2b03cfe437e17955c3ea8a8d14dfdcf85d1125a42",
+        "0c3c6e910d4471b49f9d2c35f3bd3c516cc58344f582475b4403586df46b2d5c",
+        "fc6c925b1a798433765263090c52d37136ce251fde1ec931b66e4e09f100a59d",
+        "6bccc2666558016e4fe9913d2678819dc410dba84c8061a0caabb69f1cec7697",
+        "7745ba4596e30760d9dfdd911da4644dd295c228ba22e0769d6cf8d41af7828b",
+        "bc303a21f1ae488ad2b97ac1679bdb9d3cb5a3e9050ea5009e7825791b0445cc",
+        "4540d6408a2d2f156863059c6d9f14aa670f0da29b52de4c27c30c913c3bd2e5",
+        "0a244606632db6a68bd6ae49e7be303eb8cf06e8429c9ca8deae9b3dcc6f16c2",
+        "5e0298676ad55c9a2f7fdb40c2480c59a0c1073afda2b82cd8bcd1b24e9f598f",
+        "d079169886c81dc20d40d3b2206efc110d61ddb71ad6bea773b1420dcd58c31f",
+        "90e5f75fc8c33576c68f7828281d78e30438152f5f692bd4de776b07c84954aa",
+        "6ef37ac8638f428f8c45bb67f034f3fcc3d187f3eedfe4cbc23ab1b87076786f",
+        "127f0cf2af4d7f703b79b0c50b63a611111b9faeb3be3e37704df718014f1a4c",
+        "e30a4a945762332e191f12188051b4bc09be11281c06ec8151b9b505cb8132f8",
+        "7c8ca122e385af892dcc9ee58e5eb3a4b9e95ffa121bdd751471c309280501e0",
+        "a81010fefe361c7d7f08fffb0865401e6df2d0ff60ec23c3d1d7f6474048eeb4",
+        "377c1fb7e556827028a3dd36bb8d6640088f4eec3317c34fc9058bca855e2e5a",
+        "d2f8e56445f4d36feca6b5b9310ef24971f16e68ba5acf72b0836d73717fdd1f",
+        "942b70cae51ca4e063cb89f15f35ef8ed693f805a84793bfd58b99ad3de08a52",
+        "f4d1d736442886f2ce3b793b18e15b14239436eac10ab460cfee3c10eacb4b67"
+      ],
+      "contact_sheet": "R2/production/contact.png",
+      "transcript_checked": true,
+      "clinical_validation": false
+    }
+  }
+]

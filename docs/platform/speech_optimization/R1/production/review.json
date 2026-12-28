@@ -1,0 +1,3058 @@
+{
+  "initial": {
+    "schema_version": "1.0",
+    "review_id": "367a3c2f36a507453dbbefcc144a2c1509b36afcc6add4b1",
+    "revision": 0,
+    "report": {
+      "events": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Fictional report for testing only",
+          "source_id": "MS-SPEECH-973-R1",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": []
+        },
+        {
+          "start": 34,
+          "end": 50,
+          "text": "Clinical history",
+          "source_id": "MS-SPEECH-973-R1",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": []
+        },
+        {
+          "start": 51,
+          "end": 87,
+          "text": "Diagnosis: Type 2 diabetes mellitus.",
+          "source_id": "MS-SPEECH-973-R1",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [
+            {
+              "start": 62,
+              "end": 86,
+              "text": "Type 2 diabetes mellitus",
+              "label": "condition",
+              "context": "Diagnosis: Type 2 diabetes mellitus.",
+              "flags": [],
+              "confidence": null,
+              "status": "unverified_mention",
+              "condition_id": "t2d",
+              "educational_anatomy": {
+                "system": "glucose_regulation",
+                "region": null
+              },
+              "method": "literal_dictionary"
+            }
+          ],
+          "observations": []
+        },
+        {
+          "start": 88,
+          "end": 112,
+          "text": "Patient reports fatigue.",
+          "source_id": "MS-SPEECH-973-R1",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": []
+        },
+        {
+          "start": 113,
+          "end": 152,
+          "text": "Patient reports pain in the right foot.",
+          "source_id": "MS-SPEECH-973-R1",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": []
+        },
+        {
+          "start": 153,
+          "end": 171,
+          "text": "Laboratory results",
+          "source_id": "MS-SPEECH-973-R1",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": []
+        },
+        {
+          "start": 172,
+          "end": 195,
+          "text": "HbA1c 7.6 % (4.0 - 5.6)",
+          "source_id": "MS-SPEECH-973-R1",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": [
+            {
+              "start": 172,
+              "end": 183,
+              "text": "HbA1c 7.6 %",
+              "kind": "hba1c",
+              "method": "literal_rules",
+              "status": "unverified_mention"
+            }
+          ]
+        },
+        {
+          "start": 196,
+          "end": 231,
+          "text": "Fasting glucose 156 mg/dL (70 - 99)",
+          "source_id": "MS-SPEECH-973-R1",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": [
+            {
+              "start": 196,
+              "end": 221,
+              "text": "Fasting glucose 156 mg/dL",
+              "kind": "glucose",
+              "method": "literal_rules",
+              "status": "unverified_mention"
+            }
+          ]
+        },
+        {
+          "start": 232,
+          "end": 250,
+          "text": "Recorded follow-up",
+          "source_id": "MS-SPEECH-973-R1",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": []
+        },
+        {
+          "start": 251,
+          "end": 318,
+          "text": "Review the recorded laboratory results with the treating clinician.",
+          "source_id": "MS-SPEECH-973-R1",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": []
+        },
+        {
+          "start": 319,
+          "end": 325,
+          "text": "Page 1",
+          "source_id": "MS-SPEECH-973-R1",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": []
+        }
+      ],
+      "review_id": "367a3c2f36a507453dbbefcc144a2c1509b36afcc6add4b1",
+      "source_id": "MS-SPEECH-973-R1",
+      "source_kind": "document",
+      "pages": [
+        {
+          "quality": {
+            "warnings": [],
+            "native_text": null,
+            "recovered_text": null,
+            "requires_source_review": false,
+            "classification": "narrative"
+          },
+          "page": 1,
+          "text": "Fictional report for testing only\nClinical history\nDiagnosis: Type 2 diabetes mellitus.\nPatient reports fatigue.\nPatient reports pain in the right foot.\nLaboratory results\nHbA1c 7.6 % (4.0 - 5.6)\nFasting glucose 156 mg/dL (70 - 99)\nRecorded follow-up\nReview the recorded laboratory results with the treating clinician.\nPage 1\n",
+          "method": "pdf_text",
+          "ocr_confidence": null,
+          "needs_review": false,
+          "mentions": [
+            {
+              "start": 62,
+              "end": 86,
+              "text": "Type 2 diabetes mellitus",
+              "label": "condition",
+              "context": "Diagnosis: Type 2 diabetes mellitus.",
+              "flags": [
+                "review_required"
+              ],
+              "confidence": null,
+              "status": "unverified_mention",
+              "condition_id": "t2d",
+              "educational_anatomy": {
+                "system": "glucose_regulation",
+                "region": null
+              },
+              "method": "literal_dictionary",
+              "assertion": "documented"
+            },
+            {
+              "start": 104,
+              "end": 111,
+              "text": "fatigue",
+              "label": "symptom_type",
+              "context": "Patient reports fatigue.",
+              "flags": [
+                "review_required"
+              ],
+              "confidence": null,
+              "status": "unverified_mention",
+              "assertion": "documented"
+            },
+            {
+              "start": 129,
+              "end": 133,
+              "text": "pain",
+              "label": "symptom_type",
+              "context": "Patient reports pain in the right foot.",
+              "flags": [
+                "review_required"
+              ],
+              "confidence": null,
+              "status": "unverified_mention",
+              "assertion": "documented"
+            },
+            {
+              "start": 141,
+              "end": 151,
+              "text": "right foot",
+              "label": "location",
+              "context": "Patient reports pain in the right foot.",
+              "flags": [
+                "review_required"
+              ],
+              "confidence": null,
+              "status": "unverified_mention",
+              "assertion": "documented"
+            },
+            {
+              "start": 147,
+              "end": 151,
+              "text": "foot",
+              "label": "body_region",
+              "context": "Patient reports pain in the right foot.",
+              "flags": [
+                "review_required"
+              ],
+              "confidence": null,
+              "status": "unverified_mention",
+              "assertion": "documented"
+            }
+          ],
+          "condition_mentions": [
+            {
+              "start": 62,
+              "end": 86,
+              "text": "Type 2 diabetes mellitus",
+              "label": "condition",
+              "context": "Diagnosis: Type 2 diabetes mellitus.",
+              "flags": [
+                "review_required"
+              ],
+              "confidence": null,
+              "status": "unverified_mention",
+              "condition_id": "t2d",
+              "educational_anatomy": {
+                "system": "glucose_regulation",
+                "region": null
+              },
+              "method": "literal_dictionary",
+              "assertion": "documented"
+            }
+          ],
+          "observations": [
+            {
+              "start": 172,
+              "end": 183,
+              "text": "HbA1c 7.6 %",
+              "kind": "hba1c",
+              "method": "literal_rules",
+              "status": "unverified_mention"
+            },
+            {
+              "start": 196,
+              "end": 221,
+              "text": "Fasting glucose 156 mg/dL",
+              "kind": "glucose",
+              "method": "literal_rules",
+              "status": "unverified_mention"
+            }
+          ],
+          "layout": [
+            [
+              {
+                "start": 0,
+                "end": 33,
+                "text": "Fictional report for testing only",
+                "box": [
+                  30.0,
+                  22.799999237060547,
+                  244.3040008544922,
+                  44.784000396728516
+                ]
+              }
+            ],
+            [
+              {
+                "start": 34,
+                "end": 50,
+                "text": "Clinical history",
+                "box": [
+                  30.0,
+                  65.80000305175781,
+                  133.12002563476562,
+                  87.78399658203125
+                ]
+              }
+            ],
+            [
+              {
+                "start": 51,
+                "end": 87,
+                "text": "Diagnosis: Type 2 diabetes mellitus.",
+                "box": [
+                  30.0,
+                  108.80000305175781,
+                  286.0959777832031,
+                  130.78399658203125
+                ]
+              }
+            ],
+            [
+              {
+                "start": 88,
+                "end": 112,
+                "text": "Patient reports fatigue.",
+                "box": [
+                  30.0,
+                  151.8000030517578,
+                  190.9759979248047,
+                  173.78399658203125
+                ]
+              }
+            ],
+            [
+              {
+                "start": 113,
+                "end": 152,
+                "text": "Patient reports pain in the right foot.",
+                "box": [
+                  30.0,
+                  194.8000030517578,
+                  283.47198486328125,
+                  216.78399658203125
+                ]
+              }
+            ],
+            [
+              {
+                "start": 153,
+                "end": 171,
+                "text": "Laboratory results",
+                "box": [
+                  30.0,
+                  237.8000030517578,
+                  158.04800415039062,
+                  259.78399658203125
+                ]
+              }
+            ],
+            [
+              {
+                "start": 172,
+                "end": 195,
+                "text": "HbA1c 7.6 % (4.0 - 5.6)",
+                "box": [
+                  30.0,
+                  280.79998779296875,
+                  197.18399047851562,
+                  302.78399658203125
+                ]
+              }
+            ],
+            [
+              {
+                "start": 196,
+                "end": 231,
+                "text": "Fasting glucose 156 mg/dL (70 - 99)",
+                "box": [
+                  30.0,
+                  323.79998779296875,
+                  287.0079650878906,
+                  345.78399658203125
+                ]
+              }
+            ],
+            [
+              {
+                "start": 232,
+                "end": 250,
+                "text": "Recorded follow-up",
+                "box": [
+                  30.0,
+                  366.79998779296875,
+                  167.8240203857422,
+                  388.78399658203125
+                ]
+              }
+            ],
+            [
+              {
+                "start": 251,
+                "end": 318,
+                "text": "Review the recorded laboratory results with the treating clinician.",
+                "box": [
+                  30.0,
+                  409.79998779296875,
+                  487.0559387207031,
+                  431.78399658203125
+                ]
+              }
+            ],
+            [
+              {
+                "start": 319,
+                "end": 325,
+                "text": "Page 1",
+                "box": [
+                  30.0,
+                  452.79998779296875,
+                  80.7040023803711,
+                  474.78399658203125
+                ]
+              }
+            ]
+          ],
+          "sections": [
+            {
+              "start": 0,
+              "end": 33,
+              "kind": "header"
+            },
+            {
+              "start": 34,
+              "end": 50,
+              "kind": "heading"
+            },
+            {
+              "start": 51,
+              "end": 87,
+              "kind": "history"
+            },
+            {
+              "start": 88,
+              "end": 112,
+              "kind": "history"
+            },
+            {
+              "start": 113,
+              "end": 152,
+              "kind": "history"
+            },
+            {
+              "start": 153,
+              "end": 171,
+              "kind": "heading"
+            },
+            {
+              "start": 172,
+              "end": 195,
+              "kind": "laboratory"
+            },
+            {
+              "start": 196,
+              "end": 231,
+              "kind": "laboratory"
+            },
+            {
+              "start": 232,
+              "end": 250,
+              "kind": "heading"
+            },
+            {
+              "start": 251,
+              "end": 318,
+              "kind": "follow_up"
+            },
+            {
+              "start": 319,
+              "end": 325,
+              "kind": "header"
+            }
+          ],
+          "laboratory": [
+            {
+              "start": 172,
+              "end": 195,
+              "text": "HbA1c 7.6 % (4.0 - 5.6)",
+              "kind": "hba1c",
+              "name": "HbA1c",
+              "value": "7.6",
+              "qualifier": null,
+              "unit": "%",
+              "reference_interval": [
+                "4.0",
+                "5.6"
+              ],
+              "reference_unit": null,
+              "flag": null,
+              "comparison": "above",
+              "page": 1,
+              "cells": [
+                {
+                  "start": 172,
+                  "end": 195,
+                  "text": "HbA1c 7.6 % (4.0 - 5.6)",
+                  "box": [
+                    30.0,
+                    280.79998779296875,
+                    197.18399047851562,
+                    302.78399658203125
+                  ]
+                }
+              ],
+              "review_required": false,
+              "issues": []
+            },
+            {
+              "start": 196,
+              "end": 231,
+              "text": "Fasting glucose 156 mg/dL (70 - 99)",
+              "kind": "glucose",
+              "name": "Fasting glucose",
+              "value": "156",
+              "qualifier": null,
+              "unit": "mg/dL",
+              "reference_interval": [
+                "70",
+                "99"
+              ],
+              "reference_unit": null,
+              "flag": null,
+              "comparison": "above",
+              "page": 1,
+              "cells": [
+                {
+                  "start": 196,
+                  "end": 231,
+                  "text": "Fasting glucose 156 mg/dL (70 - 99)",
+                  "box": [
+                    30.0,
+                    323.79998779296875,
+                    287.0079650878906,
+                    345.78399658203125
+                  ]
+                }
+              ],
+              "review_required": false,
+              "issues": []
+            }
+          ],
+          "clinical_observations": [
+            {
+              "page": 1,
+              "symptom": {
+                "start": 104,
+                "end": 111,
+                "text": "fatigue",
+                "label": "symptom_type",
+                "context": "Patient reports fatigue.",
+                "flags": [
+                  "review_required"
+                ],
+                "confidence": null,
+                "status": "unverified_mention",
+                "assertion": "documented"
+              },
+              "assertion": "documented",
+              "location": null,
+              "duration": null,
+              "severity": null,
+              "pain_score": null,
+              "spread": null,
+              "review_required": false
+            },
+            {
+              "page": 1,
+              "symptom": {
+                "start": 129,
+                "end": 133,
+                "text": "pain",
+                "label": "symptom_type",
+                "context": "Patient reports pain in the right foot.",
+                "flags": [
+                  "review_required"
+                ],
+                "confidence": null,
+                "status": "unverified_mention",
+                "assertion": "documented"
+              },
+              "assertion": "documented",
+              "location": {
+                "start": 141,
+                "end": 151,
+                "text": "right foot",
+                "label": "location",
+                "context": "Patient reports pain in the right foot.",
+                "flags": [
+                  "review_required"
+                ],
+                "confidence": null,
+                "status": "unverified_mention",
+                "assertion": "documented"
+              },
+              "duration": null,
+              "severity": null,
+              "pain_score": null,
+              "spread": null,
+              "review_required": false
+            }
+          ]
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "fact_id": "f1",
+        "state": "extracted",
+        "label": "condition",
+        "text": "Type 2 diabetes mellitus",
+        "assertion": "documented",
+        "condition_id": "t2d",
+        "measurement": null,
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R1",
+          "page": 1,
+          "start": 62,
+          "end": 86,
+          "method": "pdf_text",
+          "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+        },
+        "issues": [],
+        "blocked": [],
+        "original_quote": "Type 2 diabetes mellitus"
+      },
+      {
+        "fact_id": "f2",
+        "state": "extracted",
+        "label": "symptom_type",
+        "text": "fatigue",
+        "assertion": "documented",
+        "condition_id": null,
+        "measurement": null,
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R1",
+          "page": 1,
+          "start": 104,
+          "end": 111,
+          "method": "pdf_text",
+          "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+        },
+        "issues": [],
+        "blocked": [],
+        "original_quote": "fatigue"
+      },
+      {
+        "fact_id": "f3",
+        "state": "extracted",
+        "label": "symptom_type",
+        "text": "pain",
+        "assertion": "documented",
+        "condition_id": null,
+        "measurement": null,
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R1",
+          "page": 1,
+          "start": 129,
+          "end": 133,
+          "method": "pdf_text",
+          "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+        },
+        "issues": [],
+        "blocked": [],
+        "original_quote": "pain"
+      },
+      {
+        "fact_id": "f4",
+        "state": "extracted",
+        "label": "location",
+        "text": "right foot",
+        "assertion": "documented",
+        "condition_id": null,
+        "measurement": null,
+        "symptom_id": "f3",
+        "source": {
+          "source_id": "MS-SPEECH-973-R1",
+          "page": 1,
+          "start": 141,
+          "end": 151,
+          "method": "pdf_text",
+          "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+        },
+        "issues": [],
+        "blocked": [],
+        "original_quote": "right foot"
+      },
+      {
+        "fact_id": "f5",
+        "state": "extracted",
+        "label": "body_region",
+        "text": "foot",
+        "assertion": "documented",
+        "condition_id": null,
+        "measurement": null,
+        "symptom_id": "f3",
+        "source": {
+          "source_id": "MS-SPEECH-973-R1",
+          "page": 1,
+          "start": 147,
+          "end": 151,
+          "method": "pdf_text",
+          "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+        },
+        "issues": [],
+        "blocked": [],
+        "original_quote": "foot"
+      },
+      {
+        "fact_id": "f6",
+        "state": "extracted",
+        "label": "laboratory",
+        "text": null,
+        "assertion": null,
+        "condition_id": null,
+        "measurement": {
+          "name": "HbA1c",
+          "value": "7.6",
+          "unit": "%",
+          "reference_interval": [
+            "4.0",
+            "5.6"
+          ],
+          "reference_unit": null,
+          "qualifier": null,
+          "flag": null
+        },
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R1",
+          "page": 1,
+          "start": 172,
+          "end": 195,
+          "method": "pdf_text",
+          "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+        },
+        "issues": [],
+        "blocked": [],
+        "original_quote": "HbA1c 7.6 % (4.0 - 5.6)"
+      },
+      {
+        "fact_id": "f7",
+        "state": "extracted",
+        "label": "laboratory",
+        "text": null,
+        "assertion": null,
+        "condition_id": null,
+        "measurement": {
+          "name": "Fasting glucose",
+          "value": "156",
+          "unit": "mg/dL",
+          "reference_interval": [
+            "70",
+            "99"
+          ],
+          "reference_unit": null,
+          "qualifier": null,
+          "flag": null
+        },
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R1",
+          "page": 1,
+          "start": 196,
+          "end": 231,
+          "method": "pdf_text",
+          "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+        },
+        "issues": [],
+        "blocked": [],
+        "original_quote": "Fasting glucose 156 mg/dL (70 - 99)"
+      },
+      {
+        "fact_id": "f8",
+        "state": "requires_review",
+        "label": "follow_up",
+        "text": "Review the recorded laboratory results with the treating clinician.",
+        "assertion": null,
+        "condition_id": null,
+        "measurement": null,
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R1",
+          "page": 1,
+          "start": 251,
+          "end": 318,
+          "method": "pdf_text",
+          "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+        },
+        "issues": [],
+        "blocked": [],
+        "original_quote": "Review the recorded laboratory results with the treating clinician."
+      }
+    ],
+    "history": [],
+    "source_reviewed": false,
+    "source_history": []
+  },
+  "review": {
+    "schema_version": "1.0",
+    "review_id": "367a3c2f36a507453dbbefcc144a2c1509b36afcc6add4b1",
+    "revision": 9,
+    "report": {
+      "events": [
+        {
+          "start": 0,
+          "end": 33,
+          "text": "Fictional report for testing only",
+          "source_id": "MS-SPEECH-973-R1",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": []
+        },
+        {
+          "start": 34,
+          "end": 50,
+          "text": "Clinical history",
+          "source_id": "MS-SPEECH-973-R1",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": []
+        },
+        {
+          "start": 51,
+          "end": 87,
+          "text": "Diagnosis: Type 2 diabetes mellitus.",
+          "source_id": "MS-SPEECH-973-R1",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [
+            {
+              "start": 62,
+              "end": 86,
+              "text": "Type 2 diabetes mellitus",
+              "label": "condition",
+              "context": "Diagnosis: Type 2 diabetes mellitus.",
+              "flags": [],
+              "confidence": null,
+              "status": "unverified_mention",
+              "condition_id": "t2d",
+              "educational_anatomy": {
+                "system": "glucose_regulation",
+                "region": null
+              },
+              "method": "literal_dictionary"
+            }
+          ],
+          "observations": []
+        },
+        {
+          "start": 88,
+          "end": 112,
+          "text": "Patient reports fatigue.",
+          "source_id": "MS-SPEECH-973-R1",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": []
+        },
+        {
+          "start": 113,
+          "end": 152,
+          "text": "Patient reports pain in the right foot.",
+          "source_id": "MS-SPEECH-973-R1",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": []
+        },
+        {
+          "start": 153,
+          "end": 171,
+          "text": "Laboratory results",
+          "source_id": "MS-SPEECH-973-R1",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": []
+        },
+        {
+          "start": 172,
+          "end": 195,
+          "text": "HbA1c 7.6 % (4.0 - 5.6)",
+          "source_id": "MS-SPEECH-973-R1",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": [
+            {
+              "start": 172,
+              "end": 183,
+              "text": "HbA1c 7.6 %",
+              "kind": "hba1c",
+              "method": "literal_rules",
+              "status": "unverified_mention"
+            }
+          ]
+        },
+        {
+          "start": 196,
+          "end": 231,
+          "text": "Fasting glucose 156 mg/dL (70 - 99)",
+          "source_id": "MS-SPEECH-973-R1",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": [
+            {
+              "start": 196,
+              "end": 221,
+              "text": "Fasting glucose 156 mg/dL",
+              "kind": "glucose",
+              "method": "literal_rules",
+              "status": "unverified_mention"
+            }
+          ]
+        },
+        {
+          "start": 232,
+          "end": 250,
+          "text": "Recorded follow-up",
+          "source_id": "MS-SPEECH-973-R1",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": []
+        },
+        {
+          "start": 251,
+          "end": 318,
+          "text": "Review the recorded laboratory results with the treating clinician.",
+          "source_id": "MS-SPEECH-973-R1",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": []
+        },
+        {
+          "start": 319,
+          "end": 325,
+          "text": "Page 1",
+          "source_id": "MS-SPEECH-973-R1",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": []
+        }
+      ],
+      "review_id": "367a3c2f36a507453dbbefcc144a2c1509b36afcc6add4b1",
+      "source_id": "MS-SPEECH-973-R1",
+      "source_kind": "document",
+      "pages": [
+        {
+          "quality": {
+            "warnings": [],
+            "native_text": null,
+            "recovered_text": null,
+            "requires_source_review": false,
+            "classification": "narrative"
+          },
+          "page": 1,
+          "text": "Fictional report for testing only\nClinical history\nDiagnosis: Type 2 diabetes mellitus.\nPatient reports fatigue.\nPatient reports pain in the right foot.\nLaboratory results\nHbA1c 7.6 % (4.0 - 5.6)\nFasting glucose 156 mg/dL (70 - 99)\nRecorded follow-up\nReview the recorded laboratory results with the treating clinician.\nPage 1\n",
+          "method": "pdf_text",
+          "ocr_confidence": null,
+          "needs_review": false,
+          "mentions": [
+            {
+              "start": 62,
+              "end": 86,
+              "text": "Type 2 diabetes mellitus",
+              "label": "condition",
+              "context": "Diagnosis: Type 2 diabetes mellitus.",
+              "flags": [
+                "review_required"
+              ],
+              "confidence": null,
+              "status": "unverified_mention",
+              "condition_id": "t2d",
+              "educational_anatomy": {
+                "system": "glucose_regulation",
+                "region": null
+              },
+              "method": "literal_dictionary",
+              "assertion": "documented"
+            },
+            {
+              "start": 104,
+              "end": 111,
+              "text": "fatigue",
+              "label": "symptom_type",
+              "context": "Patient reports fatigue.",
+              "flags": [
+                "review_required"
+              ],
+              "confidence": null,
+              "status": "unverified_mention",
+              "assertion": "documented"
+            },
+            {
+              "start": 129,
+              "end": 133,
+              "text": "pain",
+              "label": "symptom_type",
+              "context": "Patient reports pain in the right foot.",
+              "flags": [
+                "review_required"
+              ],
+              "confidence": null,
+              "status": "unverified_mention",
+              "assertion": "documented"
+            },
+            {
+              "start": 141,
+              "end": 151,
+              "text": "right foot",
+              "label": "location",
+              "context": "Patient reports pain in the right foot.",
+              "flags": [
+                "review_required"
+              ],
+              "confidence": null,
+              "status": "unverified_mention",
+              "assertion": "documented"
+            },
+            {
+              "start": 147,
+              "end": 151,
+              "text": "foot",
+              "label": "body_region",
+              "context": "Patient reports pain in the right foot.",
+              "flags": [
+                "review_required"
+              ],
+              "confidence": null,
+              "status": "unverified_mention",
+              "assertion": "documented"
+            }
+          ],
+          "condition_mentions": [
+            {
+              "start": 62,
+              "end": 86,
+              "text": "Type 2 diabetes mellitus",
+              "label": "condition",
+              "context": "Diagnosis: Type 2 diabetes mellitus.",
+              "flags": [
+                "review_required"
+              ],
+              "confidence": null,
+              "status": "unverified_mention",
+              "condition_id": "t2d",
+              "educational_anatomy": {
+                "system": "glucose_regulation",
+                "region": null
+              },
+              "method": "literal_dictionary",
+              "assertion": "documented"
+            }
+          ],
+          "observations": [
+            {
+              "start": 172,
+              "end": 183,
+              "text": "HbA1c 7.6 %",
+              "kind": "hba1c",
+              "method": "literal_rules",
+              "status": "unverified_mention"
+            },
+            {
+              "start": 196,
+              "end": 221,
+              "text": "Fasting glucose 156 mg/dL",
+              "kind": "glucose",
+              "method": "literal_rules",
+              "status": "unverified_mention"
+            }
+          ],
+          "layout": [
+            [
+              {
+                "start": 0,
+                "end": 33,
+                "text": "Fictional report for testing only",
+                "box": [
+                  30.0,
+                  22.799999237060547,
+                  244.3040008544922,
+                  44.784000396728516
+                ]
+              }
+            ],
+            [
+              {
+                "start": 34,
+                "end": 50,
+                "text": "Clinical history",
+                "box": [
+                  30.0,
+                  65.80000305175781,
+                  133.12002563476562,
+                  87.78399658203125
+                ]
+              }
+            ],
+            [
+              {
+                "start": 51,
+                "end": 87,
+                "text": "Diagnosis: Type 2 diabetes mellitus.",
+                "box": [
+                  30.0,
+                  108.80000305175781,
+                  286.0959777832031,
+                  130.78399658203125
+                ]
+              }
+            ],
+            [
+              {
+                "start": 88,
+                "end": 112,
+                "text": "Patient reports fatigue.",
+                "box": [
+                  30.0,
+                  151.8000030517578,
+                  190.9759979248047,
+                  173.78399658203125
+                ]
+              }
+            ],
+            [
+              {
+                "start": 113,
+                "end": 152,
+                "text": "Patient reports pain in the right foot.",
+                "box": [
+                  30.0,
+                  194.8000030517578,
+                  283.47198486328125,
+                  216.78399658203125
+                ]
+              }
+            ],
+            [
+              {
+                "start": 153,
+                "end": 171,
+                "text": "Laboratory results",
+                "box": [
+                  30.0,
+                  237.8000030517578,
+                  158.04800415039062,
+                  259.78399658203125
+                ]
+              }
+            ],
+            [
+              {
+                "start": 172,
+                "end": 195,
+                "text": "HbA1c 7.6 % (4.0 - 5.6)",
+                "box": [
+                  30.0,
+                  280.79998779296875,
+                  197.18399047851562,
+                  302.78399658203125
+                ]
+              }
+            ],
+            [
+              {
+                "start": 196,
+                "end": 231,
+                "text": "Fasting glucose 156 mg/dL (70 - 99)",
+                "box": [
+                  30.0,
+                  323.79998779296875,
+                  287.0079650878906,
+                  345.78399658203125
+                ]
+              }
+            ],
+            [
+              {
+                "start": 232,
+                "end": 250,
+                "text": "Recorded follow-up",
+                "box": [
+                  30.0,
+                  366.79998779296875,
+                  167.8240203857422,
+                  388.78399658203125
+                ]
+              }
+            ],
+            [
+              {
+                "start": 251,
+                "end": 318,
+                "text": "Review the recorded laboratory results with the treating clinician.",
+                "box": [
+                  30.0,
+                  409.79998779296875,
+                  487.0559387207031,
+                  431.78399658203125
+                ]
+              }
+            ],
+            [
+              {
+                "start": 319,
+                "end": 325,
+                "text": "Page 1",
+                "box": [
+                  30.0,
+                  452.79998779296875,
+                  80.7040023803711,
+                  474.78399658203125
+                ]
+              }
+            ]
+          ],
+          "sections": [
+            {
+              "start": 0,
+              "end": 33,
+              "kind": "header"
+            },
+            {
+              "start": 34,
+              "end": 50,
+              "kind": "heading"
+            },
+            {
+              "start": 51,
+              "end": 87,
+              "kind": "history"
+            },
+            {
+              "start": 88,
+              "end": 112,
+              "kind": "history"
+            },
+            {
+              "start": 113,
+              "end": 152,
+              "kind": "history"
+            },
+            {
+              "start": 153,
+              "end": 171,
+              "kind": "heading"
+            },
+            {
+              "start": 172,
+              "end": 195,
+              "kind": "laboratory"
+            },
+            {
+              "start": 196,
+              "end": 231,
+              "kind": "laboratory"
+            },
+            {
+              "start": 232,
+              "end": 250,
+              "kind": "heading"
+            },
+            {
+              "start": 251,
+              "end": 318,
+              "kind": "follow_up"
+            },
+            {
+              "start": 319,
+              "end": 325,
+              "kind": "header"
+            }
+          ],
+          "laboratory": [
+            {
+              "start": 172,
+              "end": 195,
+              "text": "HbA1c 7.6 % (4.0 - 5.6)",
+              "kind": "hba1c",
+              "name": "HbA1c",
+              "value": "7.6",
+              "qualifier": null,
+              "unit": "%",
+              "reference_interval": [
+                "4.0",
+                "5.6"
+              ],
+              "reference_unit": null,
+              "flag": null,
+              "comparison": "above",
+              "page": 1,
+              "cells": [
+                {
+                  "start": 172,
+                  "end": 195,
+                  "text": "HbA1c 7.6 % (4.0 - 5.6)",
+                  "box": [
+                    30.0,
+                    280.79998779296875,
+                    197.18399047851562,
+                    302.78399658203125
+                  ]
+                }
+              ],
+              "review_required": false,
+              "issues": []
+            },
+            {
+              "start": 196,
+              "end": 231,
+              "text": "Fasting glucose 156 mg/dL (70 - 99)",
+              "kind": "glucose",
+              "name": "Fasting glucose",
+              "value": "156",
+              "qualifier": null,
+              "unit": "mg/dL",
+              "reference_interval": [
+                "70",
+                "99"
+              ],
+              "reference_unit": null,
+              "flag": null,
+              "comparison": "above",
+              "page": 1,
+              "cells": [
+                {
+                  "start": 196,
+                  "end": 231,
+                  "text": "Fasting glucose 156 mg/dL (70 - 99)",
+                  "box": [
+                    30.0,
+                    323.79998779296875,
+                    287.0079650878906,
+                    345.78399658203125
+                  ]
+                }
+              ],
+              "review_required": false,
+              "issues": []
+            }
+          ],
+          "clinical_observations": [
+            {
+              "page": 1,
+              "symptom": {
+                "start": 104,
+                "end": 111,
+                "text": "fatigue",
+                "label": "symptom_type",
+                "context": "Patient reports fatigue.",
+                "flags": [
+                  "review_required"
+                ],
+                "confidence": null,
+                "status": "unverified_mention",
+                "assertion": "documented"
+              },
+              "assertion": "documented",
+              "location": null,
+              "duration": null,
+              "severity": null,
+              "pain_score": null,
+              "spread": null,
+              "review_required": false
+            },
+            {
+              "page": 1,
+              "symptom": {
+                "start": 129,
+                "end": 133,
+                "text": "pain",
+                "label": "symptom_type",
+                "context": "Patient reports pain in the right foot.",
+                "flags": [
+                  "review_required"
+                ],
+                "confidence": null,
+                "status": "unverified_mention",
+                "assertion": "documented"
+              },
+              "assertion": "documented",
+              "location": {
+                "start": 141,
+                "end": 151,
+                "text": "right foot",
+                "label": "location",
+                "context": "Patient reports pain in the right foot.",
+                "flags": [
+                  "review_required"
+                ],
+                "confidence": null,
+                "status": "unverified_mention",
+                "assertion": "documented"
+              },
+              "duration": null,
+              "severity": null,
+              "pain_score": null,
+              "spread": null,
+              "review_required": false
+            }
+          ]
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "fact_id": "f1",
+        "state": "verified",
+        "label": "condition",
+        "text": "Type 2 diabetes mellitus",
+        "assertion": "documented",
+        "condition_id": "t2d",
+        "measurement": null,
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R1",
+          "page": 1,
+          "start": 62,
+          "end": 86,
+          "method": "pdf_text",
+          "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+        },
+        "issues": [],
+        "blocked": [],
+        "original_quote": "Type 2 diabetes mellitus"
+      },
+      {
+        "fact_id": "f2",
+        "state": "verified",
+        "label": "symptom_type",
+        "text": "fatigue",
+        "assertion": "documented",
+        "condition_id": null,
+        "measurement": null,
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R1",
+          "page": 1,
+          "start": 104,
+          "end": 111,
+          "method": "pdf_text",
+          "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+        },
+        "issues": [],
+        "blocked": [],
+        "original_quote": "fatigue"
+      },
+      {
+        "fact_id": "f3",
+        "state": "verified",
+        "label": "symptom_type",
+        "text": "pain",
+        "assertion": "documented",
+        "condition_id": null,
+        "measurement": null,
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R1",
+          "page": 1,
+          "start": 129,
+          "end": 133,
+          "method": "pdf_text",
+          "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+        },
+        "issues": [],
+        "blocked": [],
+        "original_quote": "pain"
+      },
+      {
+        "fact_id": "f4",
+        "state": "verified",
+        "label": "location",
+        "text": "right foot",
+        "assertion": "documented",
+        "condition_id": null,
+        "measurement": null,
+        "symptom_id": "f3",
+        "source": {
+          "source_id": "MS-SPEECH-973-R1",
+          "page": 1,
+          "start": 141,
+          "end": 151,
+          "method": "pdf_text",
+          "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+        },
+        "issues": [],
+        "blocked": [],
+        "original_quote": "right foot"
+      },
+      {
+        "fact_id": "f5",
+        "state": "verified",
+        "label": "body_region",
+        "text": "foot",
+        "assertion": "documented",
+        "condition_id": null,
+        "measurement": null,
+        "symptom_id": "f3",
+        "source": {
+          "source_id": "MS-SPEECH-973-R1",
+          "page": 1,
+          "start": 147,
+          "end": 151,
+          "method": "pdf_text",
+          "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+        },
+        "issues": [],
+        "blocked": [],
+        "original_quote": "foot"
+      },
+      {
+        "fact_id": "f6",
+        "state": "verified",
+        "label": "laboratory",
+        "text": null,
+        "assertion": null,
+        "condition_id": null,
+        "measurement": {
+          "name": "HbA1c",
+          "value": "7.6",
+          "unit": "%",
+          "reference_interval": [
+            "4.0",
+            "5.6"
+          ],
+          "reference_unit": null,
+          "qualifier": null,
+          "flag": null
+        },
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R1",
+          "page": 1,
+          "start": 172,
+          "end": 195,
+          "method": "pdf_text",
+          "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+        },
+        "issues": [],
+        "blocked": [],
+        "original_quote": "HbA1c 7.6 % (4.0 - 5.6)"
+      },
+      {
+        "fact_id": "f7",
+        "state": "verified",
+        "label": "laboratory",
+        "text": null,
+        "assertion": null,
+        "condition_id": null,
+        "measurement": {
+          "name": "Fasting glucose",
+          "value": "156",
+          "unit": "mg/dL",
+          "reference_interval": [
+            "70",
+            "99"
+          ],
+          "reference_unit": null,
+          "qualifier": null,
+          "flag": null
+        },
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R1",
+          "page": 1,
+          "start": 196,
+          "end": 231,
+          "method": "pdf_text",
+          "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+        },
+        "issues": [],
+        "blocked": [],
+        "original_quote": "Fasting glucose 156 mg/dL (70 - 99)"
+      },
+      {
+        "fact_id": "f8",
+        "state": "verified",
+        "label": "follow_up",
+        "text": "Review the recorded laboratory results with the treating clinician.",
+        "assertion": null,
+        "condition_id": null,
+        "measurement": null,
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R1",
+          "page": 1,
+          "start": 251,
+          "end": 318,
+          "method": "pdf_text",
+          "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+        },
+        "issues": [],
+        "blocked": [],
+        "original_quote": "Review the recorded laboratory results with the treating clinician."
+      }
+    ],
+    "history": [
+      {
+        "revision": 2,
+        "timestamp": "2026-12-28T12:57:55.789777+00:00",
+        "decision": {
+          "revision": 1,
+          "fact_id": "f1",
+          "action": "verified",
+          "source_checked": true,
+          "decimal_checked": false,
+          "checked_fields": [],
+          "correction": null
+        },
+        "before": {
+          "fact_id": "f1",
+          "state": "extracted",
+          "label": "condition",
+          "text": "Type 2 diabetes mellitus",
+          "assertion": "documented",
+          "condition_id": "t2d",
+          "measurement": null,
+          "symptom_id": null,
+          "source": {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 62,
+            "end": 86,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          }
+        },
+        "after": {
+          "fact_id": "f1",
+          "state": "verified",
+          "label": "condition",
+          "text": "Type 2 diabetes mellitus",
+          "assertion": "documented",
+          "condition_id": "t2d",
+          "measurement": null,
+          "symptom_id": null,
+          "source": {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 62,
+            "end": 86,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          }
+        }
+      },
+      {
+        "revision": 3,
+        "timestamp": "2026-12-28T12:57:55.800473+00:00",
+        "decision": {
+          "revision": 2,
+          "fact_id": "f2",
+          "action": "verified",
+          "source_checked": true,
+          "decimal_checked": false,
+          "checked_fields": [],
+          "correction": null
+        },
+        "before": {
+          "fact_id": "f2",
+          "state": "extracted",
+          "label": "symptom_type",
+          "text": "fatigue",
+          "assertion": "documented",
+          "condition_id": null,
+          "measurement": null,
+          "symptom_id": null,
+          "source": {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 104,
+            "end": 111,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          }
+        },
+        "after": {
+          "fact_id": "f2",
+          "state": "verified",
+          "label": "symptom_type",
+          "text": "fatigue",
+          "assertion": "documented",
+          "condition_id": null,
+          "measurement": null,
+          "symptom_id": null,
+          "source": {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 104,
+            "end": 111,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          }
+        }
+      },
+      {
+        "revision": 4,
+        "timestamp": "2026-12-28T12:57:55.811332+00:00",
+        "decision": {
+          "revision": 3,
+          "fact_id": "f3",
+          "action": "verified",
+          "source_checked": true,
+          "decimal_checked": false,
+          "checked_fields": [],
+          "correction": null
+        },
+        "before": {
+          "fact_id": "f3",
+          "state": "extracted",
+          "label": "symptom_type",
+          "text": "pain",
+          "assertion": "documented",
+          "condition_id": null,
+          "measurement": null,
+          "symptom_id": null,
+          "source": {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 129,
+            "end": 133,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          }
+        },
+        "after": {
+          "fact_id": "f3",
+          "state": "verified",
+          "label": "symptom_type",
+          "text": "pain",
+          "assertion": "documented",
+          "condition_id": null,
+          "measurement": null,
+          "symptom_id": null,
+          "source": {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 129,
+            "end": 133,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          }
+        }
+      },
+      {
+        "revision": 5,
+        "timestamp": "2026-12-28T12:57:55.821598+00:00",
+        "decision": {
+          "revision": 4,
+          "fact_id": "f6",
+          "action": "verified",
+          "source_checked": true,
+          "decimal_checked": true,
+          "checked_fields": [
+            "flag",
+            "name",
+            "qualifier",
+            "reference_interval",
+            "reference_unit",
+            "unit",
+            "value"
+          ],
+          "correction": null
+        },
+        "before": {
+          "fact_id": "f6",
+          "state": "extracted",
+          "label": "laboratory",
+          "text": null,
+          "assertion": null,
+          "condition_id": null,
+          "measurement": {
+            "name": "HbA1c",
+            "value": "7.6",
+            "unit": "%",
+            "reference_interval": [
+              "4.0",
+              "5.6"
+            ],
+            "reference_unit": null,
+            "qualifier": null,
+            "flag": null
+          },
+          "symptom_id": null,
+          "source": {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 172,
+            "end": 195,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          }
+        },
+        "after": {
+          "fact_id": "f6",
+          "state": "verified",
+          "label": "laboratory",
+          "text": null,
+          "assertion": null,
+          "condition_id": null,
+          "measurement": {
+            "name": "HbA1c",
+            "value": "7.6",
+            "unit": "%",
+            "reference_interval": [
+              "4.0",
+              "5.6"
+            ],
+            "reference_unit": null,
+            "qualifier": null,
+            "flag": null
+          },
+          "symptom_id": null,
+          "source": {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 172,
+            "end": 195,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          }
+        }
+      },
+      {
+        "revision": 6,
+        "timestamp": "2026-12-28T12:57:55.830368+00:00",
+        "decision": {
+          "revision": 5,
+          "fact_id": "f7",
+          "action": "verified",
+          "source_checked": true,
+          "decimal_checked": true,
+          "checked_fields": [
+            "flag",
+            "name",
+            "qualifier",
+            "reference_interval",
+            "reference_unit",
+            "unit",
+            "value"
+          ],
+          "correction": null
+        },
+        "before": {
+          "fact_id": "f7",
+          "state": "extracted",
+          "label": "laboratory",
+          "text": null,
+          "assertion": null,
+          "condition_id": null,
+          "measurement": {
+            "name": "Fasting glucose",
+            "value": "156",
+            "unit": "mg/dL",
+            "reference_interval": [
+              "70",
+              "99"
+            ],
+            "reference_unit": null,
+            "qualifier": null,
+            "flag": null
+          },
+          "symptom_id": null,
+          "source": {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 196,
+            "end": 231,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          }
+        },
+        "after": {
+          "fact_id": "f7",
+          "state": "verified",
+          "label": "laboratory",
+          "text": null,
+          "assertion": null,
+          "condition_id": null,
+          "measurement": {
+            "name": "Fasting glucose",
+            "value": "156",
+            "unit": "mg/dL",
+            "reference_interval": [
+              "70",
+              "99"
+            ],
+            "reference_unit": null,
+            "qualifier": null,
+            "flag": null
+          },
+          "symptom_id": null,
+          "source": {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 196,
+            "end": 231,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          }
+        }
+      },
+      {
+        "revision": 7,
+        "timestamp": "2026-12-28T12:57:55.840797+00:00",
+        "decision": {
+          "revision": 6,
+          "fact_id": "f8",
+          "action": "verified",
+          "source_checked": true,
+          "decimal_checked": false,
+          "checked_fields": [],
+          "correction": null
+        },
+        "before": {
+          "fact_id": "f8",
+          "state": "requires_review",
+          "label": "follow_up",
+          "text": "Review the recorded laboratory results with the treating clinician.",
+          "assertion": null,
+          "condition_id": null,
+          "measurement": null,
+          "symptom_id": null,
+          "source": {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 251,
+            "end": 318,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          }
+        },
+        "after": {
+          "fact_id": "f8",
+          "state": "verified",
+          "label": "follow_up",
+          "text": "Review the recorded laboratory results with the treating clinician.",
+          "assertion": null,
+          "condition_id": null,
+          "measurement": null,
+          "symptom_id": null,
+          "source": {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 251,
+            "end": 318,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          }
+        }
+      },
+      {
+        "revision": 8,
+        "timestamp": "2026-12-28T12:57:55.850241+00:00",
+        "decision": {
+          "revision": 7,
+          "fact_id": "f4",
+          "action": "verified",
+          "source_checked": true,
+          "decimal_checked": false,
+          "checked_fields": [],
+          "correction": null
+        },
+        "before": {
+          "fact_id": "f4",
+          "state": "extracted",
+          "label": "location",
+          "text": "right foot",
+          "assertion": "documented",
+          "condition_id": null,
+          "measurement": null,
+          "symptom_id": "f3",
+          "source": {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 141,
+            "end": 151,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          }
+        },
+        "after": {
+          "fact_id": "f4",
+          "state": "verified",
+          "label": "location",
+          "text": "right foot",
+          "assertion": "documented",
+          "condition_id": null,
+          "measurement": null,
+          "symptom_id": "f3",
+          "source": {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 141,
+            "end": 151,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          }
+        }
+      },
+      {
+        "revision": 9,
+        "timestamp": "2026-12-28T12:57:55.859534+00:00",
+        "decision": {
+          "revision": 8,
+          "fact_id": "f5",
+          "action": "verified",
+          "source_checked": true,
+          "decimal_checked": false,
+          "checked_fields": [],
+          "correction": null
+        },
+        "before": {
+          "fact_id": "f5",
+          "state": "extracted",
+          "label": "body_region",
+          "text": "foot",
+          "assertion": "documented",
+          "condition_id": null,
+          "measurement": null,
+          "symptom_id": "f3",
+          "source": {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 147,
+            "end": 151,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          }
+        },
+        "after": {
+          "fact_id": "f5",
+          "state": "verified",
+          "label": "body_region",
+          "text": "foot",
+          "assertion": "documented",
+          "condition_id": null,
+          "measurement": null,
+          "symptom_id": "f3",
+          "source": {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 147,
+            "end": 151,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          }
+        }
+      }
+    ],
+    "source_reviewed": true,
+    "source_history": [
+      {
+        "revision": 0,
+        "before": {
+          "events": [
+            {
+              "start": 0,
+              "end": 33,
+              "text": "Fictional report for testing only",
+              "source_id": "MS-SPEECH-973-R1",
+              "source_kind": "document",
+              "page": 1,
+              "event_date": null,
+              "date_basis": "unknown",
+              "condition_mentions": [],
+              "observations": []
+            },
+            {
+              "start": 34,
+              "end": 50,
+              "text": "Clinical history",
+              "source_id": "MS-SPEECH-973-R1",
+              "source_kind": "document",
+              "page": 1,
+              "event_date": null,
+              "date_basis": "unknown",
+              "condition_mentions": [],
+              "observations": []
+            },
+            {
+              "start": 51,
+              "end": 87,
+              "text": "Diagnosis: Type 2 diabetes mellitus.",
+              "source_id": "MS-SPEECH-973-R1",
+              "source_kind": "document",
+              "page": 1,
+              "event_date": null,
+              "date_basis": "unknown",
+              "condition_mentions": [
+                {
+                  "start": 62,
+                  "end": 86,
+                  "text": "Type 2 diabetes mellitus",
+                  "label": "condition",
+                  "context": "Diagnosis: Type 2 diabetes mellitus.",
+                  "flags": [],
+                  "confidence": null,
+                  "status": "unverified_mention",
+                  "condition_id": "t2d",
+                  "educational_anatomy": {
+                    "system": "glucose_regulation",
+                    "region": null
+                  },
+                  "method": "literal_dictionary"
+                }
+              ],
+              "observations": []
+            },
+            {
+              "start": 88,
+              "end": 112,
+              "text": "Patient reports fatigue.",
+              "source_id": "MS-SPEECH-973-R1",
+              "source_kind": "document",
+              "page": 1,
+              "event_date": null,
+              "date_basis": "unknown",
+              "condition_mentions": [],
+              "observations": []
+            },
+            {
+              "start": 113,
+              "end": 152,
+              "text": "Patient reports pain in the right foot.",
+              "source_id": "MS-SPEECH-973-R1",
+              "source_kind": "document",
+              "page": 1,
+              "event_date": null,
+              "date_basis": "unknown",
+              "condition_mentions": [],
+              "observations": []
+            },
+            {
+              "start": 153,
+              "end": 171,
+              "text": "Laboratory results",
+              "source_id": "MS-SPEECH-973-R1",
+              "source_kind": "document",
+              "page": 1,
+              "event_date": null,
+              "date_basis": "unknown",
+              "condition_mentions": [],
+              "observations": []
+            },
+            {
+              "start": 172,
+              "end": 195,
+              "text": "HbA1c 7.6 % (4.0 - 5.6)",
+              "source_id": "MS-SPEECH-973-R1",
+              "source_kind": "document",
+              "page": 1,
+              "event_date": null,
+              "date_basis": "unknown",
+              "condition_mentions": [],
+              "observations": [
+                {
+                  "start": 172,
+                  "end": 183,
+                  "text": "HbA1c 7.6 %",
+                  "kind": "hba1c",
+                  "method": "literal_rules",
+                  "status": "unverified_mention"
+                }
+              ]
+            },
+            {
+              "start": 196,
+              "end": 231,
+              "text": "Fasting glucose 156 mg/dL (70 - 99)",
+              "source_id": "MS-SPEECH-973-R1",
+              "source_kind": "document",
+              "page": 1,
+              "event_date": null,
+              "date_basis": "unknown",
+              "condition_mentions": [],
+              "observations": [
+                {
+                  "start": 196,
+                  "end": 221,
+                  "text": "Fasting glucose 156 mg/dL",
+                  "kind": "glucose",
+                  "method": "literal_rules",
+                  "status": "unverified_mention"
+                }
+              ]
+            },
+            {
+              "start": 232,
+              "end": 250,
+              "text": "Recorded follow-up",
+              "source_id": "MS-SPEECH-973-R1",
+              "source_kind": "document",
+              "page": 1,
+              "event_date": null,
+              "date_basis": "unknown",
+              "condition_mentions": [],
+              "observations": []
+            },
+            {
+              "start": 251,
+              "end": 318,
+              "text": "Review the recorded laboratory results with the treating clinician.",
+              "source_id": "MS-SPEECH-973-R1",
+              "source_kind": "document",
+              "page": 1,
+              "event_date": null,
+              "date_basis": "unknown",
+              "condition_mentions": [],
+              "observations": []
+            },
+            {
+              "start": 319,
+              "end": 325,
+              "text": "Page 1",
+              "source_id": "MS-SPEECH-973-R1",
+              "source_kind": "document",
+              "page": 1,
+              "event_date": null,
+              "date_basis": "unknown",
+              "condition_mentions": [],
+              "observations": []
+            }
+          ],
+          "review_id": "367a3c2f36a507453dbbefcc144a2c1509b36afcc6add4b1",
+          "source_id": "MS-SPEECH-973-R1",
+          "source_kind": "document",
+          "pages": [
+            {
+              "quality": {
+                "warnings": [],
+                "native_text": null,
+                "recovered_text": null,
+                "requires_source_review": false,
+                "classification": "narrative"
+              },
+              "page": 1,
+              "text": "Fictional report for testing only\nClinical history\nDiagnosis: Type 2 diabetes mellitus.\nPatient reports fatigue.\nPatient reports pain in the right foot.\nLaboratory results\nHbA1c 7.6 % (4.0 - 5.6)\nFasting glucose 156 mg/dL (70 - 99)\nRecorded follow-up\nReview the recorded laboratory results with the treating clinician.\nPage 1\n",
+              "method": "pdf_text",
+              "ocr_confidence": null,
+              "needs_review": false,
+              "mentions": [
+                {
+                  "start": 62,
+                  "end": 86,
+                  "text": "Type 2 diabetes mellitus",
+                  "label": "condition",
+                  "context": "Diagnosis: Type 2 diabetes mellitus.",
+                  "flags": [
+                    "review_required"
+                  ],
+                  "confidence": null,
+                  "status": "unverified_mention",
+                  "condition_id": "t2d",
+                  "educational_anatomy": {
+                    "system": "glucose_regulation",
+                    "region": null
+                  },
+                  "method": "literal_dictionary",
+                  "assertion": "documented"
+                },
+                {
+                  "start": 104,
+                  "end": 111,
+                  "text": "fatigue",
+                  "label": "symptom_type",
+                  "context": "Patient reports fatigue.",
+                  "flags": [
+                    "review_required"
+                  ],
+                  "confidence": null,
+                  "status": "unverified_mention",
+                  "assertion": "documented"
+                },
+                {
+                  "start": 129,
+                  "end": 133,
+                  "text": "pain",
+                  "label": "symptom_type",
+                  "context": "Patient reports pain in the right foot.",
+                  "flags": [
+                    "review_required"
+                  ],
+                  "confidence": null,
+                  "status": "unverified_mention",
+                  "assertion": "documented"
+                },
+                {
+                  "start": 141,
+                  "end": 151,
+                  "text": "right foot",
+                  "label": "location",
+                  "context": "Patient reports pain in the right foot.",
+                  "flags": [
+                    "review_required"
+                  ],
+                  "confidence": null,
+                  "status": "unverified_mention",
+                  "assertion": "documented"
+                },
+                {
+                  "start": 147,
+                  "end": 151,
+                  "text": "foot",
+                  "label": "body_region",
+                  "context": "Patient reports pain in the right foot.",
+                  "flags": [
+                    "review_required"
+                  ],
+                  "confidence": null,
+                  "status": "unverified_mention",
+                  "assertion": "documented"
+                }
+              ],
+              "condition_mentions": [
+                {
+                  "start": 62,
+                  "end": 86,
+                  "text": "Type 2 diabetes mellitus",
+                  "label": "condition",
+                  "context": "Diagnosis: Type 2 diabetes mellitus.",
+                  "flags": [
+                    "review_required"
+                  ],
+                  "confidence": null,
+                  "status": "unverified_mention",
+                  "condition_id": "t2d",
+                  "educational_anatomy": {
+                    "system": "glucose_regulation",
+                    "region": null
+                  },
+                  "method": "literal_dictionary",
+                  "assertion": "documented"
+                }
+              ],
+              "observations": [
+                {
+                  "start": 172,
+                  "end": 183,
+                  "text": "HbA1c 7.6 %",
+                  "kind": "hba1c",
+                  "method": "literal_rules",
+                  "status": "unverified_mention"
+                },
+                {
+                  "start": 196,
+                  "end": 221,
+                  "text": "Fasting glucose 156 mg/dL",
+                  "kind": "glucose",
+                  "method": "literal_rules",
+                  "status": "unverified_mention"
+                }
+              ],
+              "layout": [
+                [
+                  {
+                    "start": 0,
+                    "end": 33,
+                    "text": "Fictional report for testing only",
+                    "box": [
+                      30.0,
+                      22.799999237060547,
+                      244.3040008544922,
+                      44.784000396728516
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "start": 34,
+                    "end": 50,
+                    "text": "Clinical history",
+                    "box": [
+                      30.0,
+                      65.80000305175781,
+                      133.12002563476562,
+                      87.78399658203125
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "start": 51,
+                    "end": 87,
+                    "text": "Diagnosis: Type 2 diabetes mellitus.",
+                    "box": [
+                      30.0,
+                      108.80000305175781,
+                      286.0959777832031,
+                      130.78399658203125
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "start": 88,
+                    "end": 112,
+                    "text": "Patient reports fatigue.",
+                    "box": [
+                      30.0,
+                      151.8000030517578,
+                      190.9759979248047,
+                      173.78399658203125
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "start": 113,
+                    "end": 152,
+                    "text": "Patient reports pain in the right foot.",
+                    "box": [
+                      30.0,
+                      194.8000030517578,
+                      283.47198486328125,
+                      216.78399658203125
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "start": 153,
+                    "end": 171,
+                    "text": "Laboratory results",
+                    "box": [
+                      30.0,
+                      237.8000030517578,
+                      158.04800415039062,
+                      259.78399658203125
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "start": 172,
+                    "end": 195,
+                    "text": "HbA1c 7.6 % (4.0 - 5.6)",
+                    "box": [
+                      30.0,
+                      280.79998779296875,
+                      197.18399047851562,
+                      302.78399658203125
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "start": 196,
+                    "end": 231,
+                    "text": "Fasting glucose 156 mg/dL (70 - 99)",
+                    "box": [
+                      30.0,
+                      323.79998779296875,
+                      287.0079650878906,
+                      345.78399658203125
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "start": 232,
+                    "end": 250,
+                    "text": "Recorded follow-up",
+                    "box": [
+                      30.0,
+                      366.79998779296875,
+                      167.8240203857422,
+                      388.78399658203125
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "start": 251,
+                    "end": 318,
+                    "text": "Review the recorded laboratory results with the treating clinician.",
+                    "box": [
+                      30.0,
+                      409.79998779296875,
+                      487.0559387207031,
+                      431.78399658203125
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "start": 319,
+                    "end": 325,
+                    "text": "Page 1",
+                    "box": [
+                      30.0,
+                      452.79998779296875,
+                      80.7040023803711,
+                      474.78399658203125
+                    ]
+                  }
+                ]
+              ],
+              "sections": [
+                {
+                  "start": 0,
+                  "end": 33,
+                  "kind": "header"
+                },
+                {
+                  "start": 34,
+                  "end": 50,
+                  "kind": "heading"
+                },
+                {
+                  "start": 51,
+                  "end": 87,
+                  "kind": "history"
+                },
+                {
+                  "start": 88,
+                  "end": 112,
+                  "kind": "history"
+                },
+                {
+                  "start": 113,
+                  "end": 152,
+                  "kind": "history"
+                },
+                {
+                  "start": 153,
+                  "end": 171,
+                  "kind": "heading"
+                },
+                {
+                  "start": 172,
+                  "end": 195,
+                  "kind": "laboratory"
+                },
+                {
+                  "start": 196,
+                  "end": 231,
+                  "kind": "laboratory"
+                },
+                {
+                  "start": 232,
+                  "end": 250,
+                  "kind": "heading"
+                },
+                {
+                  "start": 251,
+                  "end": 318,
+                  "kind": "follow_up"
+                },
+                {
+                  "start": 319,
+                  "end": 325,
+                  "kind": "header"
+                }
+              ],
+              "laboratory": [
+                {
+                  "start": 172,
+                  "end": 195,
+                  "text": "HbA1c 7.6 % (4.0 - 5.6)",
+                  "kind": "hba1c",
+                  "name": "HbA1c",
+                  "value": "7.6",
+                  "qualifier": null,
+                  "unit": "%",
+                  "reference_interval": [
+                    "4.0",
+                    "5.6"
+                  ],
+                  "reference_unit": null,
+                  "flag": null,
+                  "comparison": "above",
+                  "page": 1,
+                  "cells": [
+                    {
+                      "start": 172,
+                      "end": 195,
+                      "text": "HbA1c 7.6 % (4.0 - 5.6)",
+                      "box": [
+                        30.0,
+                        280.79998779296875,
+                        197.18399047851562,
+                        302.78399658203125
+                      ]
+                    }
+                  ],
+                  "review_required": false,
+                  "issues": []
+                },
+                {
+                  "start": 196,
+                  "end": 231,
+                  "text": "Fasting glucose 156 mg/dL (70 - 99)",
+                  "kind": "glucose",
+                  "name": "Fasting glucose",
+                  "value": "156",
+                  "qualifier": null,
+                  "unit": "mg/dL",
+                  "reference_interval": [
+                    "70",
+                    "99"
+                  ],
+                  "reference_unit": null,
+                  "flag": null,
+                  "comparison": "above",
+                  "page": 1,
+                  "cells": [
+                    {
+                      "start": 196,
+                      "end": 231,
+                      "text": "Fasting glucose 156 mg/dL (70 - 99)",
+                      "box": [
+                        30.0,
+                        323.79998779296875,
+                        287.0079650878906,
+                        345.78399658203125
+                      ]
+                    }
+                  ],
+                  "review_required": false,
+                  "issues": []
+                }
+              ],
+              "clinical_observations": [
+                {
+                  "page": 1,
+                  "symptom": {
+                    "start": 104,
+                    "end": 111,
+                    "text": "fatigue",
+                    "label": "symptom_type",
+                    "context": "Patient reports fatigue.",
+                    "flags": [
+                      "review_required"
+                    ],
+                    "confidence": null,
+                    "status": "unverified_mention",
+                    "assertion": "documented"
+                  },
+                  "assertion": "documented",
+                  "location": null,
+                  "duration": null,
+                  "severity": null,
+                  "pain_score": null,
+                  "spread": null,
+                  "review_required": false
+                },
+                {
+                  "page": 1,
+                  "symptom": {
+                    "start": 129,
+                    "end": 133,
+                    "text": "pain",
+                    "label": "symptom_type",
+                    "context": "Patient reports pain in the right foot.",
+                    "flags": [
+                      "review_required"
+                    ],
+                    "confidence": null,
+                    "status": "unverified_mention",
+                    "assertion": "documented"
+                  },
+                  "assertion": "documented",
+                  "location": {
+                    "start": 141,
+                    "end": 151,
+                    "text": "right foot",
+                    "label": "location",
+                    "context": "Patient reports pain in the right foot.",
+                    "flags": [
+                      "review_required"
+                    ],
+                    "confidence": null,
+                    "status": "unverified_mention",
+                    "assertion": "documented"
+                  },
+                  "duration": null,
+                  "severity": null,
+                  "pain_score": null,
+                  "spread": null,
+                  "review_required": false
+                }
+              ]
+            }
+          ]
+        },
+        "decisions": [],
+        "pages": [
+          {
+            "page": 1,
+            "text": "Fictional report for testing only\nClinical history\nDiagnosis: Type 2 diabetes mellitus.\nPatient reports fatigue.\nPatient reports pain in the right foot.\nLaboratory results\nHbA1c 7.6 % (4.0 - 5.6)\nFasting glucose 156 mg/dL (70 - 99)\nRecorded follow-up\nReview the recorded laboratory results with the treating clinician.\nPage 1\n"
+          }
+        ]
+      }
+    ]
+  },
+  "understanding": {
+    "schema_version": "1.0",
+    "revision": 9,
+    "summary": {
+      "en": "Documented condition — Your report documents Type 2 diabetes mellitus.\nReported symptoms — Your report notes fatigue.\nReported symptoms — Your report notes pain. Location — right foot.\nHbA1c — 7.6 %. This is above the stated reference interval of 4.0–5.6.\nFasting glucose — 156 mg/dL. This is above the stated reference interval of 70–99.\nRecorded follow-up — Review the recorded laboratory results with the treating clinician.",
+      "ar": "حالة موثقة — يوثّق تقريرك داء السكري من النوع الثاني.\nالأعراض المذكورة — ورد في تقريرك تعب.\nالأعراض المذكورة — ورد في تقريرك ألم. الموقع — القدم اليمنى.\nالسكر التراكمي — 7.6 %. هذه القيمة أعلى من المجال المرجعي المذكور 4.0–5.6.\nسكر الدم الصائم — 156 mg/dL. هذه القيمة أعلى من المجال المرجعي المذكور 70–99.\nالمتابعة المذكورة — راجع نتائج المختبر المسجلة مع الطبيب المعالج."
+    },
+    "statements": [
+      {
+        "scene_type": "documented_condition",
+        "title": {
+          "en": "Documented condition",
+          "ar": "حالة موثقة"
+        },
+        "narration_en": "Your report documents Type 2 diabetes mellitus.",
+        "narration_ar": "يوثّق تقريرك داء السكري من النوع الثاني.",
+        "patient_fact_ids": [
+          "f1"
+        ],
+        "medical_evidence_ids": [],
+        "source_references": [
+          {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 62,
+            "end": 86,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          }
+        ],
+        "anatomical_targets": [],
+        "comparison": null
+      },
+      {
+        "scene_type": "organ_function",
+        "title": {
+          "en": "How it normally works",
+          "ar": "كيف يعمل العضو عادةً"
+        },
+        "narration_en": "The pancreas makes insulin. Insulin helps sugar move from the blood into cells for energy.",
+        "narration_ar": "ينتج البنكرياس الإنسولين، وهو هرمون يساعد السكر على الانتقال من الدم إلى الخلايا لتوفير الطاقة.",
+        "patient_fact_ids": [],
+        "medical_evidence_ids": [
+          "t2d.function"
+        ],
+        "source_references": [],
+        "anatomical_targets": [
+          "pancreas",
+          "bloodstream",
+          "cells"
+        ],
+        "comparison": null
+      },
+      {
+        "scene_type": "disease_mechanism",
+        "title": {
+          "en": "What can change",
+          "ar": "ما الذي قد يتغيّر"
+        },
+        "narration_en": "Type 2 diabetes involves problems using insulin or making enough of it. When insulin works less effectively, more sugar can remain in the blood.",
+        "narration_ar": "في السكري من النوع الثاني، لا يستخدم الجسم الإنسولين بكفاءة أو لا ينتج ما يكفي منه. عندما تقل فعالية الإنسولين، قد يبقى المزيد من السكر في الدم.",
+        "patient_fact_ids": [],
+        "medical_evidence_ids": [
+          "t2d.definition",
+          "t2d.mechanism"
+        ],
+        "source_references": [],
+        "anatomical_targets": [
+          "pancreas",
+          "bloodstream",
+          "cells"
+        ],
+        "comparison": null
+      },
+      {
+        "scene_type": "symptom",
+        "title": {
+          "en": "Reported symptoms",
+          "ar": "الأعراض المذكورة"
+        },
+        "narration_en": "Your report notes fatigue.",
+        "narration_ar": "ورد في تقريرك تعب.",
+        "patient_fact_ids": [
+          "f2"
+        ],
+        "medical_evidence_ids": [],
+        "source_references": [
+          {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 104,
+            "end": 111,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          }
+        ],
+        "anatomical_targets": [],
+        "comparison": null
+      },
+      {
+        "scene_type": "symptom",
+        "title": {
+          "en": "Reported symptoms",
+          "ar": "الأعراض المذكورة"
+        },
+        "narration_en": "Your report notes pain. Location — right foot.",
+        "narration_ar": "ورد في تقريرك ألم. الموقع — القدم اليمنى.",
+        "patient_fact_ids": [
+          "f3",
+          "f4"
+        ],
+        "medical_evidence_ids": [],
+        "source_references": [
+          {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 129,
+            "end": 133,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          },
+          {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 141,
+            "end": 151,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          }
+        ],
+        "anatomical_targets": [],
+        "comparison": null
+      },
+      {
+        "scene_type": "laboratory",
+        "title": {
+          "en": "HbA1c",
+          "ar": "السكر التراكمي"
+        },
+        "narration_en": "HbA1c — 7.6 %. This is above the stated reference interval of 4.0–5.6.",
+        "narration_ar": "السكر التراكمي — 7.6 %. هذه القيمة أعلى من المجال المرجعي المذكور 4.0–5.6.",
+        "patient_fact_ids": [
+          "f6"
+        ],
+        "medical_evidence_ids": [],
+        "source_references": [
+          {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 172,
+            "end": 195,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          }
+        ],
+        "anatomical_targets": [],
+        "comparison": "above"
+      },
+      {
+        "scene_type": "lab_education",
+        "title": {
+          "en": "What this test measures",
+          "ar": "ماذا يقيس هذا الفحص"
+        },
+        "narration_en": "HbA1c reflects average blood sugar over roughly the past two to three months.",
+        "narration_ar": "يعكس HbA1c متوسط سكر الدم خلال الشهرين إلى الثلاثة أشهر الماضية تقريبًا.",
+        "patient_fact_ids": [],
+        "medical_evidence_ids": [
+          "lab.hba1c"
+        ],
+        "source_references": [],
+        "anatomical_targets": [
+          "bloodstream"
+        ],
+        "comparison": null
+      },
+      {
+        "scene_type": "laboratory",
+        "title": {
+          "en": "Fasting glucose",
+          "ar": "سكر الدم الصائم"
+        },
+        "narration_en": "Fasting glucose — 156 mg/dL. This is above the stated reference interval of 70–99.",
+        "narration_ar": "سكر الدم الصائم — 156 mg/dL. هذه القيمة أعلى من المجال المرجعي المذكور 70–99.",
+        "patient_fact_ids": [
+          "f7"
+        ],
+        "medical_evidence_ids": [],
+        "source_references": [
+          {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 196,
+            "end": 231,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          }
+        ],
+        "anatomical_targets": [],
+        "comparison": "above"
+      },
+      {
+        "scene_type": "lab_education",
+        "title": {
+          "en": "What this test measures",
+          "ar": "ماذا يقيس هذا الفحص"
+        },
+        "narration_en": "This test measures the amount of sugar in the blood at the time of sampling.",
+        "narration_ar": "يقيس هذا الفحص كمية السكر في الدم وقت أخذ العينة.",
+        "patient_fact_ids": [],
+        "medical_evidence_ids": [
+          "lab.glucose"
+        ],
+        "source_references": [],
+        "anatomical_targets": [
+          "bloodstream"
+        ],
+        "comparison": null
+      },
+      {
+        "scene_type": "follow_up",
+        "title": {
+          "en": "Recorded follow-up",
+          "ar": "المتابعة المذكورة"
+        },
+        "narration_en": "Review the recorded laboratory results with the treating clinician.",
+        "narration_ar": "راجع نتائج المختبر المسجلة مع الطبيب المعالج.",
+        "patient_fact_ids": [
+          "f8"
+        ],
+        "medical_evidence_ids": [],
+        "source_references": [
+          {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 251,
+            "end": 318,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          }
+        ],
+        "anatomical_targets": [],
+        "comparison": null
+      }
+    ],
+    "evidence": [
+      {
+        "id": "t2d.function",
+        "url": "https://www.cdc.gov/diabetes/about/about-type-2-diabetes.html",
+        "publisher": "CDC",
+        "locator": "L58",
+        "excerpt": "Insulin is a hormone made by your pancreas.",
+        "en": "The pancreas makes insulin. Insulin helps sugar move from the blood into cells for energy.",
+        "ar": "ينتج البنكرياس الإنسولين، وهو هرمون يساعد السكر على الانتقال من الدم إلى الخلايا لتوفير الطاقة."
+      },
+      {
+        "id": "t2d.definition",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-2-diabetes",
+        "publisher": "NIDDK",
+        "locator": "L136",
+        "excerpt": "your body doesn’t make enough insulin or doesn’t use insulin well",
+        "en": "Type 2 diabetes involves problems using insulin or making enough of it.",
+        "ar": "في السكري من النوع الثاني، لا يستخدم الجسم الإنسولين بكفاءة أو لا ينتج ما يكفي منه."
+      },
+      {
+        "id": "t2d.mechanism",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-2-diabetes",
+        "publisher": "NIDDK",
+        "locator": "L136",
+        "excerpt": "Too much glucose then stays in your blood",
+        "en": "When insulin works less effectively, more sugar can remain in the blood.",
+        "ar": "عندما تقل فعالية الإنسولين، قد يبقى المزيد من السكر في الدم."
+      },
+      {
+        "id": "lab.hba1c",
+        "url": "https://medlineplus.gov/lab-tests/hemoglobin-a1c-hba1c-test/",
+        "publisher": "MedlinePlus",
+        "locator": "L46",
+        "excerpt": "over the past two to three months",
+        "en": "HbA1c reflects average blood sugar over roughly the past two to three months.",
+        "ar": "يعكس HbA1c متوسط سكر الدم خلال الشهرين إلى الثلاثة أشهر الماضية تقريبًا."
+      },
+      {
+        "id": "lab.glucose",
+        "url": "https://medlineplus.gov/lab-tests/blood-glucose-test/",
+        "publisher": "MedlinePlus",
+        "locator": "L46",
+        "excerpt": "test measures the glucose levels in your blood",
+        "en": "This test measures the amount of sugar in the blood at the time of sampling.",
+        "ar": "يقيس هذا الفحص كمية السكر في الدم وقت أخذ العينة."
+      }
+    ],
+    "limitations": [],
+    "review_status": "requires_review"
+  },
+  "source_transcribed": false
+}

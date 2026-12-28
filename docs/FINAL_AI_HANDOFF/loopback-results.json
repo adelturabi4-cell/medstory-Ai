@@ -1,0 +1,10 @@
+{
+  "urls": [
+    "http://127.0.0.1:18112",
+    "http://127.0.0.1:18114"
+  ],
+  "auth": true,
+  "recovered": true,
+  "provider": "azure",
+  "described_bytes": 13449538
+}

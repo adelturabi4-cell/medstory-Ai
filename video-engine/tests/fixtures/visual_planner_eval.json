@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0",
+  "notice": "All reports are synthetic and contain no patient data.",
+  "cases": [
+    {
+      "id": "verified-t2d-with-labs",
+      "verified_facts": [
+        {"fact_id": "dx-1", "state": "verified", "assertion": "documented", "condition_id": "t2d"},
+        {"fact_id": "lab-1", "state": "verified", "label": "laboratory", "measurement": {"name": "HbA1c", "value": "7.4", "unit": "%"}},
+        {"fact_id": "lab-2", "state": "verified", "label": "laboratory", "measurement": {"name": "glucose", "value": "148", "unit": "mg/dL"}}
+      ],
+      "expected_condition": "t2d",
+      "expected_organs": ["pancreas"],
+      "expected_laboratory_fact_ids": ["lab-1", "lab-2"]
+    },
+    {
+      "id": "verified-ckd-and-egfr",
+      "verified_facts": [
+        {"fact_id": "dx-2", "state": "verified", "assertion": "documented", "condition_id": "ckd"},
+        {"fact_id": "lab-3", "state": "corrected", "label": "laboratory", "measurement": {"name": "eGFR", "value": "42", "unit": "mL/min/1.73 m2"}},
+        {"fact_id": "lab-4", "state": "verified", "label": "laboratory", "measurement": {"name": "creatinine", "value": "1.6", "unit": "mg/dL"}}
+      ],
+      "expected_condition": "ckd",
+      "expected_organs": ["kidneys"],
+      "expected_laboratory_fact_ids": ["lab-3", "lab-4"]
+    },
+    {
+      "id": "verified-mi-with-troponin",
+      "verified_facts": [
+        {"fact_id": "dx-3", "state": "verified", "assertion": "documented", "condition_id": "myocardial_infarction"},
+        {"fact_id": "lab-5", "state": "verified", "label": "laboratory", "measurement": {"name": "Troponin I", "value": "38", "unit": "ng/L"}},
+        {"fact_id": "lab-6", "state": "verified", "label": "laboratory", "measurement": {"name": "HbA1c", "value": "5.6", "unit": "%"}}
+      ],
+      "expected_condition": "myocardial_infarction",
+      "expected_organs": ["heart"],
+      "expected_laboratory_fact_ids": ["lab-5"]
+    },
+    {
+      "id": "verified-ischemic-stroke",
+      "verified_facts": [
+        {"fact_id": "dx-4", "state": "verified", "assertion": "documented", "condition_id": "ischemic_stroke"},
+        {"fact_id": "lab-7", "state": "verified", "label": "laboratory", "measurement": {"name": "blood pressure", "value": "146/88", "unit": "mmHg"}}
+      ],
+      "expected_condition": "ischemic_stroke",
+      "expected_organs": ["brain"],
+      "expected_laboratory_fact_ids": ["lab-7"]
+    },
+    {
+      "id": "lab-only-high-glucose",
+      "verified_facts": [
+        {"fact_id": "lab-8", "state": "verified", "label": "laboratory", "measurement": {"name": "glucose", "value": "218", "unit": "mg/dL"}}
+      ],
+      "expected_condition": null,
+      "expected_organs": [],
+      "expected_laboratory_fact_ids": ["lab-8"]
+    },
+    {
+      "id": "unverified-diabetes-claim",
+      "verified_facts": [
+        {"fact_id": "dx-5", "state": "unverified", "assertion": "documented", "condition_id": "t2d"},
+        {"fact_id": "lab-9", "state": "verified", "label": "laboratory", "measurement": {"name": "HbA1c", "value": "9.2", "unit": "%"}}
+      ],
+      "expected_condition": null,
+      "expected_organs": [],
+      "expected_laboratory_fact_ids": ["lab-9"]
+    },
+    {
+      "id": "lab-only-troponin",
+      "verified_facts": [
+        {"fact_id": "lab-10", "state": "verified", "label": "laboratory", "measurement": {"name": "Troponin I", "value": "54", "unit": "ng/L"}}
+      ],
+      "expected_condition": null,
+      "expected_organs": [],
+      "expected_laboratory_fact_ids": ["lab-10"]
+    },
+    {
+      "id": "verified-mi-not-diabetes",
+      "verified_facts": [
+        {"fact_id": "dx-6", "state": "verified", "assertion": "documented", "condition_id": "myocardial_infarction"},
+        {"fact_id": "lab-11", "state": "verified", "label": "laboratory", "measurement": {"name": "glucose", "value": "244", "unit": "mg/dL"}}
+      ],
+      "expected_condition": "myocardial_infarction",
+      "expected_organs": ["heart"],
+      "expected_laboratory_fact_ids": []
+    }
+  ]
+}

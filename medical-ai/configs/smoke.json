@@ -1,0 +1,11 @@
+{
+  "dataset": "data/synthetic.json",
+  "output": "runs/smoke",
+  "synthetic": true,
+  "model_name": "assets/encoder",
+  "epochs": 1,
+  "validation_fraction": 0.2,
+  "test_fraction": 0.2,
+  "batch_size": 4,
+  "accumulation": 2
+}

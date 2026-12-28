@@ -1,0 +1,3449 @@
+{
+  "initial": {
+    "schema_version": "1.0",
+    "review_id": "e98ac8494c4ff9bb9d5056e1145087c90cde4baa808c71f9",
+    "revision": 0,
+    "report": {
+      "events": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "تقرير خيالي للاختبار فقط",
+          "source_id": "MS-SPEECH-973-R2",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": []
+        },
+        {
+          "start": 25,
+          "end": 39,
+          "text": "التاريخ المرضي",
+          "source_id": "MS-SPEECH-973-R2",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": []
+        },
+        {
+          "start": 40,
+          "end": 65,
+          "text": "التشخيص: مرض الكلى المزمن",
+          "source_id": "MS-SPEECH-973-R2",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [
+            {
+              "start": 49,
+              "end": 65,
+              "text": "مرض الكلى المزمن",
+              "label": "condition",
+              "context": "التشخيص: مرض الكلى المزمن",
+              "flags": [],
+              "confidence": null,
+              "status": "unverified_mention",
+              "condition_id": "ckd",
+              "educational_anatomy": {
+                "system": "urinary",
+                "region": "kidneys"
+              },
+              "method": "literal_dictionary"
+            }
+          ],
+          "observations": []
+        },
+        {
+          "start": 66,
+          "end": 85,
+          "text": "يشكو المريض من دوخة",
+          "source_id": "MS-SPEECH-973-R2",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": []
+        },
+        {
+          "start": 86,
+          "end": 119,
+          "text": "يشكو المريض من ألم في اليد اليسرى",
+          "source_id": "MS-SPEECH-973-R2",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": []
+        },
+        {
+          "start": 120,
+          "end": 133,
+          "text": "نتائج المختبر",
+          "source_id": "MS-SPEECH-973-R2",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": []
+        },
+        {
+          "start": 134,
+          "end": 173,
+          "text": "Serum creatinine 1.62 mg/dL (0.6 - 1.2)",
+          "source_id": "MS-SPEECH-973-R2",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": [
+            {
+              "start": 134,
+              "end": 161,
+              "text": "Serum creatinine 1.62 mg/dL",
+              "kind": "creatinine",
+              "method": "literal_rules",
+              "status": "unverified_mention"
+            }
+          ]
+        },
+        {
+          "start": 174,
+          "end": 206,
+          "text": "Potassium 4.3 mmol/L (3.5 - 5.1)",
+          "source_id": "MS-SPEECH-973-R2",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": [
+            {
+              "start": 174,
+              "end": 194,
+              "text": "Potassium 4.3 mmol/L",
+              "kind": "potassium",
+              "method": "literal_rules",
+              "status": "unverified_mention"
+            }
+          ]
+        },
+        {
+          "start": 207,
+          "end": 219,
+          "text": "خطة المتابعة",
+          "source_id": "MS-SPEECH-973-R2",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": []
+        },
+        {
+          "start": 220,
+          "end": 264,
+          "text": "راجع نتائج المختبر المسجلة مع الطبيب المعالج",
+          "source_id": "MS-SPEECH-973-R2",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": []
+        },
+        {
+          "start": 265,
+          "end": 271,
+          "text": "Page 1",
+          "source_id": "MS-SPEECH-973-R2",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": []
+        }
+      ],
+      "review_id": "e98ac8494c4ff9bb9d5056e1145087c90cde4baa808c71f9",
+      "source_id": "MS-SPEECH-973-R2",
+      "source_kind": "document",
+      "pages": [
+        {
+          "quality": {
+            "warnings": [],
+            "native_text": null,
+            "recovered_text": null,
+            "requires_source_review": false,
+            "classification": "narrative"
+          },
+          "page": 1,
+          "text": "تقرير خيالي للاختبار فقط\nالتاريخ المرضي\nالتشخيص: مرض الكلى المزمن\nيشكو المريض من دوخة\nيشكو المريض من ألم في اليد اليسرى\nنتائج المختبر\nSerum creatinine 1.62 mg/dL (0.6 - 1.2)\nPotassium 4.3 mmol/L (3.5 - 5.1)\nخطة المتابعة\nراجع نتائج المختبر المسجلة مع الطبيب المعالج\nPage 1\n",
+          "method": "pdf_text",
+          "ocr_confidence": null,
+          "needs_review": false,
+          "mentions": [
+            {
+              "start": 49,
+              "end": 65,
+              "text": "مرض الكلى المزمن",
+              "label": "condition",
+              "context": "التشخيص: مرض الكلى المزمن\n",
+              "flags": [
+                "review_required"
+              ],
+              "confidence": null,
+              "status": "unverified_mention",
+              "condition_id": "ckd",
+              "educational_anatomy": {
+                "system": "urinary",
+                "region": "kidneys"
+              },
+              "method": "literal_dictionary",
+              "assertion": "documented"
+            },
+            {
+              "start": 81,
+              "end": 85,
+              "text": "دوخة",
+              "label": "symptom_type",
+              "context": "يشكو المريض من دوخة\n",
+              "flags": [
+                "review_required"
+              ],
+              "confidence": null,
+              "status": "unverified_mention",
+              "assertion": "documented"
+            },
+            {
+              "start": 101,
+              "end": 104,
+              "text": "ألم",
+              "label": "symptom_type",
+              "context": "يشكو المريض من ألم في اليد اليسرى\n",
+              "flags": [
+                "review_required"
+              ],
+              "confidence": null,
+              "status": "unverified_mention",
+              "assertion": "documented"
+            },
+            {
+              "start": 108,
+              "end": 112,
+              "text": "اليد",
+              "label": "body_region",
+              "context": "يشكو المريض من ألم في اليد اليسرى\n",
+              "flags": [
+                "review_required"
+              ],
+              "confidence": null,
+              "status": "unverified_mention",
+              "assertion": "documented"
+            },
+            {
+              "start": 108,
+              "end": 119,
+              "text": "اليد اليسرى",
+              "label": "location",
+              "context": "يشكو المريض من ألم في اليد اليسرى\n",
+              "flags": [
+                "review_required"
+              ],
+              "confidence": null,
+              "status": "unverified_mention",
+              "assertion": "documented"
+            }
+          ],
+          "condition_mentions": [
+            {
+              "start": 49,
+              "end": 65,
+              "text": "مرض الكلى المزمن",
+              "label": "condition",
+              "context": "التشخيص: مرض الكلى المزمن\n",
+              "flags": [
+                "review_required"
+              ],
+              "confidence": null,
+              "status": "unverified_mention",
+              "condition_id": "ckd",
+              "educational_anatomy": {
+                "system": "urinary",
+                "region": "kidneys"
+              },
+              "method": "literal_dictionary",
+              "assertion": "documented"
+            }
+          ],
+          "observations": [
+            {
+              "start": 134,
+              "end": 161,
+              "text": "Serum creatinine 1.62 mg/dL",
+              "kind": "creatinine",
+              "method": "literal_rules",
+              "status": "unverified_mention"
+            },
+            {
+              "start": 174,
+              "end": 194,
+              "text": "Potassium 4.3 mmol/L",
+              "kind": "potassium",
+              "method": "literal_rules",
+              "status": "unverified_mention"
+            }
+          ],
+          "layout": [
+            [
+              {
+                "start": 21,
+                "end": 24,
+                "text": "فقط",
+                "box": [
+                  520.5498046875,
+                  20.920001983642578,
+                  534.0538330078125,
+                  38.7760009765625
+                ]
+              },
+              {
+                "start": 12,
+                "end": 20,
+                "text": "للاختبار",
+                "box": [
+                  538.3577880859375,
+                  20.920001983642578,
+                  583.5578002929688,
+                  38.7760009765625
+                ]
+              },
+              {
+                "start": 6,
+                "end": 11,
+                "text": "خيالي",
+                "box": [
+                  588.0217895507812,
+                  20.920001983642578,
+                  616.8217163085938,
+                  38.7760009765625
+                ]
+              },
+              {
+                "start": 0,
+                "end": 5,
+                "text": "تقرير",
+                "box": [
+                  621.3176879882812,
+                  20.920001983642578,
+                  648.9977416992188,
+                  38.7760009765625
+                ]
+              }
+            ],
+            [
+              {
+                "start": 33,
+                "end": 39,
+                "text": "المرضي",
+                "box": [
+                  566.4234619140625,
+                  63.92000198364258,
+                  610.1514892578125,
+                  81.7760009765625
+                ]
+              },
+              {
+                "start": 25,
+                "end": 32,
+                "text": "التاريخ",
+                "box": [
+                  614.6314697265625,
+                  63.92000198364258,
+                  648.99951171875,
+                  81.7760009765625
+                ]
+              }
+            ],
+            [
+              {
+                "start": 59,
+                "end": 65,
+                "text": "المزمن",
+                "box": [
+                  489.2874755859375,
+                  106.91999816894531,
+                  524.7754516601562,
+                  124.7760009765625
+                ]
+              },
+              {
+                "start": 53,
+                "end": 58,
+                "text": "الكلى",
+                "box": [
+                  529.2394409179688,
+                  106.91999816894531,
+                  554.887451171875,
+                  124.7760009765625
+                ]
+              },
+              {
+                "start": 49,
+                "end": 52,
+                "text": "مرض",
+                "box": [
+                  559.3514404296875,
+                  106.91999816894531,
+                  591.0634765625,
+                  124.7760009765625
+                ]
+              },
+              {
+                "start": 47,
+                "end": 48,
+                "text": ":",
+                "box": [
+                  595.54345703125,
+                  106.91999816894531,
+                  599.9754638671875,
+                  124.7760009765625
+                ]
+              },
+              {
+                "start": 40,
+                "end": 47,
+                "text": "التشخيص",
+                "box": [
+                  599.991455078125,
+                  106.91999816894531,
+                  648.99951171875,
+                  124.7760009765625
+                ]
+              }
+            ],
+            [
+              {
+                "start": 81,
+                "end": 85,
+                "text": "دوخة",
+                "box": [
+                  526.1817016601562,
+                  149.9199981689453,
+                  552.9977416992188,
+                  167.7760009765625
+                ]
+              },
+              {
+                "start": 78,
+                "end": 80,
+                "text": "من",
+                "box": [
+                  557.4777221679688,
+                  149.9199981689453,
+                  572.1976928710938,
+                  167.7760009765625
+                ]
+              },
+              {
+                "start": 71,
+                "end": 77,
+                "text": "المريض",
+                "box": [
+                  576.6616821289062,
+                  149.9199981689453,
+                  618.9017333984375,
+                  167.7760009765625
+                ]
+              },
+              {
+                "start": 66,
+                "end": 70,
+                "text": "يشكو",
+                "box": [
+                  623.36572265625,
+                  149.9199981689453,
+                  648.9977416992188,
+                  167.7760009765625
+                ]
+              }
+            ],
+            [
+              {
+                "start": 113,
+                "end": 119,
+                "text": "اليسرى",
+                "box": [
+                  460.8377685546875,
+                  192.9199981689453,
+                  497.9257507324219,
+                  210.7760009765625
+                ]
+              },
+              {
+                "start": 108,
+                "end": 112,
+                "text": "اليد",
+                "box": [
+                  502.3897399902344,
+                  192.9199981689453,
+                  518.3257446289062,
+                  210.7760009765625
+                ]
+              },
+              {
+                "start": 105,
+                "end": 107,
+                "text": "في",
+                "box": [
+                  522.7897338867188,
+                  192.9199981689453,
+                  536.4857177734375,
+                  210.7760009765625
+                ]
+              },
+              {
+                "start": 101,
+                "end": 104,
+                "text": "ألم",
+                "box": [
+                  540.9656982421875,
+                  192.9199981689453,
+                  552.9977416992188,
+                  210.7760009765625
+                ]
+              },
+              {
+                "start": 98,
+                "end": 100,
+                "text": "من",
+                "box": [
+                  557.4777221679688,
+                  192.9199981689453,
+                  572.1976928710938,
+                  210.7760009765625
+                ]
+              },
+              {
+                "start": 91,
+                "end": 97,
+                "text": "المريض",
+                "box": [
+                  576.6616821289062,
+                  192.9199981689453,
+                  618.9017333984375,
+                  210.7760009765625
+                ]
+              },
+              {
+                "start": 86,
+                "end": 90,
+                "text": "يشكو",
+                "box": [
+                  623.36572265625,
+                  192.9199981689453,
+                  648.9977416992188,
+                  210.7760009765625
+                ]
+              }
+            ],
+            [
+              {
+                "start": 126,
+                "end": 133,
+                "text": "المختبر",
+                "box": [
+                  583.6377563476562,
+                  235.9199981689453,
+                  620.6937866210938,
+                  253.7760009765625
+                ]
+              },
+              {
+                "start": 120,
+                "end": 125,
+                "text": "نتائج",
+                "box": [
+                  625.1737670898438,
+                  235.9199981689453,
+                  648.9977416992188,
+                  253.7760009765625
+                ]
+              }
+            ],
+            [
+              {
+                "start": 134,
+                "end": 173,
+                "text": "Serum creatinine 1.62 mg/dL (0.6 - 1.2)",
+                "box": [
+                  30.0,
+                  280.79998779296875,
+                  309.2319641113281,
+                  302.78399658203125
+                ]
+              }
+            ],
+            [
+              {
+                "start": 174,
+                "end": 206,
+                "text": "Potassium 4.3 mmol/L (3.5 - 5.1)",
+                "box": [
+                  30.0,
+                  323.79998779296875,
+                  262.0799865722656,
+                  345.78399658203125
+                ]
+              }
+            ],
+            [
+              {
+                "start": 211,
+                "end": 219,
+                "text": "المتابعة",
+                "box": [
+                  583.9954223632812,
+                  364.91998291015625,
+                  620.7314453125,
+                  382.7760009765625
+                ]
+              },
+              {
+                "start": 207,
+                "end": 210,
+                "text": "خطة",
+                "box": [
+                  625.1954345703125,
+                  364.91998291015625,
+                  648.9874267578125,
+                  382.7760009765625
+                ]
+              }
+            ],
+            [
+              {
+                "start": 257,
+                "end": 264,
+                "text": "المعالج",
+                "box": [
+                  411.8677062988281,
+                  407.91998291015625,
+                  446.5237121582031,
+                  425.7760009765625
+                ]
+              },
+              {
+                "start": 250,
+                "end": 256,
+                "text": "الطبيب",
+                "box": [
+                  450.9877014160156,
+                  407.91998291015625,
+                  486.1717224121094,
+                  425.7760009765625
+                ]
+              },
+              {
+                "start": 247,
+                "end": 249,
+                "text": "مع",
+                "box": [
+                  490.6357116699219,
+                  407.91998291015625,
+                  504.13970947265625,
+                  425.7760009765625
+                ]
+              },
+              {
+                "start": 239,
+                "end": 246,
+                "text": "المسجلة",
+                "box": [
+                  508.6037292480469,
+                  407.91998291015625,
+                  547.8517456054688,
+                  425.7760009765625
+                ]
+              },
+              {
+                "start": 231,
+                "end": 238,
+                "text": "المختبر",
+                "box": [
+                  552.3317260742188,
+                  407.91998291015625,
+                  589.3877563476562,
+                  425.7760009765625
+                ]
+              },
+              {
+                "start": 225,
+                "end": 230,
+                "text": "نتائج",
+                "box": [
+                  593.8677368164062,
+                  407.91998291015625,
+                  617.6917114257812,
+                  425.7760009765625
+                ]
+              },
+              {
+                "start": 220,
+                "end": 224,
+                "text": "راجع",
+                "box": [
+                  622.1557006835938,
+                  407.91998291015625,
+                  648.9876708984375,
+                  425.7760009765625
+                ]
+              }
+            ],
+            [
+              {
+                "start": 265,
+                "end": 271,
+                "text": "Page 1",
+                "box": [
+                  30.0,
+                  452.79998779296875,
+                  80.7040023803711,
+                  474.78399658203125
+                ]
+              }
+            ]
+          ],
+          "sections": [
+            {
+              "start": 0,
+              "end": 24,
+              "kind": "header"
+            },
+            {
+              "start": 25,
+              "end": 39,
+              "kind": "heading"
+            },
+            {
+              "start": 40,
+              "end": 65,
+              "kind": "history"
+            },
+            {
+              "start": 66,
+              "end": 85,
+              "kind": "history"
+            },
+            {
+              "start": 86,
+              "end": 119,
+              "kind": "history"
+            },
+            {
+              "start": 120,
+              "end": 133,
+              "kind": "heading"
+            },
+            {
+              "start": 134,
+              "end": 173,
+              "kind": "laboratory"
+            },
+            {
+              "start": 174,
+              "end": 206,
+              "kind": "laboratory"
+            },
+            {
+              "start": 207,
+              "end": 219,
+              "kind": "heading"
+            },
+            {
+              "start": 220,
+              "end": 264,
+              "kind": "follow_up"
+            },
+            {
+              "start": 265,
+              "end": 271,
+              "kind": "header"
+            }
+          ],
+          "laboratory": [
+            {
+              "start": 134,
+              "end": 173,
+              "text": "Serum creatinine 1.62 mg/dL (0.6 - 1.2)",
+              "kind": "creatinine",
+              "name": "Serum creatinine",
+              "value": "1.62",
+              "qualifier": null,
+              "unit": "mg/dL",
+              "reference_interval": [
+                "0.6",
+                "1.2"
+              ],
+              "reference_unit": null,
+              "flag": null,
+              "comparison": "above",
+              "page": 1,
+              "cells": [
+                {
+                  "start": 134,
+                  "end": 173,
+                  "text": "Serum creatinine 1.62 mg/dL (0.6 - 1.2)",
+                  "box": [
+                    30.0,
+                    280.79998779296875,
+                    309.2319641113281,
+                    302.78399658203125
+                  ]
+                }
+              ],
+              "review_required": false,
+              "issues": []
+            },
+            {
+              "start": 174,
+              "end": 206,
+              "text": "Potassium 4.3 mmol/L (3.5 - 5.1)",
+              "kind": "potassium",
+              "name": "Potassium",
+              "value": "4.3",
+              "qualifier": null,
+              "unit": "mmol/L",
+              "reference_interval": [
+                "3.5",
+                "5.1"
+              ],
+              "reference_unit": null,
+              "flag": null,
+              "comparison": "within",
+              "page": 1,
+              "cells": [
+                {
+                  "start": 174,
+                  "end": 206,
+                  "text": "Potassium 4.3 mmol/L (3.5 - 5.1)",
+                  "box": [
+                    30.0,
+                    323.79998779296875,
+                    262.0799865722656,
+                    345.78399658203125
+                  ]
+                }
+              ],
+              "review_required": false,
+              "issues": []
+            }
+          ],
+          "clinical_observations": [
+            {
+              "page": 1,
+              "symptom": {
+                "start": 81,
+                "end": 85,
+                "text": "دوخة",
+                "label": "symptom_type",
+                "context": "يشكو المريض من دوخة\n",
+                "flags": [
+                  "review_required"
+                ],
+                "confidence": null,
+                "status": "unverified_mention",
+                "assertion": "documented"
+              },
+              "assertion": "documented",
+              "location": null,
+              "duration": null,
+              "severity": null,
+              "pain_score": null,
+              "spread": null,
+              "review_required": false
+            },
+            {
+              "page": 1,
+              "symptom": {
+                "start": 101,
+                "end": 104,
+                "text": "ألم",
+                "label": "symptom_type",
+                "context": "يشكو المريض من ألم في اليد اليسرى\n",
+                "flags": [
+                  "review_required"
+                ],
+                "confidence": null,
+                "status": "unverified_mention",
+                "assertion": "documented"
+              },
+              "assertion": "documented",
+              "location": {
+                "start": 108,
+                "end": 119,
+                "text": "اليد اليسرى",
+                "label": "location",
+                "context": "يشكو المريض من ألم في اليد اليسرى\n",
+                "flags": [
+                  "review_required"
+                ],
+                "confidence": null,
+                "status": "unverified_mention",
+                "assertion": "documented"
+              },
+              "duration": null,
+              "severity": null,
+              "pain_score": null,
+              "spread": null,
+              "review_required": false
+            }
+          ]
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "fact_id": "f1",
+        "state": "extracted",
+        "label": "condition",
+        "text": "مرض الكلى المزمن",
+        "assertion": "documented",
+        "condition_id": "ckd",
+        "measurement": null,
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R2",
+          "page": 1,
+          "start": 49,
+          "end": 65,
+          "method": "pdf_text",
+          "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+        },
+        "issues": [],
+        "blocked": [],
+        "original_quote": "مرض الكلى المزمن"
+      },
+      {
+        "fact_id": "f2",
+        "state": "extracted",
+        "label": "symptom_type",
+        "text": "دوخة",
+        "assertion": "documented",
+        "condition_id": null,
+        "measurement": null,
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R2",
+          "page": 1,
+          "start": 81,
+          "end": 85,
+          "method": "pdf_text",
+          "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+        },
+        "issues": [],
+        "blocked": [],
+        "original_quote": "دوخة"
+      },
+      {
+        "fact_id": "f3",
+        "state": "extracted",
+        "label": "symptom_type",
+        "text": "ألم",
+        "assertion": "documented",
+        "condition_id": null,
+        "measurement": null,
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R2",
+          "page": 1,
+          "start": 101,
+          "end": 104,
+          "method": "pdf_text",
+          "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+        },
+        "issues": [],
+        "blocked": [],
+        "original_quote": "ألم"
+      },
+      {
+        "fact_id": "f4",
+        "state": "extracted",
+        "label": "body_region",
+        "text": "اليد",
+        "assertion": "documented",
+        "condition_id": null,
+        "measurement": null,
+        "symptom_id": "f3",
+        "source": {
+          "source_id": "MS-SPEECH-973-R2",
+          "page": 1,
+          "start": 108,
+          "end": 112,
+          "method": "pdf_text",
+          "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+        },
+        "issues": [],
+        "blocked": [],
+        "original_quote": "اليد"
+      },
+      {
+        "fact_id": "f5",
+        "state": "extracted",
+        "label": "location",
+        "text": "اليد اليسرى",
+        "assertion": "documented",
+        "condition_id": null,
+        "measurement": null,
+        "symptom_id": "f3",
+        "source": {
+          "source_id": "MS-SPEECH-973-R2",
+          "page": 1,
+          "start": 108,
+          "end": 119,
+          "method": "pdf_text",
+          "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+        },
+        "issues": [],
+        "blocked": [],
+        "original_quote": "اليد اليسرى"
+      },
+      {
+        "fact_id": "f6",
+        "state": "extracted",
+        "label": "laboratory",
+        "text": null,
+        "assertion": null,
+        "condition_id": null,
+        "measurement": {
+          "name": "Serum creatinine",
+          "value": "1.62",
+          "unit": "mg/dL",
+          "reference_interval": [
+            "0.6",
+            "1.2"
+          ],
+          "reference_unit": null,
+          "qualifier": null,
+          "flag": null
+        },
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R2",
+          "page": 1,
+          "start": 134,
+          "end": 173,
+          "method": "pdf_text",
+          "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+        },
+        "issues": [],
+        "blocked": [],
+        "original_quote": "Serum creatinine 1.62 mg/dL (0.6 - 1.2)"
+      },
+      {
+        "fact_id": "f7",
+        "state": "extracted",
+        "label": "laboratory",
+        "text": null,
+        "assertion": null,
+        "condition_id": null,
+        "measurement": {
+          "name": "Potassium",
+          "value": "4.3",
+          "unit": "mmol/L",
+          "reference_interval": [
+            "3.5",
+            "5.1"
+          ],
+          "reference_unit": null,
+          "qualifier": null,
+          "flag": null
+        },
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R2",
+          "page": 1,
+          "start": 174,
+          "end": 206,
+          "method": "pdf_text",
+          "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+        },
+        "issues": [],
+        "blocked": [],
+        "original_quote": "Potassium 4.3 mmol/L (3.5 - 5.1)"
+      },
+      {
+        "fact_id": "f8",
+        "state": "requires_review",
+        "label": "follow_up",
+        "text": "راجع نتائج المختبر المسجلة مع الطبيب المعالج",
+        "assertion": null,
+        "condition_id": null,
+        "measurement": null,
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R2",
+          "page": 1,
+          "start": 220,
+          "end": 264,
+          "method": "pdf_text",
+          "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+        },
+        "issues": [],
+        "blocked": [],
+        "original_quote": "راجع نتائج المختبر المسجلة مع الطبيب المعالج"
+      }
+    ],
+    "history": [],
+    "source_reviewed": false,
+    "source_history": []
+  },
+  "review": {
+    "schema_version": "1.0",
+    "review_id": "e98ac8494c4ff9bb9d5056e1145087c90cde4baa808c71f9",
+    "revision": 9,
+    "report": {
+      "events": [
+        {
+          "start": 0,
+          "end": 24,
+          "text": "تقرير خيالي للاختبار فقط",
+          "source_id": "MS-SPEECH-973-R2",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": []
+        },
+        {
+          "start": 25,
+          "end": 39,
+          "text": "التاريخ المرضي",
+          "source_id": "MS-SPEECH-973-R2",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": []
+        },
+        {
+          "start": 40,
+          "end": 66,
+          "text": "التشخيص: مرض الكلى المزمن.",
+          "source_id": "MS-SPEECH-973-R2",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [
+            {
+              "start": 49,
+              "end": 65,
+              "text": "مرض الكلى المزمن",
+              "label": "condition",
+              "context": "التشخيص: مرض الكلى المزمن.",
+              "flags": [],
+              "confidence": null,
+              "status": "unverified_mention",
+              "condition_id": "ckd",
+              "educational_anatomy": {
+                "system": "urinary",
+                "region": "kidneys"
+              },
+              "method": "literal_dictionary"
+            }
+          ],
+          "observations": []
+        },
+        {
+          "start": 67,
+          "end": 87,
+          "text": "يشكو المريض من دوخة.",
+          "source_id": "MS-SPEECH-973-R2",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": []
+        },
+        {
+          "start": 88,
+          "end": 122,
+          "text": "يشكو المريض من ألم في اليد اليسرى.",
+          "source_id": "MS-SPEECH-973-R2",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": []
+        },
+        {
+          "start": 123,
+          "end": 136,
+          "text": "نتائج المختبر",
+          "source_id": "MS-SPEECH-973-R2",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": []
+        },
+        {
+          "start": 137,
+          "end": 176,
+          "text": "Serum creatinine 1.62 mg/dL (0.6 - 1.2)",
+          "source_id": "MS-SPEECH-973-R2",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": [
+            {
+              "start": 137,
+              "end": 164,
+              "text": "Serum creatinine 1.62 mg/dL",
+              "kind": "creatinine",
+              "method": "literal_rules",
+              "status": "unverified_mention"
+            }
+          ]
+        },
+        {
+          "start": 177,
+          "end": 209,
+          "text": "Potassium 4.3 mmol/L (3.5 - 5.1)",
+          "source_id": "MS-SPEECH-973-R2",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": [
+            {
+              "start": 177,
+              "end": 197,
+              "text": "Potassium 4.3 mmol/L",
+              "kind": "potassium",
+              "method": "literal_rules",
+              "status": "unverified_mention"
+            }
+          ]
+        },
+        {
+          "start": 210,
+          "end": 222,
+          "text": "خطة المتابعة",
+          "source_id": "MS-SPEECH-973-R2",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": []
+        },
+        {
+          "start": 223,
+          "end": 268,
+          "text": "راجع نتائج المختبر المسجلة مع الطبيب المعالج.",
+          "source_id": "MS-SPEECH-973-R2",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": []
+        },
+        {
+          "start": 269,
+          "end": 275,
+          "text": "Page 1",
+          "source_id": "MS-SPEECH-973-R2",
+          "source_kind": "document",
+          "page": 1,
+          "event_date": null,
+          "date_basis": "unknown",
+          "condition_mentions": [],
+          "observations": []
+        }
+      ],
+      "source_id": "MS-SPEECH-973-R2",
+      "source_kind": "document",
+      "pages": [
+        {
+          "quality": {
+            "warnings": [],
+            "native_text": null,
+            "recovered_text": null,
+            "requires_source_review": false,
+            "classification": "narrative"
+          },
+          "page": 1,
+          "text": "تقرير خيالي للاختبار فقط\nالتاريخ المرضي\nالتشخيص: مرض الكلى المزمن.\nيشكو المريض من دوخة.\nيشكو المريض من ألم في اليد اليسرى.\nنتائج المختبر\nSerum creatinine 1.62 mg/dL (0.6 - 1.2)\nPotassium 4.3 mmol/L (3.5 - 5.1)\nخطة المتابعة\nراجع نتائج المختبر المسجلة مع الطبيب المعالج.\nPage 1\n",
+          "method": "transcription",
+          "ocr_confidence": null,
+          "needs_review": true,
+          "mentions": [
+            {
+              "start": 49,
+              "end": 65,
+              "text": "مرض الكلى المزمن",
+              "label": "condition",
+              "context": "التشخيص: مرض الكلى المزمن.",
+              "flags": [
+                "review_required"
+              ],
+              "confidence": null,
+              "status": "unverified_mention",
+              "condition_id": "ckd",
+              "educational_anatomy": {
+                "system": "urinary",
+                "region": "kidneys"
+              },
+              "method": "literal_dictionary",
+              "assertion": "documented"
+            },
+            {
+              "start": 82,
+              "end": 86,
+              "text": "دوخة",
+              "label": "symptom_type",
+              "context": "يشكو المريض من دوخة.",
+              "flags": [
+                "review_required"
+              ],
+              "confidence": null,
+              "status": "unverified_mention",
+              "assertion": "documented"
+            },
+            {
+              "start": 103,
+              "end": 106,
+              "text": "ألم",
+              "label": "symptom_type",
+              "context": "يشكو المريض من ألم في اليد اليسرى.",
+              "flags": [
+                "review_required"
+              ],
+              "confidence": null,
+              "status": "unverified_mention",
+              "assertion": "documented"
+            },
+            {
+              "start": 110,
+              "end": 114,
+              "text": "اليد",
+              "label": "body_region",
+              "context": "يشكو المريض من ألم في اليد اليسرى.",
+              "flags": [
+                "review_required"
+              ],
+              "confidence": null,
+              "status": "unverified_mention",
+              "assertion": "documented"
+            },
+            {
+              "start": 110,
+              "end": 121,
+              "text": "اليد اليسرى",
+              "label": "location",
+              "context": "يشكو المريض من ألم في اليد اليسرى.",
+              "flags": [
+                "review_required"
+              ],
+              "confidence": null,
+              "status": "unverified_mention",
+              "assertion": "documented"
+            }
+          ],
+          "condition_mentions": [
+            {
+              "start": 49,
+              "end": 65,
+              "text": "مرض الكلى المزمن",
+              "label": "condition",
+              "context": "التشخيص: مرض الكلى المزمن.",
+              "flags": [
+                "review_required"
+              ],
+              "confidence": null,
+              "status": "unverified_mention",
+              "condition_id": "ckd",
+              "educational_anatomy": {
+                "system": "urinary",
+                "region": "kidneys"
+              },
+              "method": "literal_dictionary",
+              "assertion": "documented"
+            }
+          ],
+          "observations": [
+            {
+              "start": 137,
+              "end": 164,
+              "text": "Serum creatinine 1.62 mg/dL",
+              "kind": "creatinine",
+              "method": "literal_rules",
+              "status": "unverified_mention"
+            },
+            {
+              "start": 177,
+              "end": 197,
+              "text": "Potassium 4.3 mmol/L",
+              "kind": "potassium",
+              "method": "literal_rules",
+              "status": "unverified_mention"
+            }
+          ],
+          "layout": [],
+          "sections": [
+            {
+              "start": 0,
+              "end": 24,
+              "kind": "header"
+            },
+            {
+              "start": 25,
+              "end": 39,
+              "kind": "heading"
+            },
+            {
+              "start": 40,
+              "end": 66,
+              "kind": "history"
+            },
+            {
+              "start": 67,
+              "end": 87,
+              "kind": "history"
+            },
+            {
+              "start": 88,
+              "end": 122,
+              "kind": "history"
+            },
+            {
+              "start": 123,
+              "end": 136,
+              "kind": "heading"
+            },
+            {
+              "start": 137,
+              "end": 176,
+              "kind": "laboratory"
+            },
+            {
+              "start": 177,
+              "end": 209,
+              "kind": "laboratory"
+            },
+            {
+              "start": 210,
+              "end": 222,
+              "kind": "heading"
+            },
+            {
+              "start": 223,
+              "end": 268,
+              "kind": "follow_up"
+            },
+            {
+              "start": 269,
+              "end": 275,
+              "kind": "header"
+            }
+          ],
+          "laboratory": [
+            {
+              "start": 137,
+              "end": 176,
+              "text": "Serum creatinine 1.62 mg/dL (0.6 - 1.2)",
+              "kind": "creatinine",
+              "name": "Serum creatinine",
+              "value": "1.62",
+              "qualifier": null,
+              "unit": "mg/dL",
+              "reference_interval": [
+                "0.6",
+                "1.2"
+              ],
+              "reference_unit": null,
+              "flag": null,
+              "comparison": "above",
+              "page": 1,
+              "cells": [
+                {
+                  "start": 137,
+                  "end": 176,
+                  "text": "Serum creatinine 1.62 mg/dL (0.6 - 1.2)"
+                }
+              ],
+              "review_required": false,
+              "issues": []
+            },
+            {
+              "start": 177,
+              "end": 209,
+              "text": "Potassium 4.3 mmol/L (3.5 - 5.1)",
+              "kind": "potassium",
+              "name": "Potassium",
+              "value": "4.3",
+              "qualifier": null,
+              "unit": "mmol/L",
+              "reference_interval": [
+                "3.5",
+                "5.1"
+              ],
+              "reference_unit": null,
+              "flag": null,
+              "comparison": "within",
+              "page": 1,
+              "cells": [
+                {
+                  "start": 177,
+                  "end": 209,
+                  "text": "Potassium 4.3 mmol/L (3.5 - 5.1)"
+                }
+              ],
+              "review_required": false,
+              "issues": []
+            }
+          ],
+          "clinical_observations": [
+            {
+              "page": 1,
+              "symptom": {
+                "start": 82,
+                "end": 86,
+                "text": "دوخة",
+                "label": "symptom_type",
+                "context": "يشكو المريض من دوخة.",
+                "flags": [
+                  "review_required"
+                ],
+                "confidence": null,
+                "status": "unverified_mention",
+                "assertion": "documented"
+              },
+              "assertion": "documented",
+              "location": null,
+              "duration": null,
+              "severity": null,
+              "pain_score": null,
+              "spread": null,
+              "review_required": false
+            },
+            {
+              "page": 1,
+              "symptom": {
+                "start": 103,
+                "end": 106,
+                "text": "ألم",
+                "label": "symptom_type",
+                "context": "يشكو المريض من ألم في اليد اليسرى.",
+                "flags": [
+                  "review_required"
+                ],
+                "confidence": null,
+                "status": "unverified_mention",
+                "assertion": "documented"
+              },
+              "assertion": "documented",
+              "location": {
+                "start": 110,
+                "end": 121,
+                "text": "اليد اليسرى",
+                "label": "location",
+                "context": "يشكو المريض من ألم في اليد اليسرى.",
+                "flags": [
+                  "review_required"
+                ],
+                "confidence": null,
+                "status": "unverified_mention",
+                "assertion": "documented"
+              },
+              "duration": null,
+              "severity": null,
+              "pain_score": null,
+              "spread": null,
+              "review_required": false
+            }
+          ]
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "fact_id": "f1",
+        "state": "verified",
+        "label": "condition",
+        "text": "مرض الكلى المزمن",
+        "assertion": "documented",
+        "condition_id": "ckd",
+        "measurement": null,
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R2",
+          "page": 1,
+          "start": 49,
+          "end": 65,
+          "method": "transcription",
+          "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+        },
+        "issues": [],
+        "blocked": [],
+        "original_quote": "مرض الكلى المزمن"
+      },
+      {
+        "fact_id": "f2",
+        "state": "verified",
+        "label": "symptom_type",
+        "text": "دوخة",
+        "assertion": "documented",
+        "condition_id": null,
+        "measurement": null,
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R2",
+          "page": 1,
+          "start": 82,
+          "end": 86,
+          "method": "transcription",
+          "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+        },
+        "issues": [],
+        "blocked": [],
+        "original_quote": "دوخة"
+      },
+      {
+        "fact_id": "f3",
+        "state": "verified",
+        "label": "symptom_type",
+        "text": "ألم",
+        "assertion": "documented",
+        "condition_id": null,
+        "measurement": null,
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R2",
+          "page": 1,
+          "start": 103,
+          "end": 106,
+          "method": "transcription",
+          "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+        },
+        "issues": [],
+        "blocked": [],
+        "original_quote": "ألم"
+      },
+      {
+        "fact_id": "f4",
+        "state": "verified",
+        "label": "body_region",
+        "text": "اليد",
+        "assertion": "documented",
+        "condition_id": null,
+        "measurement": null,
+        "symptom_id": "f3",
+        "source": {
+          "source_id": "MS-SPEECH-973-R2",
+          "page": 1,
+          "start": 110,
+          "end": 114,
+          "method": "transcription",
+          "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+        },
+        "issues": [],
+        "blocked": [],
+        "original_quote": "اليد"
+      },
+      {
+        "fact_id": "f5",
+        "state": "verified",
+        "label": "location",
+        "text": "اليد اليسرى",
+        "assertion": "documented",
+        "condition_id": null,
+        "measurement": null,
+        "symptom_id": "f3",
+        "source": {
+          "source_id": "MS-SPEECH-973-R2",
+          "page": 1,
+          "start": 110,
+          "end": 121,
+          "method": "transcription",
+          "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+        },
+        "issues": [],
+        "blocked": [],
+        "original_quote": "اليد اليسرى"
+      },
+      {
+        "fact_id": "f6",
+        "state": "verified",
+        "label": "laboratory",
+        "text": null,
+        "assertion": null,
+        "condition_id": null,
+        "measurement": {
+          "name": "Serum creatinine",
+          "value": "1.62",
+          "unit": "mg/dL",
+          "reference_interval": [
+            "0.6",
+            "1.2"
+          ],
+          "reference_unit": null,
+          "qualifier": null,
+          "flag": null
+        },
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R2",
+          "page": 1,
+          "start": 137,
+          "end": 176,
+          "method": "transcription",
+          "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+        },
+        "issues": [],
+        "blocked": [],
+        "original_quote": "Serum creatinine 1.62 mg/dL (0.6 - 1.2)"
+      },
+      {
+        "fact_id": "f7",
+        "state": "verified",
+        "label": "laboratory",
+        "text": null,
+        "assertion": null,
+        "condition_id": null,
+        "measurement": {
+          "name": "Potassium",
+          "value": "4.3",
+          "unit": "mmol/L",
+          "reference_interval": [
+            "3.5",
+            "5.1"
+          ],
+          "reference_unit": null,
+          "qualifier": null,
+          "flag": null
+        },
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R2",
+          "page": 1,
+          "start": 177,
+          "end": 209,
+          "method": "transcription",
+          "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+        },
+        "issues": [],
+        "blocked": [],
+        "original_quote": "Potassium 4.3 mmol/L (3.5 - 5.1)"
+      },
+      {
+        "fact_id": "f8",
+        "state": "verified",
+        "label": "follow_up",
+        "text": "راجع نتائج المختبر المسجلة مع الطبيب المعالج.",
+        "assertion": null,
+        "condition_id": null,
+        "measurement": null,
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R2",
+          "page": 1,
+          "start": 223,
+          "end": 268,
+          "method": "transcription",
+          "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+        },
+        "issues": [],
+        "blocked": [],
+        "original_quote": "راجع نتائج المختبر المسجلة مع الطبيب المعالج."
+      }
+    ],
+    "history": [
+      {
+        "revision": 2,
+        "timestamp": "2026-12-28T12:59:03.436858+00:00",
+        "decision": {
+          "revision": 1,
+          "fact_id": "f1",
+          "action": "verified",
+          "source_checked": true,
+          "decimal_checked": false,
+          "checked_fields": [],
+          "correction": null
+        },
+        "before": {
+          "fact_id": "f1",
+          "state": "extracted",
+          "label": "condition",
+          "text": "مرض الكلى المزمن",
+          "assertion": "documented",
+          "condition_id": "ckd",
+          "measurement": null,
+          "symptom_id": null,
+          "source": {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 49,
+            "end": 65,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          }
+        },
+        "after": {
+          "fact_id": "f1",
+          "state": "verified",
+          "label": "condition",
+          "text": "مرض الكلى المزمن",
+          "assertion": "documented",
+          "condition_id": "ckd",
+          "measurement": null,
+          "symptom_id": null,
+          "source": {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 49,
+            "end": 65,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          }
+        }
+      },
+      {
+        "revision": 3,
+        "timestamp": "2026-12-28T12:59:03.448377+00:00",
+        "decision": {
+          "revision": 2,
+          "fact_id": "f2",
+          "action": "verified",
+          "source_checked": true,
+          "decimal_checked": false,
+          "checked_fields": [],
+          "correction": null
+        },
+        "before": {
+          "fact_id": "f2",
+          "state": "extracted",
+          "label": "symptom_type",
+          "text": "دوخة",
+          "assertion": "documented",
+          "condition_id": null,
+          "measurement": null,
+          "symptom_id": null,
+          "source": {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 82,
+            "end": 86,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          }
+        },
+        "after": {
+          "fact_id": "f2",
+          "state": "verified",
+          "label": "symptom_type",
+          "text": "دوخة",
+          "assertion": "documented",
+          "condition_id": null,
+          "measurement": null,
+          "symptom_id": null,
+          "source": {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 82,
+            "end": 86,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          }
+        }
+      },
+      {
+        "revision": 4,
+        "timestamp": "2026-12-28T12:59:03.460327+00:00",
+        "decision": {
+          "revision": 3,
+          "fact_id": "f3",
+          "action": "verified",
+          "source_checked": true,
+          "decimal_checked": false,
+          "checked_fields": [],
+          "correction": null
+        },
+        "before": {
+          "fact_id": "f3",
+          "state": "extracted",
+          "label": "symptom_type",
+          "text": "ألم",
+          "assertion": "documented",
+          "condition_id": null,
+          "measurement": null,
+          "symptom_id": null,
+          "source": {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 103,
+            "end": 106,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          }
+        },
+        "after": {
+          "fact_id": "f3",
+          "state": "verified",
+          "label": "symptom_type",
+          "text": "ألم",
+          "assertion": "documented",
+          "condition_id": null,
+          "measurement": null,
+          "symptom_id": null,
+          "source": {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 103,
+            "end": 106,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          }
+        }
+      },
+      {
+        "revision": 5,
+        "timestamp": "2026-12-28T12:59:03.472317+00:00",
+        "decision": {
+          "revision": 4,
+          "fact_id": "f6",
+          "action": "verified",
+          "source_checked": true,
+          "decimal_checked": true,
+          "checked_fields": [
+            "flag",
+            "name",
+            "qualifier",
+            "reference_interval",
+            "reference_unit",
+            "unit",
+            "value"
+          ],
+          "correction": null
+        },
+        "before": {
+          "fact_id": "f6",
+          "state": "extracted",
+          "label": "laboratory",
+          "text": null,
+          "assertion": null,
+          "condition_id": null,
+          "measurement": {
+            "name": "Serum creatinine",
+            "value": "1.62",
+            "unit": "mg/dL",
+            "reference_interval": [
+              "0.6",
+              "1.2"
+            ],
+            "reference_unit": null,
+            "qualifier": null,
+            "flag": null
+          },
+          "symptom_id": null,
+          "source": {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 137,
+            "end": 176,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          }
+        },
+        "after": {
+          "fact_id": "f6",
+          "state": "verified",
+          "label": "laboratory",
+          "text": null,
+          "assertion": null,
+          "condition_id": null,
+          "measurement": {
+            "name": "Serum creatinine",
+            "value": "1.62",
+            "unit": "mg/dL",
+            "reference_interval": [
+              "0.6",
+              "1.2"
+            ],
+            "reference_unit": null,
+            "qualifier": null,
+            "flag": null
+          },
+          "symptom_id": null,
+          "source": {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 137,
+            "end": 176,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          }
+        }
+      },
+      {
+        "revision": 6,
+        "timestamp": "2026-12-28T12:59:03.483290+00:00",
+        "decision": {
+          "revision": 5,
+          "fact_id": "f7",
+          "action": "verified",
+          "source_checked": true,
+          "decimal_checked": true,
+          "checked_fields": [
+            "flag",
+            "name",
+            "qualifier",
+            "reference_interval",
+            "reference_unit",
+            "unit",
+            "value"
+          ],
+          "correction": null
+        },
+        "before": {
+          "fact_id": "f7",
+          "state": "extracted",
+          "label": "laboratory",
+          "text": null,
+          "assertion": null,
+          "condition_id": null,
+          "measurement": {
+            "name": "Potassium",
+            "value": "4.3",
+            "unit": "mmol/L",
+            "reference_interval": [
+              "3.5",
+              "5.1"
+            ],
+            "reference_unit": null,
+            "qualifier": null,
+            "flag": null
+          },
+          "symptom_id": null,
+          "source": {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 177,
+            "end": 209,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          }
+        },
+        "after": {
+          "fact_id": "f7",
+          "state": "verified",
+          "label": "laboratory",
+          "text": null,
+          "assertion": null,
+          "condition_id": null,
+          "measurement": {
+            "name": "Potassium",
+            "value": "4.3",
+            "unit": "mmol/L",
+            "reference_interval": [
+              "3.5",
+              "5.1"
+            ],
+            "reference_unit": null,
+            "qualifier": null,
+            "flag": null
+          },
+          "symptom_id": null,
+          "source": {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 177,
+            "end": 209,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          }
+        }
+      },
+      {
+        "revision": 7,
+        "timestamp": "2026-12-28T12:59:03.496293+00:00",
+        "decision": {
+          "revision": 6,
+          "fact_id": "f8",
+          "action": "verified",
+          "source_checked": true,
+          "decimal_checked": false,
+          "checked_fields": [],
+          "correction": null
+        },
+        "before": {
+          "fact_id": "f8",
+          "state": "requires_review",
+          "label": "follow_up",
+          "text": "راجع نتائج المختبر المسجلة مع الطبيب المعالج.",
+          "assertion": null,
+          "condition_id": null,
+          "measurement": null,
+          "symptom_id": null,
+          "source": {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 223,
+            "end": 268,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          }
+        },
+        "after": {
+          "fact_id": "f8",
+          "state": "verified",
+          "label": "follow_up",
+          "text": "راجع نتائج المختبر المسجلة مع الطبيب المعالج.",
+          "assertion": null,
+          "condition_id": null,
+          "measurement": null,
+          "symptom_id": null,
+          "source": {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 223,
+            "end": 268,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          }
+        }
+      },
+      {
+        "revision": 8,
+        "timestamp": "2026-12-28T12:59:03.508823+00:00",
+        "decision": {
+          "revision": 7,
+          "fact_id": "f4",
+          "action": "verified",
+          "source_checked": true,
+          "decimal_checked": false,
+          "checked_fields": [],
+          "correction": null
+        },
+        "before": {
+          "fact_id": "f4",
+          "state": "extracted",
+          "label": "body_region",
+          "text": "اليد",
+          "assertion": "documented",
+          "condition_id": null,
+          "measurement": null,
+          "symptom_id": "f3",
+          "source": {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 110,
+            "end": 114,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          }
+        },
+        "after": {
+          "fact_id": "f4",
+          "state": "verified",
+          "label": "body_region",
+          "text": "اليد",
+          "assertion": "documented",
+          "condition_id": null,
+          "measurement": null,
+          "symptom_id": "f3",
+          "source": {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 110,
+            "end": 114,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          }
+        }
+      },
+      {
+        "revision": 9,
+        "timestamp": "2026-12-28T12:59:03.521287+00:00",
+        "decision": {
+          "revision": 8,
+          "fact_id": "f5",
+          "action": "verified",
+          "source_checked": true,
+          "decimal_checked": false,
+          "checked_fields": [],
+          "correction": null
+        },
+        "before": {
+          "fact_id": "f5",
+          "state": "extracted",
+          "label": "location",
+          "text": "اليد اليسرى",
+          "assertion": "documented",
+          "condition_id": null,
+          "measurement": null,
+          "symptom_id": "f3",
+          "source": {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 110,
+            "end": 121,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          }
+        },
+        "after": {
+          "fact_id": "f5",
+          "state": "verified",
+          "label": "location",
+          "text": "اليد اليسرى",
+          "assertion": "documented",
+          "condition_id": null,
+          "measurement": null,
+          "symptom_id": "f3",
+          "source": {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 110,
+            "end": 121,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          }
+        }
+      }
+    ],
+    "source_reviewed": true,
+    "source_history": [
+      {
+        "revision": 0,
+        "before": {
+          "events": [
+            {
+              "start": 0,
+              "end": 24,
+              "text": "تقرير خيالي للاختبار فقط",
+              "source_id": "MS-SPEECH-973-R2",
+              "source_kind": "document",
+              "page": 1,
+              "event_date": null,
+              "date_basis": "unknown",
+              "condition_mentions": [],
+              "observations": []
+            },
+            {
+              "start": 25,
+              "end": 39,
+              "text": "التاريخ المرضي",
+              "source_id": "MS-SPEECH-973-R2",
+              "source_kind": "document",
+              "page": 1,
+              "event_date": null,
+              "date_basis": "unknown",
+              "condition_mentions": [],
+              "observations": []
+            },
+            {
+              "start": 40,
+              "end": 65,
+              "text": "التشخيص: مرض الكلى المزمن",
+              "source_id": "MS-SPEECH-973-R2",
+              "source_kind": "document",
+              "page": 1,
+              "event_date": null,
+              "date_basis": "unknown",
+              "condition_mentions": [
+                {
+                  "start": 49,
+                  "end": 65,
+                  "text": "مرض الكلى المزمن",
+                  "label": "condition",
+                  "context": "التشخيص: مرض الكلى المزمن",
+                  "flags": [],
+                  "confidence": null,
+                  "status": "unverified_mention",
+                  "condition_id": "ckd",
+                  "educational_anatomy": {
+                    "system": "urinary",
+                    "region": "kidneys"
+                  },
+                  "method": "literal_dictionary"
+                }
+              ],
+              "observations": []
+            },
+            {
+              "start": 66,
+              "end": 85,
+              "text": "يشكو المريض من دوخة",
+              "source_id": "MS-SPEECH-973-R2",
+              "source_kind": "document",
+              "page": 1,
+              "event_date": null,
+              "date_basis": "unknown",
+              "condition_mentions": [],
+              "observations": []
+            },
+            {
+              "start": 86,
+              "end": 119,
+              "text": "يشكو المريض من ألم في اليد اليسرى",
+              "source_id": "MS-SPEECH-973-R2",
+              "source_kind": "document",
+              "page": 1,
+              "event_date": null,
+              "date_basis": "unknown",
+              "condition_mentions": [],
+              "observations": []
+            },
+            {
+              "start": 120,
+              "end": 133,
+              "text": "نتائج المختبر",
+              "source_id": "MS-SPEECH-973-R2",
+              "source_kind": "document",
+              "page": 1,
+              "event_date": null,
+              "date_basis": "unknown",
+              "condition_mentions": [],
+              "observations": []
+            },
+            {
+              "start": 134,
+              "end": 173,
+              "text": "Serum creatinine 1.62 mg/dL (0.6 - 1.2)",
+              "source_id": "MS-SPEECH-973-R2",
+              "source_kind": "document",
+              "page": 1,
+              "event_date": null,
+              "date_basis": "unknown",
+              "condition_mentions": [],
+              "observations": [
+                {
+                  "start": 134,
+                  "end": 161,
+                  "text": "Serum creatinine 1.62 mg/dL",
+                  "kind": "creatinine",
+                  "method": "literal_rules",
+                  "status": "unverified_mention"
+                }
+              ]
+            },
+            {
+              "start": 174,
+              "end": 206,
+              "text": "Potassium 4.3 mmol/L (3.5 - 5.1)",
+              "source_id": "MS-SPEECH-973-R2",
+              "source_kind": "document",
+              "page": 1,
+              "event_date": null,
+              "date_basis": "unknown",
+              "condition_mentions": [],
+              "observations": [
+                {
+                  "start": 174,
+                  "end": 194,
+                  "text": "Potassium 4.3 mmol/L",
+                  "kind": "potassium",
+                  "method": "literal_rules",
+                  "status": "unverified_mention"
+                }
+              ]
+            },
+            {
+              "start": 207,
+              "end": 219,
+              "text": "خطة المتابعة",
+              "source_id": "MS-SPEECH-973-R2",
+              "source_kind": "document",
+              "page": 1,
+              "event_date": null,
+              "date_basis": "unknown",
+              "condition_mentions": [],
+              "observations": []
+            },
+            {
+              "start": 220,
+              "end": 264,
+              "text": "راجع نتائج المختبر المسجلة مع الطبيب المعالج",
+              "source_id": "MS-SPEECH-973-R2",
+              "source_kind": "document",
+              "page": 1,
+              "event_date": null,
+              "date_basis": "unknown",
+              "condition_mentions": [],
+              "observations": []
+            },
+            {
+              "start": 265,
+              "end": 271,
+              "text": "Page 1",
+              "source_id": "MS-SPEECH-973-R2",
+              "source_kind": "document",
+              "page": 1,
+              "event_date": null,
+              "date_basis": "unknown",
+              "condition_mentions": [],
+              "observations": []
+            }
+          ],
+          "review_id": "e98ac8494c4ff9bb9d5056e1145087c90cde4baa808c71f9",
+          "source_id": "MS-SPEECH-973-R2",
+          "source_kind": "document",
+          "pages": [
+            {
+              "quality": {
+                "warnings": [],
+                "native_text": null,
+                "recovered_text": null,
+                "requires_source_review": false,
+                "classification": "narrative"
+              },
+              "page": 1,
+              "text": "تقرير خيالي للاختبار فقط\nالتاريخ المرضي\nالتشخيص: مرض الكلى المزمن\nيشكو المريض من دوخة\nيشكو المريض من ألم في اليد اليسرى\nنتائج المختبر\nSerum creatinine 1.62 mg/dL (0.6 - 1.2)\nPotassium 4.3 mmol/L (3.5 - 5.1)\nخطة المتابعة\nراجع نتائج المختبر المسجلة مع الطبيب المعالج\nPage 1\n",
+              "method": "pdf_text",
+              "ocr_confidence": null,
+              "needs_review": false,
+              "mentions": [
+                {
+                  "start": 49,
+                  "end": 65,
+                  "text": "مرض الكلى المزمن",
+                  "label": "condition",
+                  "context": "التشخيص: مرض الكلى المزمن\n",
+                  "flags": [
+                    "review_required"
+                  ],
+                  "confidence": null,
+                  "status": "unverified_mention",
+                  "condition_id": "ckd",
+                  "educational_anatomy": {
+                    "system": "urinary",
+                    "region": "kidneys"
+                  },
+                  "method": "literal_dictionary",
+                  "assertion": "documented"
+                },
+                {
+                  "start": 81,
+                  "end": 85,
+                  "text": "دوخة",
+                  "label": "symptom_type",
+                  "context": "يشكو المريض من دوخة\n",
+                  "flags": [
+                    "review_required"
+                  ],
+                  "confidence": null,
+                  "status": "unverified_mention",
+                  "assertion": "documented"
+                },
+                {
+                  "start": 101,
+                  "end": 104,
+                  "text": "ألم",
+                  "label": "symptom_type",
+                  "context": "يشكو المريض من ألم في اليد اليسرى\n",
+                  "flags": [
+                    "review_required"
+                  ],
+                  "confidence": null,
+                  "status": "unverified_mention",
+                  "assertion": "documented"
+                },
+                {
+                  "start": 108,
+                  "end": 112,
+                  "text": "اليد",
+                  "label": "body_region",
+                  "context": "يشكو المريض من ألم في اليد اليسرى\n",
+                  "flags": [
+                    "review_required"
+                  ],
+                  "confidence": null,
+                  "status": "unverified_mention",
+                  "assertion": "documented"
+                },
+                {
+                  "start": 108,
+                  "end": 119,
+                  "text": "اليد اليسرى",
+                  "label": "location",
+                  "context": "يشكو المريض من ألم في اليد اليسرى\n",
+                  "flags": [
+                    "review_required"
+                  ],
+                  "confidence": null,
+                  "status": "unverified_mention",
+                  "assertion": "documented"
+                }
+              ],
+              "condition_mentions": [
+                {
+                  "start": 49,
+                  "end": 65,
+                  "text": "مرض الكلى المزمن",
+                  "label": "condition",
+                  "context": "التشخيص: مرض الكلى المزمن\n",
+                  "flags": [
+                    "review_required"
+                  ],
+                  "confidence": null,
+                  "status": "unverified_mention",
+                  "condition_id": "ckd",
+                  "educational_anatomy": {
+                    "system": "urinary",
+                    "region": "kidneys"
+                  },
+                  "method": "literal_dictionary",
+                  "assertion": "documented"
+                }
+              ],
+              "observations": [
+                {
+                  "start": 134,
+                  "end": 161,
+                  "text": "Serum creatinine 1.62 mg/dL",
+                  "kind": "creatinine",
+                  "method": "literal_rules",
+                  "status": "unverified_mention"
+                },
+                {
+                  "start": 174,
+                  "end": 194,
+                  "text": "Potassium 4.3 mmol/L",
+                  "kind": "potassium",
+                  "method": "literal_rules",
+                  "status": "unverified_mention"
+                }
+              ],
+              "layout": [
+                [
+                  {
+                    "start": 21,
+                    "end": 24,
+                    "text": "فقط",
+                    "box": [
+                      520.5498046875,
+                      20.920001983642578,
+                      534.0538330078125,
+                      38.7760009765625
+                    ]
+                  },
+                  {
+                    "start": 12,
+                    "end": 20,
+                    "text": "للاختبار",
+                    "box": [
+                      538.3577880859375,
+                      20.920001983642578,
+                      583.5578002929688,
+                      38.7760009765625
+                    ]
+                  },
+                  {
+                    "start": 6,
+                    "end": 11,
+                    "text": "خيالي",
+                    "box": [
+                      588.0217895507812,
+                      20.920001983642578,
+                      616.8217163085938,
+                      38.7760009765625
+                    ]
+                  },
+                  {
+                    "start": 0,
+                    "end": 5,
+                    "text": "تقرير",
+                    "box": [
+                      621.3176879882812,
+                      20.920001983642578,
+                      648.9977416992188,
+                      38.7760009765625
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "start": 33,
+                    "end": 39,
+                    "text": "المرضي",
+                    "box": [
+                      566.4234619140625,
+                      63.92000198364258,
+                      610.1514892578125,
+                      81.7760009765625
+                    ]
+                  },
+                  {
+                    "start": 25,
+                    "end": 32,
+                    "text": "التاريخ",
+                    "box": [
+                      614.6314697265625,
+                      63.92000198364258,
+                      648.99951171875,
+                      81.7760009765625
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "start": 59,
+                    "end": 65,
+                    "text": "المزمن",
+                    "box": [
+                      489.2874755859375,
+                      106.91999816894531,
+                      524.7754516601562,
+                      124.7760009765625
+                    ]
+                  },
+                  {
+                    "start": 53,
+                    "end": 58,
+                    "text": "الكلى",
+                    "box": [
+                      529.2394409179688,
+                      106.91999816894531,
+                      554.887451171875,
+                      124.7760009765625
+                    ]
+                  },
+                  {
+                    "start": 49,
+                    "end": 52,
+                    "text": "مرض",
+                    "box": [
+                      559.3514404296875,
+                      106.91999816894531,
+                      591.0634765625,
+                      124.7760009765625
+                    ]
+                  },
+                  {
+                    "start": 47,
+                    "end": 48,
+                    "text": ":",
+                    "box": [
+                      595.54345703125,
+                      106.91999816894531,
+                      599.9754638671875,
+                      124.7760009765625
+                    ]
+                  },
+                  {
+                    "start": 40,
+                    "end": 47,
+                    "text": "التشخيص",
+                    "box": [
+                      599.991455078125,
+                      106.91999816894531,
+                      648.99951171875,
+                      124.7760009765625
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "start": 81,
+                    "end": 85,
+                    "text": "دوخة",
+                    "box": [
+                      526.1817016601562,
+                      149.9199981689453,
+                      552.9977416992188,
+                      167.7760009765625
+                    ]
+                  },
+                  {
+                    "start": 78,
+                    "end": 80,
+                    "text": "من",
+                    "box": [
+                      557.4777221679688,
+                      149.9199981689453,
+                      572.1976928710938,
+                      167.7760009765625
+                    ]
+                  },
+                  {
+                    "start": 71,
+                    "end": 77,
+                    "text": "المريض",
+                    "box": [
+                      576.6616821289062,
+                      149.9199981689453,
+                      618.9017333984375,
+                      167.7760009765625
+                    ]
+                  },
+                  {
+                    "start": 66,
+                    "end": 70,
+                    "text": "يشكو",
+                    "box": [
+                      623.36572265625,
+                      149.9199981689453,
+                      648.9977416992188,
+                      167.7760009765625
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "start": 113,
+                    "end": 119,
+                    "text": "اليسرى",
+                    "box": [
+                      460.8377685546875,
+                      192.9199981689453,
+                      497.9257507324219,
+                      210.7760009765625
+                    ]
+                  },
+                  {
+                    "start": 108,
+                    "end": 112,
+                    "text": "اليد",
+                    "box": [
+                      502.3897399902344,
+                      192.9199981689453,
+                      518.3257446289062,
+                      210.7760009765625
+                    ]
+                  },
+                  {
+                    "start": 105,
+                    "end": 107,
+                    "text": "في",
+                    "box": [
+                      522.7897338867188,
+                      192.9199981689453,
+                      536.4857177734375,
+                      210.7760009765625
+                    ]
+                  },
+                  {
+                    "start": 101,
+                    "end": 104,
+                    "text": "ألم",
+                    "box": [
+                      540.9656982421875,
+                      192.9199981689453,
+                      552.9977416992188,
+                      210.7760009765625
+                    ]
+                  },
+                  {
+                    "start": 98,
+                    "end": 100,
+                    "text": "من",
+                    "box": [
+                      557.4777221679688,
+                      192.9199981689453,
+                      572.1976928710938,
+                      210.7760009765625
+                    ]
+                  },
+                  {
+                    "start": 91,
+                    "end": 97,
+                    "text": "المريض",
+                    "box": [
+                      576.6616821289062,
+                      192.9199981689453,
+                      618.9017333984375,
+                      210.7760009765625
+                    ]
+                  },
+                  {
+                    "start": 86,
+                    "end": 90,
+                    "text": "يشكو",
+                    "box": [
+                      623.36572265625,
+                      192.9199981689453,
+                      648.9977416992188,
+                      210.7760009765625
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "start": 126,
+                    "end": 133,
+                    "text": "المختبر",
+                    "box": [
+                      583.6377563476562,
+                      235.9199981689453,
+                      620.6937866210938,
+                      253.7760009765625
+                    ]
+                  },
+                  {
+                    "start": 120,
+                    "end": 125,
+                    "text": "نتائج",
+                    "box": [
+                      625.1737670898438,
+                      235.9199981689453,
+                      648.9977416992188,
+                      253.7760009765625
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "start": 134,
+                    "end": 173,
+                    "text": "Serum creatinine 1.62 mg/dL (0.6 - 1.2)",
+                    "box": [
+                      30.0,
+                      280.79998779296875,
+                      309.2319641113281,
+                      302.78399658203125
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "start": 174,
+                    "end": 206,
+                    "text": "Potassium 4.3 mmol/L (3.5 - 5.1)",
+                    "box": [
+                      30.0,
+                      323.79998779296875,
+                      262.0799865722656,
+                      345.78399658203125
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "start": 211,
+                    "end": 219,
+                    "text": "المتابعة",
+                    "box": [
+                      583.9954223632812,
+                      364.91998291015625,
+                      620.7314453125,
+                      382.7760009765625
+                    ]
+                  },
+                  {
+                    "start": 207,
+                    "end": 210,
+                    "text": "خطة",
+                    "box": [
+                      625.1954345703125,
+                      364.91998291015625,
+                      648.9874267578125,
+                      382.7760009765625
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "start": 257,
+                    "end": 264,
+                    "text": "المعالج",
+                    "box": [
+                      411.8677062988281,
+                      407.91998291015625,
+                      446.5237121582031,
+                      425.7760009765625
+                    ]
+                  },
+                  {
+                    "start": 250,
+                    "end": 256,
+                    "text": "الطبيب",
+                    "box": [
+                      450.9877014160156,
+                      407.91998291015625,
+                      486.1717224121094,
+                      425.7760009765625
+                    ]
+                  },
+                  {
+                    "start": 247,
+                    "end": 249,
+                    "text": "مع",
+                    "box": [
+                      490.6357116699219,
+                      407.91998291015625,
+                      504.13970947265625,
+                      425.7760009765625
+                    ]
+                  },
+                  {
+                    "start": 239,
+                    "end": 246,
+                    "text": "المسجلة",
+                    "box": [
+                      508.6037292480469,
+                      407.91998291015625,
+                      547.8517456054688,
+                      425.7760009765625
+                    ]
+                  },
+                  {
+                    "start": 231,
+                    "end": 238,
+                    "text": "المختبر",
+                    "box": [
+                      552.3317260742188,
+                      407.91998291015625,
+                      589.3877563476562,
+                      425.7760009765625
+                    ]
+                  },
+                  {
+                    "start": 225,
+                    "end": 230,
+                    "text": "نتائج",
+                    "box": [
+                      593.8677368164062,
+                      407.91998291015625,
+                      617.6917114257812,
+                      425.7760009765625
+                    ]
+                  },
+                  {
+                    "start": 220,
+                    "end": 224,
+                    "text": "راجع",
+                    "box": [
+                      622.1557006835938,
+                      407.91998291015625,
+                      648.9876708984375,
+                      425.7760009765625
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "start": 265,
+                    "end": 271,
+                    "text": "Page 1",
+                    "box": [
+                      30.0,
+                      452.79998779296875,
+                      80.7040023803711,
+                      474.78399658203125
+                    ]
+                  }
+                ]
+              ],
+              "sections": [
+                {
+                  "start": 0,
+                  "end": 24,
+                  "kind": "header"
+                },
+                {
+                  "start": 25,
+                  "end": 39,
+                  "kind": "heading"
+                },
+                {
+                  "start": 40,
+                  "end": 65,
+                  "kind": "history"
+                },
+                {
+                  "start": 66,
+                  "end": 85,
+                  "kind": "history"
+                },
+                {
+                  "start": 86,
+                  "end": 119,
+                  "kind": "history"
+                },
+                {
+                  "start": 120,
+                  "end": 133,
+                  "kind": "heading"
+                },
+                {
+                  "start": 134,
+                  "end": 173,
+                  "kind": "laboratory"
+                },
+                {
+                  "start": 174,
+                  "end": 206,
+                  "kind": "laboratory"
+                },
+                {
+                  "start": 207,
+                  "end": 219,
+                  "kind": "heading"
+                },
+                {
+                  "start": 220,
+                  "end": 264,
+                  "kind": "follow_up"
+                },
+                {
+                  "start": 265,
+                  "end": 271,
+                  "kind": "header"
+                }
+              ],
+              "laboratory": [
+                {
+                  "start": 134,
+                  "end": 173,
+                  "text": "Serum creatinine 1.62 mg/dL (0.6 - 1.2)",
+                  "kind": "creatinine",
+                  "name": "Serum creatinine",
+                  "value": "1.62",
+                  "qualifier": null,
+                  "unit": "mg/dL",
+                  "reference_interval": [
+                    "0.6",
+                    "1.2"
+                  ],
+                  "reference_unit": null,
+                  "flag": null,
+                  "comparison": "above",
+                  "page": 1,
+                  "cells": [
+                    {
+                      "start": 134,
+                      "end": 173,
+                      "text": "Serum creatinine 1.62 mg/dL (0.6 - 1.2)",
+                      "box": [
+                        30.0,
+                        280.79998779296875,
+                        309.2319641113281,
+                        302.78399658203125
+                      ]
+                    }
+                  ],
+                  "review_required": false,
+                  "issues": []
+                },
+                {
+                  "start": 174,
+                  "end": 206,
+                  "text": "Potassium 4.3 mmol/L (3.5 - 5.1)",
+                  "kind": "potassium",
+                  "name": "Potassium",
+                  "value": "4.3",
+                  "qualifier": null,
+                  "unit": "mmol/L",
+                  "reference_interval": [
+                    "3.5",
+                    "5.1"
+                  ],
+                  "reference_unit": null,
+                  "flag": null,
+                  "comparison": "within",
+                  "page": 1,
+                  "cells": [
+                    {
+                      "start": 174,
+                      "end": 206,
+                      "text": "Potassium 4.3 mmol/L (3.5 - 5.1)",
+                      "box": [
+                        30.0,
+                        323.79998779296875,
+                        262.0799865722656,
+                        345.78399658203125
+                      ]
+                    }
+                  ],
+                  "review_required": false,
+                  "issues": []
+                }
+              ],
+              "clinical_observations": [
+                {
+                  "page": 1,
+                  "symptom": {
+                    "start": 81,
+                    "end": 85,
+                    "text": "دوخة",
+                    "label": "symptom_type",
+                    "context": "يشكو المريض من دوخة\n",
+                    "flags": [
+                      "review_required"
+                    ],
+                    "confidence": null,
+                    "status": "unverified_mention",
+                    "assertion": "documented"
+                  },
+                  "assertion": "documented",
+                  "location": null,
+                  "duration": null,
+                  "severity": null,
+                  "pain_score": null,
+                  "spread": null,
+                  "review_required": false
+                },
+                {
+                  "page": 1,
+                  "symptom": {
+                    "start": 101,
+                    "end": 104,
+                    "text": "ألم",
+                    "label": "symptom_type",
+                    "context": "يشكو المريض من ألم في اليد اليسرى\n",
+                    "flags": [
+                      "review_required"
+                    ],
+                    "confidence": null,
+                    "status": "unverified_mention",
+                    "assertion": "documented"
+                  },
+                  "assertion": "documented",
+                  "location": {
+                    "start": 108,
+                    "end": 119,
+                    "text": "اليد اليسرى",
+                    "label": "location",
+                    "context": "يشكو المريض من ألم في اليد اليسرى\n",
+                    "flags": [
+                      "review_required"
+                    ],
+                    "confidence": null,
+                    "status": "unverified_mention",
+                    "assertion": "documented"
+                  },
+                  "duration": null,
+                  "severity": null,
+                  "pain_score": null,
+                  "spread": null,
+                  "review_required": false
+                }
+              ]
+            }
+          ]
+        },
+        "decisions": [],
+        "pages": [
+          {
+            "page": 1,
+            "text": "تقرير خيالي للاختبار فقط\nالتاريخ المرضي\nالتشخيص: مرض الكلى المزمن.\nيشكو المريض من دوخة.\nيشكو المريض من ألم في اليد اليسرى.\nنتائج المختبر\nSerum creatinine 1.62 mg/dL (0.6 - 1.2)\nPotassium 4.3 mmol/L (3.5 - 5.1)\nخطة المتابعة\nراجع نتائج المختبر المسجلة مع الطبيب المعالج.\nPage 1\n"
+          }
+        ]
+      }
+    ]
+  },
+  "understanding": {
+    "schema_version": "1.0",
+    "revision": 9,
+    "summary": {
+      "en": "Documented condition — Your report documents Chronic kidney disease.\nReported symptoms — Your report notes dizziness.\nReported symptoms — Your report notes pain. Location — left hand.\nSerum creatinine — 1.62 mg/dL. This is above the stated reference interval of 0.6–1.2.\nPotassium — 4.3 mmol/L. This is within the stated reference interval of 3.5–5.1.\nRecorded follow-up — Review the recorded laboratory results with the treating clinician.",
+      "ar": "حالة موثقة — يوثّق تقريرك مرض الكلى المزمن.\nالأعراض المذكورة — ورد في تقريرك دوخة.\nالأعراض المذكورة — ورد في تقريرك ألم. الموقع — اليد اليسرى.\nكرياتينين المصل — 1.62 mg/dL. هذه القيمة أعلى من المجال المرجعي المذكور 0.6–1.2.\nالبوتاسيوم — 4.3 mmol/L. هذه القيمة ضمن المجال المرجعي المذكور 3.5–5.1.\nالمتابعة المذكورة — راجع نتائج المختبر المسجلة مع الطبيب المعالج."
+    },
+    "statements": [
+      {
+        "scene_type": "documented_condition",
+        "title": {
+          "en": "Documented condition",
+          "ar": "حالة موثقة"
+        },
+        "narration_en": "Your report documents Chronic kidney disease.",
+        "narration_ar": "يوثّق تقريرك مرض الكلى المزمن.",
+        "patient_fact_ids": [
+          "f1"
+        ],
+        "medical_evidence_ids": [],
+        "source_references": [
+          {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 49,
+            "end": 65,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          }
+        ],
+        "anatomical_targets": [],
+        "comparison": null
+      },
+      {
+        "scene_type": "organ_function",
+        "title": {
+          "en": "How it normally works",
+          "ar": "كيف يعمل العضو عادةً"
+        },
+        "narration_en": "The kidneys filter the blood, removing waste and extra fluid.",
+        "narration_ar": "تصفّي الكليتان الدم وتزيلان الفضلات والسوائل الزائدة.",
+        "patient_fact_ids": [],
+        "medical_evidence_ids": [
+          "ckd.function"
+        ],
+        "source_references": [],
+        "anatomical_targets": [
+          "kidneys",
+          "nephrons"
+        ],
+        "comparison": null
+      },
+      {
+        "scene_type": "disease_mechanism",
+        "title": {
+          "en": "What can change",
+          "ar": "ما الذي قد يتغيّر"
+        },
+        "narration_en": "Chronic kidney disease is a long-term problem with the kidneys’ ability to filter blood. When kidney filtering is reduced, waste and extra fluid can build up.",
+        "narration_ar": "مرض الكلى المزمن مشكلة طويلة الأمد تؤثر في قدرة الكليتين على تصفية الدم. عندما تقل قدرة الكليتين على التصفية، قد تتراكم الفضلات والسوائل الزائدة.",
+        "patient_fact_ids": [],
+        "medical_evidence_ids": [
+          "ckd.definition",
+          "ckd.mechanism"
+        ],
+        "source_references": [],
+        "anatomical_targets": [
+          "kidneys",
+          "nephrons"
+        ],
+        "comparison": null
+      },
+      {
+        "scene_type": "symptom",
+        "title": {
+          "en": "Reported symptoms",
+          "ar": "الأعراض المذكورة"
+        },
+        "narration_en": "Your report notes dizziness.",
+        "narration_ar": "ورد في تقريرك دوخة.",
+        "patient_fact_ids": [
+          "f2"
+        ],
+        "medical_evidence_ids": [],
+        "source_references": [
+          {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 82,
+            "end": 86,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          }
+        ],
+        "anatomical_targets": [],
+        "comparison": null
+      },
+      {
+        "scene_type": "symptom",
+        "title": {
+          "en": "Reported symptoms",
+          "ar": "الأعراض المذكورة"
+        },
+        "narration_en": "Your report notes pain. Location — left hand.",
+        "narration_ar": "ورد في تقريرك ألم. الموقع — اليد اليسرى.",
+        "patient_fact_ids": [
+          "f3",
+          "f5"
+        ],
+        "medical_evidence_ids": [],
+        "source_references": [
+          {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 103,
+            "end": 106,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          },
+          {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 110,
+            "end": 121,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          }
+        ],
+        "anatomical_targets": [],
+        "comparison": null
+      },
+      {
+        "scene_type": "laboratory",
+        "title": {
+          "en": "Serum creatinine",
+          "ar": "كرياتينين المصل"
+        },
+        "narration_en": "Serum creatinine — 1.62 mg/dL. This is above the stated reference interval of 0.6–1.2.",
+        "narration_ar": "كرياتينين المصل — 1.62 mg/dL. هذه القيمة أعلى من المجال المرجعي المذكور 0.6–1.2.",
+        "patient_fact_ids": [
+          "f6"
+        ],
+        "medical_evidence_ids": [],
+        "source_references": [
+          {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 137,
+            "end": 176,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          }
+        ],
+        "anatomical_targets": [],
+        "comparison": "above"
+      },
+      {
+        "scene_type": "lab_education",
+        "title": {
+          "en": "What this test measures",
+          "ar": "ماذا يقيس هذا الفحص"
+        },
+        "narration_en": "Creatinine is a waste product from normal muscle activity. Its measurement is used when checking kidney function.",
+        "narration_ar": "الكرياتينين ناتج عن النشاط الطبيعي للعضلات، ويُستخدم قياسه عند تقييم وظائف الكلى.",
+        "patient_fact_ids": [],
+        "medical_evidence_ids": [
+          "lab.creatinine"
+        ],
+        "source_references": [],
+        "anatomical_targets": [
+          "kidneys"
+        ],
+        "comparison": null
+      },
+      {
+        "scene_type": "laboratory",
+        "title": {
+          "en": "Potassium",
+          "ar": "البوتاسيوم"
+        },
+        "narration_en": "Potassium — 4.3 mmol/L. This is within the stated reference interval of 3.5–5.1.",
+        "narration_ar": "البوتاسيوم — 4.3 mmol/L. هذه القيمة ضمن المجال المرجعي المذكور 3.5–5.1.",
+        "patient_fact_ids": [
+          "f7"
+        ],
+        "medical_evidence_ids": [],
+        "source_references": [
+          {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 177,
+            "end": 209,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          }
+        ],
+        "anatomical_targets": [],
+        "comparison": "within"
+      },
+      {
+        "scene_type": "lab_education",
+        "title": {
+          "en": "What this test measures",
+          "ar": "ماذا يقيس هذا الفحص"
+        },
+        "narration_en": "This test measures the amount of potassium in the blood.",
+        "narration_ar": "يقيس هذا الفحص كمية البوتاسيوم في الدم.",
+        "patient_fact_ids": [],
+        "medical_evidence_ids": [
+          "lab.potassium"
+        ],
+        "source_references": [],
+        "anatomical_targets": [
+          "bloodstream"
+        ],
+        "comparison": null
+      },
+      {
+        "scene_type": "follow_up",
+        "title": {
+          "en": "Recorded follow-up",
+          "ar": "المتابعة المذكورة"
+        },
+        "narration_en": "Review the recorded laboratory results with the treating clinician.",
+        "narration_ar": "راجع نتائج المختبر المسجلة مع الطبيب المعالج.",
+        "patient_fact_ids": [
+          "f8"
+        ],
+        "medical_evidence_ids": [],
+        "source_references": [
+          {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 223,
+            "end": 268,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          }
+        ],
+        "anatomical_targets": [],
+        "comparison": null
+      }
+    ],
+    "evidence": [
+      {
+        "id": "ckd.function",
+        "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work",
+        "publisher": "NIDDK",
+        "locator": "L171",
+        "excerpt": "Your kidneys remove wastes and extra fluid from your body.",
+        "en": "The kidneys filter the blood, removing waste and extra fluid.",
+        "ar": "تصفّي الكليتان الدم وتزيلان الفضلات والسوائل الزائدة."
+      },
+      {
+        "id": "ckd.definition",
+        "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/what-is-chronic-kidney-disease",
+        "publisher": "NIDDK",
+        "locator": "L130",
+        "excerpt": "prevents them from filtering blood the way they should",
+        "en": "Chronic kidney disease is a long-term problem with the kidneys’ ability to filter blood.",
+        "ar": "مرض الكلى المزمن مشكلة طويلة الأمد تؤثر في قدرة الكليتين على تصفية الدم."
+      },
+      {
+        "id": "ckd.mechanism",
+        "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/what-is-chronic-kidney-disease",
+        "publisher": "NIDDK",
+        "locator": "L130",
+        "excerpt": "waste and extra fluid can build up in your body",
+        "en": "When kidney filtering is reduced, waste and extra fluid can build up.",
+        "ar": "عندما تقل قدرة الكليتين على التصفية، قد تتراكم الفضلات والسوائل الزائدة."
+      },
+      {
+        "id": "lab.creatinine",
+        "url": "https://medlineplus.gov/lab-tests/creatinine-test/",
+        "publisher": "MedlinePlus",
+        "locator": "L46",
+        "excerpt": "Creatinine is a normal waste product in your body.",
+        "en": "Creatinine is a waste product from normal muscle activity. Its measurement is used when checking kidney function.",
+        "ar": "الكرياتينين ناتج عن النشاط الطبيعي للعضلات، ويُستخدم قياسه عند تقييم وظائف الكلى."
+      },
+      {
+        "id": "lab.potassium",
+        "url": "https://medlineplus.gov/lab-tests/potassium-blood-test/",
+        "publisher": "MedlinePlus",
+        "locator": "L51",
+        "excerpt": "A potassium blood test measures the amount of potassium in your blood.",
+        "en": "This test measures the amount of potassium in the blood.",
+        "ar": "يقيس هذا الفحص كمية البوتاسيوم في الدم."
+      }
+    ],
+    "limitations": [],
+    "review_status": "requires_review"
+  },
+  "source_transcribed": true
+}

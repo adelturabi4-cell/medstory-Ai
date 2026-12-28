@@ -1,0 +1,290 @@
+{
+  "$defs": {
+    "Measurement": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Value"
+        },
+        "unit": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Unit"
+        },
+        "reference_interval": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Reference Interval"
+        },
+        "reference_unit": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Reference Unit"
+        },
+        "qualifier": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Qualifier"
+        },
+        "flag": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Flag"
+        }
+      },
+      "required": [
+        "name",
+        "value",
+        "unit",
+        "reference_interval",
+        "reference_unit",
+        "qualifier",
+        "flag"
+      ],
+      "title": "Measurement",
+      "type": "object"
+    },
+    "SourceRef": {
+      "additionalProperties": false,
+      "properties": {
+        "source_id": {
+          "pattern": "^[a-zA-Z0-9_.-]{1,96}$",
+          "title": "Source Id",
+          "type": "string"
+        },
+        "page": {
+          "title": "Page",
+          "type": "integer"
+        },
+        "start": {
+          "title": "Start",
+          "type": "integer"
+        },
+        "end": {
+          "title": "End",
+          "type": "integer"
+        },
+        "method": {
+          "enum": [
+            "pdf_text",
+            "ocr",
+            "transcription"
+          ],
+          "title": "Method",
+          "type": "string"
+        },
+        "document_sha256": {
+          "title": "Document Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "source_id",
+        "page",
+        "start",
+        "end",
+        "method",
+        "document_sha256"
+      ],
+      "title": "SourceRef",
+      "type": "object"
+    },
+    "VerifiedFact": {
+      "additionalProperties": false,
+      "properties": {
+        "fact_id": {
+          "title": "Fact Id",
+          "type": "string"
+        },
+        "state": {
+          "enum": [
+            "verified",
+            "corrected"
+          ],
+          "title": "State",
+          "type": "string"
+        },
+        "label": {
+          "anyOf": [
+            {
+              "enum": [
+                "body_region",
+                "symptom_type",
+                "location",
+                "pain_severity",
+                "duration",
+                "spread",
+                "condition"
+              ],
+              "type": "string"
+            },
+            {
+              "enum": [
+                "laboratory",
+                "event_date",
+                "follow_up"
+              ],
+              "type": "string"
+            }
+          ],
+          "title": "Label"
+        },
+        "text": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Text"
+        },
+        "assertion": {
+          "anyOf": [
+            {
+              "enum": [
+                "documented",
+                "negated",
+                "uncertain",
+                "historical",
+                "family_history",
+                "unknown"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Assertion"
+        },
+        "condition_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Condition Id"
+        },
+        "measurement": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Measurement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "symptom_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Symptom Id"
+        },
+        "source": {
+          "$ref": "#/$defs/SourceRef"
+        }
+      },
+      "required": [
+        "fact_id",
+        "state",
+        "label",
+        "text",
+        "assertion",
+        "condition_id",
+        "measurement",
+        "symptom_id",
+        "source"
+      ],
+      "title": "VerifiedFact",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "review_id": {
+      "title": "Review Id",
+      "type": "string"
+    },
+    "revision": {
+      "title": "Revision",
+      "type": "integer"
+    },
+    "facts": {
+      "items": {
+        "$ref": "#/$defs/VerifiedFact"
+      },
+      "title": "Facts",
+      "type": "array"
+    }
+  },
+  "required": [
+    "review_id",
+    "revision",
+    "facts"
+  ],
+  "title": "VerifiedFacts",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

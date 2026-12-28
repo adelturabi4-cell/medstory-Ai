@@ -1,0 +1,196 @@
+{
+  "version": "1.0",
+  "retrieved_on": "2026-12-27",
+  "status": "editorial_draft_requires_clinical_review",
+  "entries": [
+    {
+      "id": "t2d.definition",
+      "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-2-diabetes",
+      "publisher": "NIDDK",
+      "excerpt": "your body doesn’t make enough insulin or doesn’t use insulin well",
+      "locator": "L136",
+      "en": "Type 2 diabetes involves problems using insulin or making enough of it.",
+      "ar": "في السكري من النوع الثاني، لا يستخدم الجسم الإنسولين بكفاءة أو لا ينتج ما يكفي منه."
+    },
+    {
+      "id": "t2d.function",
+      "url": "https://www.cdc.gov/diabetes/about/about-type-2-diabetes.html",
+      "publisher": "CDC",
+      "excerpt": "Insulin is a hormone made by your pancreas.",
+      "locator": "L58",
+      "en": "The pancreas makes insulin. Insulin helps sugar move from the blood into cells for energy.",
+      "ar": "ينتج البنكرياس الإنسولين، وهو هرمون يساعد السكر على الانتقال من الدم إلى الخلايا لتوفير الطاقة."
+    },
+    {
+      "id": "t2d.mechanism",
+      "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-2-diabetes",
+      "publisher": "NIDDK",
+      "excerpt": "Too much glucose then stays in your blood",
+      "locator": "L136",
+      "en": "When insulin works less effectively, more sugar can remain in the blood.",
+      "ar": "عندما تقل فعالية الإنسولين، قد يبقى المزيد من السكر في الدم."
+    },
+    {
+      "id": "ckd.definition",
+      "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/what-is-chronic-kidney-disease",
+      "publisher": "NIDDK",
+      "excerpt": "prevents them from filtering blood the way they should",
+      "locator": "L130",
+      "en": "Chronic kidney disease is a long-term problem with the kidneys’ ability to filter blood.",
+      "ar": "مرض الكلى المزمن مشكلة طويلة الأمد تؤثر في قدرة الكليتين على تصفية الدم."
+    },
+    {
+      "id": "ckd.function",
+      "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work",
+      "publisher": "NIDDK",
+      "excerpt": "Your kidneys remove wastes and extra fluid from your body.",
+      "locator": "L171",
+      "en": "The kidneys filter the blood, removing waste and extra fluid.",
+      "ar": "تصفّي الكليتان الدم وتزيلان الفضلات والسوائل الزائدة."
+    },
+    {
+      "id": "ckd.mechanism",
+      "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/what-is-chronic-kidney-disease",
+      "publisher": "NIDDK",
+      "excerpt": "waste and extra fluid can build up in your body",
+      "locator": "L130",
+      "en": "When kidney filtering is reduced, waste and extra fluid can build up.",
+      "ar": "عندما تقل قدرة الكليتين على التصفية، قد تتراكم الفضلات والسوائل الزائدة."
+    },
+    {
+      "id": "ischemic_stroke.definition",
+      "url": "https://www.nhlbi.nih.gov/health/stroke",
+      "publisher": "NHLBI",
+      "excerpt": "blood flow to the brain is blocked",
+      "locator": "L99",
+      "en": "An ischemic stroke happens when a blockage interrupts blood flow to part of the brain.",
+      "ar": "تحدث السكتة الدماغية الإقفارية عندما يعيق انسداد تدفق الدم إلى جزء من الدماغ."
+    },
+    {
+      "id": "ischemic_stroke.function",
+      "url": "https://www.nhlbi.nih.gov/health/heart",
+      "publisher": "NHLBI",
+      "excerpt": "Your blood carries the oxygen and nutrients that your organs need to work properly.",
+      "locator": "L94",
+      "en": "Blood brings oxygen and nutrients that brain cells need to work.",
+      "ar": "ينقل الدم الأكسجين والمواد الغذائية التي تحتاج إليها خلايا الدماغ لتعمل."
+    },
+    {
+      "id": "ischemic_stroke.mechanism",
+      "url": "https://www.cdc.gov/stroke/about/index.html",
+      "publisher": "CDC",
+      "excerpt": "blood clots or other particles block the blood vessels to the brain",
+      "locator": "L57",
+      "en": "A clot can block a vessel and reduce the oxygen supply to brain cells.",
+      "ar": "قد تسد جلطة وعاءً دمويًا وتقلل وصول الأكسجين إلى خلايا الدماغ."
+    },
+    {
+      "id": "myocardial_infarction.definition",
+      "url": "https://www.cdc.gov/heart-disease/about/heart-attack.html",
+      "publisher": "CDC",
+      "excerpt": "a part of the heart muscle doesn't get enough blood",
+      "locator": "L35",
+      "en": "A myocardial infarction is also called a heart attack. Part of the heart muscle receives too little blood.",
+      "ar": "يُسمّى احتشاء عضلة القلب أيضًا نوبة قلبية. ويحدث عندما لا يصل ما يكفي من الدم إلى جزء من عضلة القلب."
+    },
+    {
+      "id": "myocardial_infarction.function",
+      "url": "https://www.nhlbi.nih.gov/health/heart",
+      "publisher": "NHLBI",
+      "excerpt": "pumps blood through your body",
+      "locator": "L93",
+      "en": "The heart pumps blood around the body. Its muscle also needs a supply of oxygen.",
+      "ar": "يضخ القلب الدم إلى أنحاء الجسم، وتحتاج عضلته أيضًا إلى الأكسجين."
+    },
+    {
+      "id": "myocardial_infarction.mechanism",
+      "url": "https://www.cdc.gov/heart-disease/about/heart-attack.html",
+      "publisher": "CDC",
+      "excerpt": "a coronary artery that can stop blood flow to the heart muscle",
+      "locator": "L39",
+      "en": "An interruption in blood flow through a coronary artery can reduce the oxygen reaching the heart muscle.",
+      "ar": "قد يؤدي انقطاع تدفق الدم عبر شريان تاجي إلى تقليل الأكسجين الواصل إلى عضلة القلب."
+    },
+    {
+      "id": "lab.hba1c",
+      "url": "https://medlineplus.gov/lab-tests/hemoglobin-a1c-hba1c-test/",
+      "publisher": "MedlinePlus",
+      "excerpt": "over the past two to three months",
+      "locator": "L46",
+      "en": "HbA1c reflects average blood sugar over roughly the past two to three months.",
+      "ar": "يعكس HbA1c متوسط سكر الدم خلال الشهرين إلى الثلاثة أشهر الماضية تقريبًا."
+    },
+    {
+      "id": "lab.glucose",
+      "url": "https://medlineplus.gov/lab-tests/blood-glucose-test/",
+      "publisher": "MedlinePlus",
+      "excerpt": "test measures the glucose levels in your blood",
+      "locator": "L46",
+      "en": "This test measures the amount of sugar in the blood at the time of sampling.",
+      "ar": "يقيس هذا الفحص كمية السكر في الدم وقت أخذ العينة."
+    },
+    {
+      "id": "lab.creatinine",
+      "url": "https://medlineplus.gov/lab-tests/creatinine-test/",
+      "publisher": "MedlinePlus",
+      "excerpt": "Creatinine is a normal waste product in your body.",
+      "locator": "L46",
+      "en": "Creatinine is a waste product from normal muscle activity. Its measurement is used when checking kidney function.",
+      "ar": "الكرياتينين ناتج عن النشاط الطبيعي للعضلات، ويُستخدم قياسه عند تقييم وظائف الكلى."
+    },
+    {
+      "id": "lab.egfr",
+      "url": "https://medlineplus.gov/lab-tests/estimated-glomerular-filtration-rate-egfr-and-gfr-tests/",
+      "publisher": "MedlinePlus",
+      "excerpt": "tests check how well your kidneys are working",
+      "locator": "L46",
+      "en": "eGFR estimates how quickly the kidneys filter blood.",
+      "ar": "يقدّر معدل الترشيح الكبيبي سرعة تصفية الكليتين للدم."
+    },
+    {
+      "id": "lab.potassium",
+      "url": "https://medlineplus.gov/lab-tests/potassium-blood-test/",
+      "publisher": "MedlinePlus",
+      "excerpt": "A potassium blood test measures the amount of potassium in your blood.",
+      "locator": "L51",
+      "en": "This test measures the amount of potassium in the blood.",
+      "ar": "يقيس هذا الفحص كمية البوتاسيوم في الدم."
+    },
+    {
+      "id": "lab.troponin",
+      "url": "https://medlineplus.gov/lab-tests/troponin-test/",
+      "publisher": "MedlinePlus",
+      "excerpt": "Troponin is a protein that's mostly found in the cells of your heart muscle.",
+      "locator": "L46",
+      "en": "Troponin is a protein found mainly in heart muscle cells. The test measures its level in blood.",
+      "ar": "التروبونين بروتين يوجد أساسًا في خلايا عضلة القلب، ويقيس الفحص مستواه في الدم."
+    },
+    {
+      "id": "lab.sodium",
+      "url": "https://medlineplus.gov/lab-tests/sodium-blood-test/",
+      "publisher": "MedlinePlus",
+      "excerpt": "A sodium blood test measures the amount of",
+      "locator": "L46",
+      "en": "A sodium test measures the amount of sodium in the blood.",
+      "ar": "يقيس هذا الفحص كمية الصوديوم في الدم."
+    },
+    {
+      "id": "lab.hemoglobin",
+      "url": "https://medlineplus.gov/lab-tests/hemoglobin-test/",
+      "publisher": "MedlinePlus",
+      "excerpt": "Hemoglobin is an iron-rich protein in your red blood cells.",
+      "locator": "L46",
+      "en": "Hemoglobin is a protein in red blood cells that carries oxygen. This test measures how much is in the blood.",
+      "ar": "الهيموغلوبين بروتين ينقل الأكسجين في خلايا الدم الحمراء. يقيس الفحص كميته في الدم."
+    },
+    {
+      "id": "lab.urine_creatinine",
+      "url": "https://medlineplus.gov/lab-tests/creatinine-test/",
+      "publisher": "MedlinePlus",
+      "excerpt": "creatinine levels in a sample of your blood and/or urine",
+      "locator": "L46",
+      "en": "This test measures creatinine in a urine sample.",
+      "ar": "يقيس هذا الفحص كمية الكرياتينين في عينة البول."
+    }
+  ]
+}

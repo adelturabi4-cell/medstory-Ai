@@ -1,0 +1,601 @@
+{
+  "verified_facts": {
+    "schema_version": "1.0",
+    "review_id": "a18ffffcb3cdefa8217d7cc9935d1e9530e89002777589cf",
+    "revision": 9,
+    "facts": [
+      {
+        "fact_id": "f1",
+        "state": "verified",
+        "label": "condition",
+        "text": "Type 2 diabetes mellitus",
+        "assertion": "documented",
+        "condition_id": "t2d",
+        "measurement": null,
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R1",
+          "page": 1,
+          "start": 62,
+          "end": 86,
+          "method": "pdf_text",
+          "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+        }
+      },
+      {
+        "fact_id": "f2",
+        "state": "verified",
+        "label": "symptom_type",
+        "text": "fatigue",
+        "assertion": "documented",
+        "condition_id": null,
+        "measurement": null,
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R1",
+          "page": 1,
+          "start": 104,
+          "end": 111,
+          "method": "pdf_text",
+          "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+        }
+      },
+      {
+        "fact_id": "f3",
+        "state": "verified",
+        "label": "symptom_type",
+        "text": "pain",
+        "assertion": "documented",
+        "condition_id": null,
+        "measurement": null,
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R1",
+          "page": 1,
+          "start": 129,
+          "end": 133,
+          "method": "pdf_text",
+          "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+        }
+      },
+      {
+        "fact_id": "f4",
+        "state": "verified",
+        "label": "location",
+        "text": "right foot",
+        "assertion": "documented",
+        "condition_id": null,
+        "measurement": null,
+        "symptom_id": "f3",
+        "source": {
+          "source_id": "MS-SPEECH-973-R1",
+          "page": 1,
+          "start": 141,
+          "end": 151,
+          "method": "pdf_text",
+          "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+        }
+      },
+      {
+        "fact_id": "f5",
+        "state": "verified",
+        "label": "body_region",
+        "text": "foot",
+        "assertion": "documented",
+        "condition_id": null,
+        "measurement": null,
+        "symptom_id": "f3",
+        "source": {
+          "source_id": "MS-SPEECH-973-R1",
+          "page": 1,
+          "start": 147,
+          "end": 151,
+          "method": "pdf_text",
+          "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+        }
+      },
+      {
+        "fact_id": "f6",
+        "state": "verified",
+        "label": "laboratory",
+        "text": null,
+        "assertion": null,
+        "condition_id": null,
+        "measurement": {
+          "name": "HbA1c",
+          "value": "7.6",
+          "unit": "%",
+          "reference_interval": [
+            "4.0",
+            "5.6"
+          ],
+          "reference_unit": null,
+          "qualifier": null,
+          "flag": null
+        },
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R1",
+          "page": 1,
+          "start": 172,
+          "end": 195,
+          "method": "pdf_text",
+          "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+        }
+      },
+      {
+        "fact_id": "f7",
+        "state": "verified",
+        "label": "laboratory",
+        "text": null,
+        "assertion": null,
+        "condition_id": null,
+        "measurement": {
+          "name": "Fasting glucose",
+          "value": "156",
+          "unit": "mg/dL",
+          "reference_interval": [
+            "70",
+            "99"
+          ],
+          "reference_unit": null,
+          "qualifier": null,
+          "flag": null
+        },
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R1",
+          "page": 1,
+          "start": 196,
+          "end": 231,
+          "method": "pdf_text",
+          "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+        }
+      },
+      {
+        "fact_id": "f8",
+        "state": "verified",
+        "label": "follow_up",
+        "text": "Review the recorded laboratory results with the treating clinician.",
+        "assertion": null,
+        "condition_id": null,
+        "measurement": null,
+        "symptom_id": null,
+        "source": {
+          "source_id": "MS-SPEECH-973-R1",
+          "page": 1,
+          "start": 251,
+          "end": 318,
+          "method": "pdf_text",
+          "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+        }
+      }
+    ]
+  },
+  "video_plan": {
+    "schema_version": "1.0",
+    "revision": 9,
+    "strategy": "template",
+    "fallback_reason": null,
+    "scenes": [
+      {
+        "scene_type": "documented_condition",
+        "title": {
+          "en": "Documented conditions",
+          "ar": "الحالات الموثقة"
+        },
+        "narration_en": "Let’s walk through what your report says. Your report lists type 2 diabetes.",
+        "narration_ar": "لنراجع معًا ما ورد في تقريرك. يذكر تقريرك داء السكري من النوع الثاني.",
+        "patient_fact_ids": [
+          "f1"
+        ],
+        "medical_evidence_ids": [],
+        "source_references": [
+          {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 62,
+            "end": 86,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          }
+        ],
+        "anatomical_targets": [],
+        "comparison": null,
+        "scene_id": "scene-01",
+        "duration_seconds": 8,
+        "camera_instructions": "static_card",
+        "animation_instructions": "show_text",
+        "on_screen_text": {
+          "en": "type 2 diabetes",
+          "ar": "داء السكري من النوع الثاني"
+        },
+        "review_status": "requires_review"
+      },
+      {
+        "scene_type": "organ_function",
+        "title": {
+          "en": "How it normally works",
+          "ar": "كيف يعمل العضو عادةً"
+        },
+        "narration_en": "How does this organ work? The pancreas makes insulin. Insulin helps sugar move from the blood into cells for energy.",
+        "narration_ar": "كيف يعمل هذا العضو عادةً؟ ينتج البنكرياس الإنسولين، وهو هرمون يساعد السكر على الانتقال من الدم إلى الخلايا لتوفير الطاقة.",
+        "patient_fact_ids": [],
+        "medical_evidence_ids": [
+          "t2d.function"
+        ],
+        "source_references": [],
+        "anatomical_targets": [
+          "pancreas",
+          "bloodstream",
+          "cells"
+        ],
+        "comparison": null,
+        "scene_id": "scene-02",
+        "duration_seconds": 9,
+        "camera_instructions": "focus_semantic_targets",
+        "animation_instructions": "illustrate_normal_function",
+        "on_screen_text": {
+          "en": "How it normally works",
+          "ar": "كيف يعمل العضو عادةً"
+        },
+        "review_status": "requires_review"
+      },
+      {
+        "scene_type": "disease_mechanism",
+        "title": {
+          "en": "What can change",
+          "ar": "ما الذي قد يتغيّر"
+        },
+        "narration_en": "What can change? Type 2 diabetes involves problems using insulin or making enough of it. When insulin works less effectively, more sugar can remain in the blood.",
+        "narration_ar": "ما الذي قد يتغيّر بشكل عام؟ في السكري من النوع الثاني، لا يستخدم الجسم الإنسولين بكفاءة أو لا ينتج ما يكفي منه. عندما تقل فعالية الإنسولين، قد يبقى المزيد من السكر في الدم.",
+        "patient_fact_ids": [],
+        "medical_evidence_ids": [
+          "t2d.definition",
+          "t2d.mechanism"
+        ],
+        "source_references": [],
+        "anatomical_targets": [
+          "pancreas",
+          "bloodstream",
+          "cells"
+        ],
+        "comparison": null,
+        "scene_id": "scene-03",
+        "duration_seconds": 14,
+        "camera_instructions": "focus_semantic_targets",
+        "animation_instructions": "illustrate_general_mechanism",
+        "on_screen_text": {
+          "en": "What can change",
+          "ar": "ما الذي قد يتغيّر"
+        },
+        "review_status": "requires_review"
+      },
+      {
+        "scene_type": "symptom",
+        "title": {
+          "en": "Reported symptoms",
+          "ar": "الأعراض المذكورة"
+        },
+        "narration_en": "Your report notes fatigue. It also notes pain in the right foot.",
+        "narration_ar": "ورد في التقرير تعب وألم في القدم اليمنى.",
+        "patient_fact_ids": [
+          "f2",
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "medical_evidence_ids": [],
+        "source_references": [
+          {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 104,
+            "end": 111,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          },
+          {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 129,
+            "end": 133,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          },
+          {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 141,
+            "end": 151,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          },
+          {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 147,
+            "end": 151,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          }
+        ],
+        "anatomical_targets": [],
+        "comparison": null,
+        "scene_id": "scene-04",
+        "duration_seconds": 6,
+        "camera_instructions": "static_card",
+        "animation_instructions": "show_text",
+        "on_screen_text": {
+          "en": "Reported symptoms",
+          "ar": "الأعراض المذكورة"
+        },
+        "review_status": "requires_review"
+      },
+      {
+        "scene_type": "laboratory",
+        "title": {
+          "en": "HbA1c",
+          "ar": "السكر التراكمي"
+        },
+        "narration_en": "Now, your lab results. H B A one C reflects average blood sugar over roughly the past two to three months. Your H B A one C was 7.6 percent. That’s above the stated range of 4.0 to 5.6.",
+        "narration_ar": "لننتقل إلى نتائج الفحوص. يعكس السكر التراكمي متوسط سكر الدم خلال الشهرين أو الأشهر الثلاثة الماضية تقريبًا. بلغت نتيجة فحص السكر التراكمي 7.6 بالمئة. وهي أعلى من المجال المرجعي من 4.0 إلى 5.6.",
+        "patient_fact_ids": [
+          "f6"
+        ],
+        "medical_evidence_ids": [
+          "lab.hba1c"
+        ],
+        "source_references": [
+          {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 172,
+            "end": 195,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          }
+        ],
+        "anatomical_targets": [
+          "bloodstream"
+        ],
+        "comparison": "above",
+        "scene_id": "scene-05",
+        "duration_seconds": 17,
+        "camera_instructions": "focus_semantic_targets",
+        "animation_instructions": "highlight_targets",
+        "on_screen_text": {
+          "en": "HbA1c · 7.6 % · 4.0–5.6",
+          "ar": "السكر التراكمي · 7.6 % · 4.0–5.6"
+        },
+        "review_status": "requires_review"
+      },
+      {
+        "scene_type": "laboratory",
+        "title": {
+          "en": "Fasting glucose",
+          "ar": "سكر الدم الصائم"
+        },
+        "narration_en": "This test measures blood sugar at the time of sampling. Your fasting glucose was 156 milligrams per deciliter. That’s above the stated range of 70 to 99.",
+        "narration_ar": "يقيس هذا الفحص كمية السكر في الدم وقت أخذ العينة. بلغت نتيجة فحص سكر الدم الصائم 156 مليغرام لكل ديسيلتر. وهي أعلى من المجال المرجعي من 70 إلى 99.",
+        "patient_fact_ids": [
+          "f7"
+        ],
+        "medical_evidence_ids": [
+          "lab.glucose"
+        ],
+        "source_references": [
+          {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 196,
+            "end": 231,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          }
+        ],
+        "anatomical_targets": [
+          "bloodstream"
+        ],
+        "comparison": "above",
+        "scene_id": "scene-06",
+        "duration_seconds": 13,
+        "camera_instructions": "focus_semantic_targets",
+        "animation_instructions": "highlight_targets",
+        "on_screen_text": {
+          "en": "Fasting glucose · 156 mg/dL · 70–99",
+          "ar": "سكر الدم الصائم · 156 mg/dL · 70–99"
+        },
+        "review_status": "requires_review"
+      },
+      {
+        "scene_type": "follow_up",
+        "title": {
+          "en": "Follow-up and recap",
+          "ar": "المتابعة والخلاصة"
+        },
+        "narration_en": "To recap, your report lists type 2 diabetes. For follow-up, it asks you to review the recorded laboratory results with the treating clinician.",
+        "narration_ar": "باختصار، يذكر تقريرك داء السكري من النوع الثاني. وفي قسم المتابعة، وردت هذه التوصية. راجع نتائج المختبر المسجلة مع الطبيب المعالج.",
+        "patient_fact_ids": [
+          "f8",
+          "f1"
+        ],
+        "medical_evidence_ids": [],
+        "source_references": [
+          {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 251,
+            "end": 318,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          },
+          {
+            "source_id": "MS-SPEECH-973-R1",
+            "page": 1,
+            "start": 62,
+            "end": 86,
+            "method": "pdf_text",
+            "document_sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702"
+          }
+        ],
+        "anatomical_targets": [],
+        "comparison": null,
+        "scene_id": "scene-07",
+        "duration_seconds": 10,
+        "camera_instructions": "static_card",
+        "animation_instructions": "show_text",
+        "on_screen_text": {
+          "en": "Recorded follow-up",
+          "ar": "المتابعة المذكورة"
+        },
+        "review_status": "requires_review"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "t2d.function",
+        "url": "https://www.cdc.gov/diabetes/about/about-type-2-diabetes.html",
+        "publisher": "CDC",
+        "locator": "L58",
+        "excerpt": "Insulin is a hormone made by your pancreas.",
+        "en": "The pancreas makes insulin. Insulin helps sugar move from the blood into cells for energy.",
+        "ar": "ينتج البنكرياس الإنسولين، وهو هرمون يساعد السكر على الانتقال من الدم إلى الخلايا لتوفير الطاقة."
+      },
+      {
+        "id": "t2d.definition",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-2-diabetes",
+        "publisher": "NIDDK",
+        "locator": "L136",
+        "excerpt": "your body doesn’t make enough insulin or doesn’t use insulin well",
+        "en": "Type 2 diabetes involves problems using insulin or making enough of it.",
+        "ar": "في السكري من النوع الثاني، لا يستخدم الجسم الإنسولين بكفاءة أو لا ينتج ما يكفي منه."
+      },
+      {
+        "id": "t2d.mechanism",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-2-diabetes",
+        "publisher": "NIDDK",
+        "locator": "L136",
+        "excerpt": "Too much glucose then stays in your blood",
+        "en": "When insulin works less effectively, more sugar can remain in the blood.",
+        "ar": "عندما تقل فعالية الإنسولين، قد يبقى المزيد من السكر في الدم."
+      },
+      {
+        "id": "lab.hba1c",
+        "url": "https://medlineplus.gov/lab-tests/hemoglobin-a1c-hba1c-test/",
+        "publisher": "MedlinePlus",
+        "locator": "L46",
+        "excerpt": "over the past two to three months",
+        "en": "HbA1c reflects average blood sugar over roughly the past two to three months.",
+        "ar": "يعكس HbA1c متوسط سكر الدم خلال الشهرين إلى الثلاثة أشهر الماضية تقريبًا."
+      },
+      {
+        "id": "lab.glucose",
+        "url": "https://medlineplus.gov/lab-tests/blood-glucose-test/",
+        "publisher": "MedlinePlus",
+        "locator": "L46",
+        "excerpt": "test measures the glucose levels in your blood",
+        "en": "This test measures the amount of sugar in the blood at the time of sampling.",
+        "ar": "يقيس هذا الفحص كمية السكر في الدم وقت أخذ العينة."
+      }
+    ],
+    "review_status": "requires_review"
+  },
+  "source": {
+    "fictional": true,
+    "simulated_review": true,
+    "clinical_validation": false,
+    "source_id": "MS-SPEECH-973-R1",
+    "sha256": "31e98b3e65a94889811f4742211e8bc836130e7279b498797e6854e8c27d5702",
+    "source_review": {
+      "revision": 0,
+      "complete": true,
+      "source_checked": true,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Fictional report for testing only\nClinical history\nDiagnosis: Type 2 diabetes mellitus.\nPatient reports fatigue.\nPatient reports pain in the right foot.\nLaboratory results\nHbA1c 7.6 % (4.0 - 5.6)\nFasting glucose 156 mg/dL (70 - 99)\nRecorded follow-up\nReview the recorded laboratory results with the treating clinician.\nPage 1\n"
+        }
+      ]
+    },
+    "pages": [
+      {
+        "page": 1,
+        "text": "Fictional report for testing only\nClinical history\nDiagnosis: Type 2 diabetes mellitus.\nPatient reports fatigue.\nPatient reports pain in the right foot.\nLaboratory results\nHbA1c 7.6 % (4.0 - 5.6)\nFasting glucose 156 mg/dL (70 - 99)\nRecorded follow-up\nReview the recorded laboratory results with the treating clinician.\nPage 1\n"
+      }
+    ],
+    "decisions": [
+      {
+        "revision": 1,
+        "fact_id": "f1",
+        "action": "verified",
+        "source_checked": true
+      },
+      {
+        "revision": 2,
+        "fact_id": "f2",
+        "action": "verified",
+        "source_checked": true
+      },
+      {
+        "revision": 3,
+        "fact_id": "f3",
+        "action": "verified",
+        "source_checked": true
+      },
+      {
+        "revision": 4,
+        "fact_id": "f6",
+        "action": "verified",
+        "source_checked": true,
+        "checked_fields": [
+          "flag",
+          "name",
+          "qualifier",
+          "reference_interval",
+          "reference_unit",
+          "unit",
+          "value"
+        ],
+        "decimal_checked": true
+      },
+      {
+        "revision": 5,
+        "fact_id": "f7",
+        "action": "verified",
+        "source_checked": true,
+        "checked_fields": [
+          "flag",
+          "name",
+          "qualifier",
+          "reference_interval",
+          "reference_unit",
+          "unit",
+          "value"
+        ],
+        "decimal_checked": true
+      },
+      {
+        "revision": 6,
+        "fact_id": "f8",
+        "action": "verified",
+        "source_checked": true
+      },
+      {
+        "revision": 7,
+        "fact_id": "f4",
+        "action": "verified",
+        "source_checked": true
+      },
+      {
+        "revision": 8,
+        "fact_id": "f5",
+        "action": "verified",
+        "source_checked": true
+      }
+    ]
+  },
+  "languages": [
+    "en"
+  ]
+}

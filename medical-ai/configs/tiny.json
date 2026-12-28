@@ -1,0 +1,15 @@
+{
+  "dataset": "data/synthetic.json",
+  "output": "runs/tiny",
+  "synthetic": true,
+  "model_name": "tiny-random",
+  "train_layers": 1,
+  "epochs": 1,
+  "validation_fraction": 0.2,
+  "test_fraction": 0.2,
+  "batch_size": 3,
+  "max_length": 64,
+  "context": 8,
+  "accumulation": 2,
+  "device": "cpu"
+}

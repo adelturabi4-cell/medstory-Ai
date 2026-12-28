@@ -1,0 +1,42 @@
+{
+  "ischemic_stroke": {
+    "name": {"en": "Ischemic stroke", "ar": "السكتة الدماغية الإقفارية"},
+    "aliases": ["ischaemic stroke", "cerebral infarction", "cerebral infarct", "سكتة دماغية إقفارية", "السكتة الدماغية الاقفارية", "احتشاء دماغي", "الاحتشاء الدماغي", "احتشاء الدماغ", "سكتة دماغية إقفارية حادة", "السكتة الدماغية الإسكيمية"],
+    "anatomy": {"system": "cerebrovascular", "region": "brain"},
+    "definition": {
+      "en": "This term describes a blockage that cuts off blood flow to part of the brain.",
+      "ar": "يصف هذا المصطلح انسدادًا يقطع تدفق الدم إلى جزء من الدماغ."
+    },
+    "reference": "https://medlineplus.gov/ischemicstroke.html"
+  },
+  "myocardial_infarction": {
+    "name": {"en": "Myocardial infarction", "ar": "احتشاء عضلة القلب"},
+    "aliases": ["heart attack", "MI", "NSTEMI", "STEMI", "نوبة قلبية", "النوبة القلبية", "احتشاء القلب", "الاحتشاء القلبي", "احتشاء قلبي"],
+    "anatomy": {"system": "cardiovascular", "region": "heart"},
+    "definition": {
+      "en": "A heart attack involves damage to heart muscle when it does not get enough blood.",
+      "ar": "النوبة القلبية تعني تضرر جزء من عضلة القلب بسبب عدم وصول كمية كافية من الدم إليه."
+    },
+    "reference": "https://medlineplus.gov/heartattack.html"
+  },
+  "ckd": {
+    "name": {"en": "Chronic kidney disease", "ar": "مرض الكلى المزمن"},
+    "aliases": ["CKD", "chronic renal disease", "المرض الكلوي المزمن", "القصور الكلوي المزمن", "مرض كلوي مزمن", "داء الكلى المزمن"],
+    "anatomy": {"system": "urinary", "region": "kidneys"},
+    "definition": {
+      "en": "This term describes long-term kidney problems that can affect how the kidneys filter blood.",
+      "ar": "يصف هذا المصطلح مشكلة مستمرة في الكلى قد تؤثر في قدرتها على تنقية الدم."
+    },
+    "reference": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/what-is-chronic-kidney-disease"
+  },
+  "t2d": {
+    "name": {"en": "Type 2 diabetes mellitus", "ar": "داء السكري من النوع الثاني"},
+    "aliases": ["type 2 diabetes", "type II diabetes mellitus", "type II diabetes", "type-2 diabetes", "diabetes mellitus type 2", "T2DM", "T2D", "DM2", "السكري من النوع الثاني", "سكري النوع الثاني", "السكري من النمط الثاني", "السكري من النوع ٢", "السكري من النوع 2"],
+    "anatomy": {"system": "glucose_regulation", "region": null},
+    "definition": {
+      "en": "In type 2 diabetes, the body has trouble making or using insulin, so blood sugar can stay high.",
+      "ar": "في السكري من النوع الثاني يواجه الجسم صعوبة في إنتاج الإنسولين أو استخدامه، وقد يبقى سكر الدم مرتفعًا."
+    },
+    "reference": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-2-diabetes"
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "$defs": {
+    "Record": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "pattern": "^[a-zA-Z0-9_.-]{1,96}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "group_id": {
+          "pattern": "^[a-zA-Z0-9_.-]{1,96}$",
+          "title": "Group Id",
+          "type": "string"
+        },
+        "template_id": {
+          "anyOf": [
+            {
+              "pattern": "^[a-zA-Z0-9_.-]{1,96}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Template Id"
+        },
+        "source_id": {
+          "pattern": "^[a-zA-Z0-9_.-]{1,96}$",
+          "title": "Source Id",
+          "type": "string"
+        },
+        "source_kind": {
+          "enum": [
+            "patient",
+            "document"
+          ],
+          "title": "Source Kind",
+          "type": "string"
+        },
+        "language": {
+          "enum": [
+            "ar",
+            "en",
+            "mixed"
+          ],
+          "title": "Language",
+          "type": "string"
+        },
+        "text": {
+          "maxLength": 30000,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Text",
+          "type": "string"
+        },
+        "spans": {
+          "items": {
+            "$ref": "#/$defs/Span"
+          },
+          "title": "Spans",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "group_id",
+        "source_id",
+        "source_kind",
+        "language",
+        "text",
+        "spans"
+      ],
+      "title": "Record",
+      "type": "object"
+    },
+    "Span": {
+      "additionalProperties": false,
+      "else": {
+        "properties": {
+          "condition_id": {
+            "type": "null"
+          }
+        }
+      },
+      "if": {
+        "properties": {
+          "label": {
+            "const": "condition"
+          }
+        }
+      },
+      "properties": {
+        "label": {
+          "enum": [
+            "body_region",
+            "symptom_type",
+            "location",
+            "pain_severity",
+            "duration",
+            "spread",
+            "condition"
+          ],
+          "title": "Label",
+          "type": "string"
+        },
+        "start": {
+          "minimum": 0,
+          "title": "Start",
+          "type": "integer"
+        },
+        "end": {
+          "exclusiveMinimum": 0,
+          "title": "End",
+          "type": "integer"
+        },
+        "text": {
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "condition_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "enum": [
+            "ischemic_stroke",
+            "myocardial_infarction",
+            "ckd",
+            "t2d",
+            null
+          ],
+          "title": "Condition Id"
+        }
+      },
+      "required": [
+        "label",
+        "start",
+        "end",
+        "text"
+      ],
+      "then": {
+        "properties": {
+          "condition_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "condition_id"
+        ]
+      },
+      "title": "Span",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": "2",
+      "title": "Version",
+      "type": "string"
+    },
+    "synthetic": {
+      "title": "Synthetic",
+      "type": "boolean"
+    },
+    "records": {
+      "items": {
+        "$ref": "#/$defs/Record"
+      },
+      "minItems": 3,
+      "title": "Records",
+      "type": "array"
+    }
+  },
+  "required": [
+    "version",
+    "synthetic",
+    "records"
+  ],
+  "title": "Dataset",
+  "type": "object"
+}

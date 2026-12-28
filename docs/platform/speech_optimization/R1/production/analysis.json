@@ -1,0 +1,42 @@
+{
+  "start_ns": 624898391117100,
+  "ready_ns": 624899603532100,
+  "analysis_ns": 624899704117300,
+  "body_ns": 624899704124800,
+  "summary_ns": 624899731140700,
+  "published_ns": 624899745056600,
+  "stages_ns": {
+    "upload": 17829900,
+    "pdf": 139101700,
+    "entities": 983236300,
+    "symptoms": 45316600,
+    "labs": 3911000,
+    "validation": 123604700,
+    "summary": 902000,
+    "knowledge": 18049600,
+    "story": 3881500
+  },
+  "raw_ns": {
+    "ingestion_start": 624898408947000,
+    "pdf": 139101700,
+    "neural": 983061700,
+    "lab": 3911000,
+    "condition": 174600,
+    "relations": 525600,
+    "structured": 49402200,
+    "candidates": 3169300,
+    "knowledge": 18049600,
+    "understand": 18951600,
+    "story": 3881500
+  },
+  "sites": [
+    "right foot"
+  ],
+  "missing": [],
+  "method": "pdf_text",
+  "source_transcribed": false,
+  "accepted": 8,
+  "rejected": 0,
+  "initial_candidates": 8,
+  "summary": "Documented condition — Your report documents Type 2 diabetes mellitus.\nReported symptoms — Your report notes fatigue.\nReported symptoms — Your report notes pain. Location — right foot.\nHbA1c — 7.6 %. This is above the stated reference interval of 4.0–5.6.\nFasting glucose — 156 mg/dL. This is above the stated reference interval of 70–99.\nRecorded follow-up — Review the recorded laboratory results with the treating clinician."
+}

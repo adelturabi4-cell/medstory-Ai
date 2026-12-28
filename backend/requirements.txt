@@ -1,0 +1,9 @@
+fastapi==0.169.0
+uvicorn==0.58.0
+SQLAlchemy==2.1.10
+python-dotenv
+python-multipart
+httpx==0.29.0
+pytest
+
+opentelemetry-api==1.46.2

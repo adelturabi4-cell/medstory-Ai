@@ -1,0 +1,22 @@
+{
+  "dataset": "data\\pilot_corrected.json",
+  "output": "runs/pilot",
+  "synthetic": true,
+  "model_name": "assets/encoder",
+  "train_layers": 2,
+  "epochs": 5,
+  "patience": 0,
+  "batch_size": 4,
+  "learning_rate": 3e-05,
+  "head_learning_rate": 0.0005,
+  "max_length": 192,
+  "context": 24,
+  "accumulation": 4,
+  "seed": 140,
+  "validation_fraction": 0.15,
+  "test_fraction": 0.15,
+  "balance": true,
+  "balance_conditions": true,
+  "amp": true,
+  "device": "auto"
+}

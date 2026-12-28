@@ -1,0 +1,982 @@
+{
+  "id": "R2",
+  "mode": "production",
+  "language": "ar",
+  "condition": "ckd",
+  "input": "reports/R2.pdf",
+  "stages_s": {
+    "upload": 0.0477507,
+    "pdf": 0.168025,
+    "entities": 0.1095339,
+    "symptoms": 0.004018,
+    "labs": 0.0046306,
+    "validation": 1.4838125,
+    "summary": 0.0006549,
+    "knowledge": 5.09e-05,
+    "story": 0.0042675,
+    "azure": 3.0777366,
+    "subtitles": 0.0999958,
+    "visual": 0.0111816,
+    "assets": 0.4194528,
+    "graphics": 0.4858942,
+    "compose": 68.5788013,
+    "media_check": 7.7468559
+  },
+  "analysis_s": 0.4790547,
+  "summarization_s": 0.0103585,
+  "audio_s": 3.0886218,
+  "video_s": 69.5844405,
+  "end_to_end_s": 82.3098849,
+  "duration_s": 110.58333333333333,
+  "rtf": 0.7443245055011304,
+  "video_rtf": 0.6292488967596082,
+  "review_ready_s": 0.2994406,
+  "summary_ready_s": 0.4894217,
+  "body_ready_s": 0.4790632,
+  "audio_ready_s": 4.9677033,
+  "playable_s": 82.3098849,
+  "encoded_s": 74.563029,
+  "provider": "azure",
+  "voice": "ar-SA-ZariyahNeural",
+  "requests": 1,
+  "azure_events": [
+    {
+      "start_ns": 624968786593600,
+      "language": "ar",
+      "samples": 4951896,
+      "end_ns": 624971211613900,
+      "offsets": [
+        0,
+        187643,
+        375939,
+        530974,
+        815139,
+        994957,
+        1378252,
+        1753070,
+        1972670,
+        2147270,
+        2444661,
+        2585817,
+        2984765,
+        3342626,
+        3562226,
+        3890087,
+        4219904,
+        4470156,
+        4698235,
+        4951896
+      ]
+    }
+  ],
+  "encoder": "h264_qsv",
+  "video": "R2/production/media/MedStory-AR.mp4",
+  "audio": "R2/production/media/narration-ar.wav",
+  "transcript": "R2/production/media/transcript-ar.txt",
+  "subtitles": "R2/production/media/subtitles-ar.srt",
+  "frames": 2654,
+  "cues": 19,
+  "start_ns": 624966888965800,
+  "end_ns": 625049198850700,
+  "media_start_ns": 624967440216500,
+  "encoded_ns": 625041451994800,
+  "cache_stats": {
+    "result_frame": {
+      "hits": 1141,
+      "misses": 50,
+      "maxsize": 32,
+      "currsize": 32
+    },
+    "lab_frame": {
+      "hits": 96,
+      "misses": 1,
+      "maxsize": 24,
+      "currsize": 1
+    }
+  },
+  "render_profile": {
+    "planning_seconds": 0.003,
+    "asset_preparation_seconds": 0.419,
+    "layout_seconds": 0.137,
+    "frame_composition_seconds": 47.748,
+    "encoder_backpressure_seconds": 17.819,
+    "ffmpeg_finalize_seconds": 0.324,
+    "render_wall_seconds": 65.932,
+    "total_wall_seconds": 69.555,
+    "frame_count": 2654,
+    "frame_size_bytes": 2764800,
+    "scenes": [
+      {
+        "scene_id": "scene-01",
+        "frames": 209,
+        "composition_seconds": 4.623,
+        "encoder_backpressure_seconds": 2.943
+      },
+      {
+        "scene_id": "scene-02",
+        "frames": 240,
+        "composition_seconds": 6.778,
+        "encoder_backpressure_seconds": 1.212
+      },
+      {
+        "scene_id": "scene-03",
+        "frames": 497,
+        "composition_seconds": 13.831,
+        "encoder_backpressure_seconds": 2.405
+      },
+      {
+        "scene_id": "scene-04",
+        "frames": 123,
+        "composition_seconds": 2.18,
+        "encoder_backpressure_seconds": 0.581
+      },
+      {
+        "scene_id": "scene-05",
+        "frames": 724,
+        "composition_seconds": 3.888,
+        "encoder_backpressure_seconds": 3.453
+      },
+      {
+        "scene_id": "scene-06",
+        "frames": 467,
+        "composition_seconds": 3.127,
+        "encoder_backpressure_seconds": 2.849
+      },
+      {
+        "scene_id": "scene-07",
+        "frames": 394,
+        "composition_seconds": 13.32,
+        "encoder_backpressure_seconds": 4.375
+      }
+    ]
+  },
+  "analysis": {
+    "start_ns": 624966888965800,
+    "ready_ns": 624967188406400,
+    "analysis_ns": 624967368020500,
+    "body_ns": 624967368029000,
+    "summary_ns": 624967378387500,
+    "published_ns": 624967392888500,
+    "stages_ns": {
+      "upload": 47750700,
+      "pdf": 168025000,
+      "entities": 109533900,
+      "symptoms": 4018000,
+      "labs": 4630600,
+      "validation": 1483812500,
+      "summary": 654900,
+      "knowledge": 50900,
+      "story": 4267500,
+      "azure": 3077736600,
+      "subtitles": 99995800,
+      "visual": 11181600,
+      "assets": 419452800,
+      "graphics": 485894200,
+      "compose": 68578801300,
+      "media_check": 7746855900
+    },
+    "raw_ns": {
+      "ingestion_start": 624966936716500,
+      "pdf": 168025000,
+      "neural": 109066100,
+      "lab": 4630600,
+      "condition": 467800,
+      "relations": 341900,
+      "structured": 9116400,
+      "candidates": 788700,
+      "knowledge": 50900,
+      "understand": 705800,
+      "story": 4267500
+    },
+    "sites": [
+      "اليد اليسرى"
+    ],
+    "missing": [],
+    "method": "pdf_text",
+    "source_transcribed": true,
+    "accepted": 8,
+    "rejected": 0,
+    "initial_candidates": 8,
+    "summary": "حالة موثقة — يوثّق تقريرك مرض الكلى المزمن.\nالأعراض المذكورة — ورد في تقريرك دوخة.\nالأعراض المذكورة — ورد في تقريرك ألم. الموقع — اليد اليسرى.\nكرياتينين المصل — 1.62 mg/dL. هذه القيمة أعلى من المجال المرجعي المذكور 0.6–1.2.\nالبوتاسيوم — 4.3 mmol/L. هذه القيمة ضمن المجال المرجعي المذكور 3.5–5.1.\nالمتابعة المذكورة — راجع نتائج المختبر المسجلة مع الطبيب المعالج."
+  },
+  "media": {
+    "language": "ar",
+    "direction": "rtl",
+    "status": "rendered_and_decoded",
+    "duration_seconds": 110.58333333333333,
+    "video": {
+      "path": "MedStory-AR.mp4",
+      "bytes": 5721078,
+      "sha256": "534269ae5d2787eb1e88b38b0f9022474261ab77dcd82a6255c157f0cc1f1160"
+    },
+    "audio": {
+      "path": "narration-ar.wav",
+      "bytes": 10616044,
+      "sha256": "37ef2783eee73fecc602c9a830ce5653df525ea95537eb755501fed91c18ff22"
+    },
+    "subtitles": {
+      "srt": {
+        "path": "subtitles-ar.srt",
+        "bytes": 2157,
+        "sha256": "c99f6dba291f7da4731c7c078c9c03b116bba7f4d31b0f7ee10d6e053f75e9b8"
+      },
+      "vtt": {
+        "path": "subtitles-ar.vtt",
+        "bytes": 2100,
+        "sha256": "fa44bf3b4801257a5a5e06563f5378d9714ecb0ab55a1c19208121ac3120187c"
+      }
+    },
+    "embedded_subtitles": "mov_text",
+    "burned_captions": true,
+    "transcript": {
+      "path": "transcript-ar.txt",
+      "bytes": 1463,
+      "sha256": "89c28425112797834bc30bd7a8285636c5be48522226f2e707ab68bbdc8931c7"
+    },
+    "timing": {
+      "path": "timing-ar.json",
+      "bytes": 7006,
+      "sha256": "57ff3b34f5eb67faa6aea799d1bf251d9947a9bbdb9b6a65e6777ec916b39b84"
+    },
+    "ffprobe": {
+      "path": "ffprobe-ar.json",
+      "bytes": 4974,
+      "sha256": "f9e6ac22ddd34db03c73fd9ecaf5709e6669beab1f3fa3570cd23b28377b782c"
+    },
+    "pronunciation": {
+      "path": "pronunciation-ar.json",
+      "bytes": 7540,
+      "sha256": "e9cdc48fe54f2f32fe9589bf2118f752a7d39ea957d22b19784a989bd5ee1aed"
+    },
+    "frames": 2654,
+    "render_seconds": 65.932,
+    "audio_sample_rate": 48000,
+    "audio_peak": 0.7349900007247925,
+    "cue_count": 19,
+    "scenes": [
+      {
+        "scene_id": "scene-01",
+        "start_frame": 0,
+        "end_frame": 209,
+        "duration_seconds": 8.708333333333334,
+        "audio": "scenes/ar/scene-01.wav",
+        "shots": [
+          "body"
+        ],
+        "visual_plan": {
+          "schema_version": "1.0",
+          "scene_id": "scene-01",
+          "shots": [
+            "body"
+          ],
+          "focus": "kidneys",
+          "camera_moves": [
+            "establish"
+          ],
+          "camera_presets": [
+            "body-establish"
+          ],
+          "animations": [
+            "highlight"
+          ],
+          "animation_ids": [],
+          "asset_ids": [
+            "bodyparts3d.full_body",
+            "bodyparts3d.kidneys"
+          ],
+          "assets_by_shot": {},
+          "illustrations_by_shot": {},
+          "laboratory_fact_ids": [],
+          "laboratory_measurements": [],
+          "asset_selections": [
+            {
+              "asset_id": "bodyparts3d.full_body",
+              "name": "Full-body transparent anatomy",
+              "organ_systems": [
+                "integumentary",
+                "cardiovascular",
+                "nervous",
+                "respiratory",
+                "digestive",
+                "urinary",
+                "skeletal"
+              ],
+              "concept_tags": [],
+              "reason": "Stable whole-body context for an establishing scene.",
+              "license": "CC BY 4.0",
+              "license_status": "verified",
+              "commercial_use_compatible": true,
+              "visual_relevance_validation": {
+                "validated": true,
+                "method": "anatomical target or supported animation registry match",
+                "clinical_review": "anatomical_source_only_not_clinician_reviewed"
+              }
+            },
+            {
+              "asset_id": "bodyparts3d.kidneys",
+              "name": "Both kidneys and renal structures",
+              "organ_systems": [
+                "urinary",
+                "cardiovascular"
+              ],
+              "concept_tags": [],
+              "reason": "Registry anatomy group matched the narrated target: kidneys.",
+              "license": "CC BY 4.0",
+              "license_status": "verified",
+              "commercial_use_compatible": true,
+              "visual_relevance_validation": {
+                "validated": true,
+                "method": "anatomical target or supported animation registry match",
+                "clinical_review": "anatomical_source_only_not_clinician_reviewed"
+              }
+            }
+          ],
+          "patient_specific_damage": false,
+          "source_fact_ids": [
+            "f1"
+          ],
+          "medical_evidence_ids": [],
+          "variant": 0
+        },
+        "cut_frame": null,
+        "start_seconds": 0.0,
+        "end_seconds": 8.708333333333334,
+        "narration": "لنراجع معًا ما ورد في تقريرك. يذكر تقريرك مرض الكلى المزمن.",
+        "on_screen": "مرض الكلى المزمن",
+        "scene_type": "documented_condition",
+        "camera_instructions": "static_card",
+        "animation_instructions": "show_text",
+        "anatomical_targets": [],
+        "patient_fact_ids": [
+          "f1"
+        ],
+        "medical_evidence_ids": [],
+        "source_references": [
+          {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 49,
+            "end": 65,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          }
+        ],
+        "audio_sha256": "483d843df37aff1c03c2c28c2b3499c37c5ee23709e93539136cc9ae95354d49"
+      },
+      {
+        "scene_id": "scene-02",
+        "start_frame": 209,
+        "end_frame": 449,
+        "duration_seconds": 10.0,
+        "audio": "scenes/ar/scene-02.wav",
+        "shots": [
+          "kidneys",
+          "filtration"
+        ],
+        "visual_plan": {
+          "schema_version": "1.0",
+          "scene_id": "scene-02",
+          "shots": [
+            "kidneys",
+            "filtration"
+          ],
+          "focus": "kidneys",
+          "camera_moves": [
+            "establish",
+            "push_in"
+          ],
+          "camera_presets": [
+            "renal-close"
+          ],
+          "animations": [
+            "filtration"
+          ],
+          "animation_ids": [
+            "medstory.kidney-filtration"
+          ],
+          "asset_ids": [
+            "bodyparts3d.kidneys",
+            "medstory.kidney-filtration"
+          ],
+          "assets_by_shot": {},
+          "illustrations_by_shot": {},
+          "laboratory_fact_ids": [],
+          "laboratory_measurements": [],
+          "asset_selections": [
+            {
+              "asset_id": "bodyparts3d.kidneys",
+              "name": "Both kidneys and renal structures",
+              "organ_systems": [
+                "urinary",
+                "cardiovascular"
+              ],
+              "concept_tags": [],
+              "reason": "Registry anatomy group matched the narrated target: kidneys.",
+              "license": "CC BY 4.0",
+              "license_status": "verified",
+              "commercial_use_compatible": true,
+              "visual_relevance_validation": {
+                "validated": true,
+                "method": "anatomical target or supported animation registry match",
+                "clinical_review": "anatomical_source_only_not_clinician_reviewed"
+              }
+            },
+            {
+              "asset_id": "medstory.kidney-filtration",
+              "name": "Kidney filtration",
+              "organ_systems": [
+                "urinary"
+              ],
+              "concept_tags": [],
+              "reason": "Animation is supported by this scene's anatomical target and medical evidence: ckd.function.",
+              "license": "Original project-generated visualization; project owner must confirm distribution terms",
+              "license_status": "project_generated",
+              "commercial_use_compatible": true,
+              "visual_relevance_validation": {
+                "validated": true,
+                "method": "anatomical target or supported animation registry match",
+                "clinical_review": "educational_schematic_not_patient_specific"
+              }
+            }
+          ],
+          "patient_specific_damage": false,
+          "source_fact_ids": [],
+          "medical_evidence_ids": [
+            "ckd.function"
+          ],
+          "variant": 0
+        },
+        "cut_frame": 322,
+        "start_seconds": 8.708333333333334,
+        "end_seconds": 18.708333333333332,
+        "narration": "كيف يعمل هذا العضو عادةً؟ تصفّي الكليتان الدم وتزيلان الفضلات والسوائل الزائدة.",
+        "on_screen": "كيف يعمل العضو عادةً",
+        "scene_type": "organ_function",
+        "camera_instructions": "focus_semantic_targets",
+        "animation_instructions": "illustrate_normal_function",
+        "anatomical_targets": [
+          "kidneys",
+          "nephrons"
+        ],
+        "patient_fact_ids": [],
+        "medical_evidence_ids": [
+          "ckd.function"
+        ],
+        "source_references": [],
+        "audio_sha256": "8fac2bb46feafd0167c314d5a88ea7563b207eb2695ec0ae1bc87740dd4c4875"
+      },
+      {
+        "scene_id": "scene-03",
+        "start_frame": 449,
+        "end_frame": 946,
+        "duration_seconds": 20.708333333333332,
+        "audio": "scenes/ar/scene-03.wav",
+        "shots": [
+          "kidneys",
+          "filtration"
+        ],
+        "visual_plan": {
+          "schema_version": "1.0",
+          "scene_id": "scene-03",
+          "shots": [
+            "kidneys",
+            "filtration"
+          ],
+          "focus": "kidneys",
+          "camera_moves": [
+            "establish",
+            "push_in"
+          ],
+          "camera_presets": [
+            "renal-close"
+          ],
+          "animations": [
+            "filtration"
+          ],
+          "animation_ids": [
+            "medstory.kidney-filtration"
+          ],
+          "asset_ids": [
+            "bodyparts3d.kidneys",
+            "medstory.kidney-filtration"
+          ],
+          "assets_by_shot": {},
+          "illustrations_by_shot": {},
+          "laboratory_fact_ids": [],
+          "laboratory_measurements": [],
+          "asset_selections": [
+            {
+              "asset_id": "bodyparts3d.kidneys",
+              "name": "Both kidneys and renal structures",
+              "organ_systems": [
+                "urinary",
+                "cardiovascular"
+              ],
+              "concept_tags": [],
+              "reason": "Registry anatomy group matched the narrated target: kidneys.",
+              "license": "CC BY 4.0",
+              "license_status": "verified",
+              "commercial_use_compatible": true,
+              "visual_relevance_validation": {
+                "validated": true,
+                "method": "anatomical target or supported animation registry match",
+                "clinical_review": "anatomical_source_only_not_clinician_reviewed"
+              }
+            },
+            {
+              "asset_id": "medstory.kidney-filtration",
+              "name": "Kidney filtration",
+              "organ_systems": [
+                "urinary"
+              ],
+              "concept_tags": [],
+              "reason": "Animation is supported by this scene's anatomical target and medical evidence: ckd.definition, ckd.mechanism.",
+              "license": "Original project-generated visualization; project owner must confirm distribution terms",
+              "license_status": "project_generated",
+              "commercial_use_compatible": true,
+              "visual_relevance_validation": {
+                "validated": true,
+                "method": "anatomical target or supported animation registry match",
+                "clinical_review": "educational_schematic_not_patient_specific"
+              }
+            }
+          ],
+          "patient_specific_damage": false,
+          "source_fact_ids": [],
+          "medical_evidence_ids": [
+            "ckd.definition",
+            "ckd.mechanism"
+          ],
+          "variant": 1
+        },
+        "cut_frame": 745,
+        "start_seconds": 18.708333333333332,
+        "end_seconds": 39.416666666666664,
+        "narration": "ما الذي قد يتغيّر بشكل عام؟ مرض الكلى المزمن مشكلة طويلة الأمد تؤثر في قدرة الكليتين على تصفية الدم. عندما تقل قدرة الكليتين على التصفية، قد تتراكم الفضلات والسوائل الزائدة.",
+        "on_screen": "ما الذي قد يتغيّر",
+        "scene_type": "disease_mechanism",
+        "camera_instructions": "focus_semantic_targets",
+        "animation_instructions": "illustrate_general_mechanism",
+        "anatomical_targets": [
+          "kidneys",
+          "nephrons"
+        ],
+        "patient_fact_ids": [],
+        "medical_evidence_ids": [
+          "ckd.definition",
+          "ckd.mechanism"
+        ],
+        "source_references": [],
+        "audio_sha256": "fc2fd578035927cc381028ee8c4005de79e92e0637a55c2ded90983f1be115b4"
+      },
+      {
+        "scene_id": "scene-04",
+        "start_frame": 946,
+        "end_frame": 1069,
+        "duration_seconds": 5.125,
+        "audio": "scenes/ar/scene-04.wav",
+        "shots": [
+          "body"
+        ],
+        "visual_plan": {
+          "schema_version": "1.0",
+          "scene_id": "scene-04",
+          "shots": [
+            "body"
+          ],
+          "focus": null,
+          "camera_moves": [
+            "establish"
+          ],
+          "camera_presets": [
+            "body-establish"
+          ],
+          "animations": [
+            "none"
+          ],
+          "animation_ids": [],
+          "asset_ids": [
+            "bodyparts3d.full_body"
+          ],
+          "assets_by_shot": {},
+          "illustrations_by_shot": {},
+          "laboratory_fact_ids": [],
+          "laboratory_measurements": [],
+          "asset_selections": [
+            {
+              "asset_id": "bodyparts3d.full_body",
+              "name": "Full-body transparent anatomy",
+              "organ_systems": [
+                "integumentary",
+                "cardiovascular",
+                "nervous",
+                "respiratory",
+                "digestive",
+                "urinary",
+                "skeletal"
+              ],
+              "concept_tags": [],
+              "reason": "Stable whole-body context for an establishing scene.",
+              "license": "CC BY 4.0",
+              "license_status": "verified",
+              "commercial_use_compatible": true,
+              "visual_relevance_validation": {
+                "validated": true,
+                "method": "anatomical target or supported animation registry match",
+                "clinical_review": "anatomical_source_only_not_clinician_reviewed"
+              }
+            }
+          ],
+          "patient_specific_damage": false,
+          "source_fact_ids": [
+            "f2",
+            "f3",
+            "f4",
+            "f5"
+          ],
+          "medical_evidence_ids": [],
+          "variant": 0
+        },
+        "cut_frame": null,
+        "start_seconds": 39.416666666666664,
+        "end_seconds": 44.541666666666664,
+        "narration": "ورد في التقرير دوخة وألم في اليد اليسرى.",
+        "on_screen": "الأعراض المذكورة",
+        "scene_type": "symptom",
+        "camera_instructions": "static_card",
+        "animation_instructions": "show_text",
+        "anatomical_targets": [],
+        "patient_fact_ids": [
+          "f2",
+          "f3",
+          "f5",
+          "f4"
+        ],
+        "medical_evidence_ids": [],
+        "source_references": [
+          {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 82,
+            "end": 86,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          },
+          {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 103,
+            "end": 106,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          },
+          {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 110,
+            "end": 121,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          },
+          {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 110,
+            "end": 114,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          }
+        ],
+        "audio_sha256": "90b13954a55585c25d3c82a12a52d3196df9ed72ea2dd46896efa92e282177f8"
+      },
+      {
+        "scene_id": "scene-05",
+        "start_frame": 1069,
+        "end_frame": 1793,
+        "duration_seconds": 30.166666666666668,
+        "audio": "scenes/ar/scene-05.wav",
+        "shots": [
+          "laboratory"
+        ],
+        "visual_plan": {
+          "schema_version": "1.0",
+          "scene_id": "scene-05",
+          "shots": [
+            "laboratory"
+          ],
+          "focus": null,
+          "camera_moves": [
+            "establish"
+          ],
+          "camera_presets": [],
+          "animations": [
+            "none"
+          ],
+          "animation_ids": [],
+          "asset_ids": [],
+          "assets_by_shot": {},
+          "illustrations_by_shot": {},
+          "laboratory_fact_ids": [
+            "f6"
+          ],
+          "laboratory_measurements": [
+            {
+              "fact_id": "f6",
+              "name": "Serum creatinine",
+              "value": "1.62",
+              "unit": "mg/dL",
+              "reference_interval": [
+                "0.6",
+                "1.2"
+              ],
+              "reference_unit": null
+            }
+          ],
+          "asset_selections": [],
+          "patient_specific_damage": false,
+          "source_fact_ids": [
+            "f6"
+          ],
+          "medical_evidence_ids": [
+            "lab.creatinine"
+          ],
+          "variant": 0
+        },
+        "cut_frame": null,
+        "start_seconds": 44.541666666666664,
+        "end_seconds": 74.70833333333333,
+        "narration": "لننتقل إلى نتائج الفحوص. الكرياتينين ناتج عن النشاط الطبيعي للعضلات، ويُستخدم قياسه عند تقييم وظائف الكلى. بلغت نتيجة فحص كرياتينين المصل 1.62 مليغرام لكل ديسيلتر. وهي أعلى من المجال المرجعي من 0.6 إلى 1.2.",
+        "on_screen": "كرياتينين المصل · 1.62 mg/dL · 0.6–1.2",
+        "scene_type": "laboratory",
+        "camera_instructions": "focus_semantic_targets",
+        "animation_instructions": "highlight_targets",
+        "anatomical_targets": [
+          "kidneys"
+        ],
+        "patient_fact_ids": [
+          "f6"
+        ],
+        "medical_evidence_ids": [
+          "lab.creatinine"
+        ],
+        "source_references": [
+          {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 137,
+            "end": 176,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          }
+        ],
+        "audio_sha256": "c810bdd27281eccd49e0c1af76cba6be4ef2332699dd22ba4688327175a49085"
+      },
+      {
+        "scene_id": "scene-06",
+        "start_frame": 1793,
+        "end_frame": 2260,
+        "duration_seconds": 19.458333333333332,
+        "audio": "scenes/ar/scene-06.wav",
+        "shots": [
+          "laboratory"
+        ],
+        "visual_plan": {
+          "schema_version": "1.0",
+          "scene_id": "scene-06",
+          "shots": [
+            "laboratory"
+          ],
+          "focus": null,
+          "camera_moves": [
+            "establish"
+          ],
+          "camera_presets": [],
+          "animations": [
+            "none"
+          ],
+          "animation_ids": [],
+          "asset_ids": [],
+          "assets_by_shot": {},
+          "illustrations_by_shot": {},
+          "laboratory_fact_ids": [
+            "f7"
+          ],
+          "laboratory_measurements": [
+            {
+              "fact_id": "f7",
+              "name": "Potassium",
+              "value": "4.3",
+              "unit": "mmol/L",
+              "reference_interval": [
+                "3.5",
+                "5.1"
+              ],
+              "reference_unit": null
+            }
+          ],
+          "asset_selections": [],
+          "patient_specific_damage": false,
+          "source_fact_ids": [
+            "f7"
+          ],
+          "medical_evidence_ids": [
+            "lab.potassium"
+          ],
+          "variant": 0,
+          "summary_measurements": [
+            {
+              "fact_id": "f6",
+              "name": "Serum creatinine",
+              "value": "1.62",
+              "unit": "mg/dL",
+              "reference_interval": [
+                "0.6",
+                "1.2"
+              ],
+              "reference_unit": null
+            },
+            {
+              "fact_id": "f7",
+              "name": "Potassium",
+              "value": "4.3",
+              "unit": "mmol/L",
+              "reference_interval": [
+                "3.5",
+                "5.1"
+              ],
+              "reference_unit": null
+            }
+          ],
+          "summary_frame": 2163
+        },
+        "cut_frame": null,
+        "start_seconds": 74.70833333333333,
+        "end_seconds": 94.16666666666667,
+        "narration": "يقيس هذا الفحص كمية البوتاسيوم في الدم. بلغت نتيجة فحص البوتاسيوم 4.3 مليمول لكل لتر. وهي ضمن المجال المرجعي من 3.5 إلى 5.1.",
+        "on_screen": "البوتاسيوم · 4.3 mmol/L · 3.5–5.1",
+        "scene_type": "laboratory",
+        "camera_instructions": "focus_semantic_targets",
+        "animation_instructions": "highlight_targets",
+        "anatomical_targets": [
+          "bloodstream"
+        ],
+        "patient_fact_ids": [
+          "f7"
+        ],
+        "medical_evidence_ids": [
+          "lab.potassium"
+        ],
+        "source_references": [
+          {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 177,
+            "end": 209,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          }
+        ],
+        "audio_sha256": "472dcb3ffc518c0ebcb876b6655f7471eb7238d2258e35aa71d4dcd3079a0a03"
+      },
+      {
+        "scene_id": "scene-07",
+        "start_frame": 2260,
+        "end_frame": 2654,
+        "duration_seconds": 16.416666666666668,
+        "audio": "scenes/ar/scene-07.wav",
+        "shots": [
+          "body"
+        ],
+        "visual_plan": {
+          "schema_version": "1.0",
+          "scene_id": "scene-07",
+          "shots": [
+            "body"
+          ],
+          "focus": null,
+          "camera_moves": [
+            "establish"
+          ],
+          "camera_presets": [
+            "body-establish"
+          ],
+          "animations": [
+            "none"
+          ],
+          "animation_ids": [],
+          "asset_ids": [
+            "bodyparts3d.full_body"
+          ],
+          "assets_by_shot": {},
+          "illustrations_by_shot": {},
+          "laboratory_fact_ids": [],
+          "laboratory_measurements": [],
+          "asset_selections": [
+            {
+              "asset_id": "bodyparts3d.full_body",
+              "name": "Full-body transparent anatomy",
+              "organ_systems": [
+                "integumentary",
+                "cardiovascular",
+                "nervous",
+                "respiratory",
+                "digestive",
+                "urinary",
+                "skeletal"
+              ],
+              "concept_tags": [],
+              "reason": "Stable whole-body context for an establishing scene.",
+              "license": "CC BY 4.0",
+              "license_status": "verified",
+              "commercial_use_compatible": true,
+              "visual_relevance_validation": {
+                "validated": true,
+                "method": "anatomical target or supported animation registry match",
+                "clinical_review": "anatomical_source_only_not_clinician_reviewed"
+              }
+            }
+          ],
+          "patient_specific_damage": false,
+          "source_fact_ids": [
+            "f1"
+          ],
+          "medical_evidence_ids": [],
+          "variant": 0
+        },
+        "cut_frame": null,
+        "start_seconds": 94.16666666666667,
+        "end_seconds": 110.58333333333333,
+        "narration": "باختصار، يذكر تقريرك مرض الكلى المزمن. وفي قسم المتابعة، وردت هذه التوصية. راجع نتائج المختبر المسجلة مع الطبيب المعالج.",
+        "on_screen": "المتابعة المذكورة",
+        "scene_type": "follow_up",
+        "camera_instructions": "static_card",
+        "animation_instructions": "show_text",
+        "anatomical_targets": [],
+        "patient_fact_ids": [
+          "f8",
+          "f1"
+        ],
+        "medical_evidence_ids": [],
+        "source_references": [
+          {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 223,
+            "end": 268,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          },
+          {
+            "source_id": "MS-SPEECH-973-R2",
+            "page": 1,
+            "start": 49,
+            "end": 65,
+            "method": "transcription",
+            "document_sha256": "b40c568eb4dfa5dad0ae4ec0a3fe7a193e45e9c895aa0b969aa111acb1a16f4e"
+          }
+        ],
+        "audio_sha256": "761f1185a33bba947a614b835a064af249beb628714d3f28bf703e70308e717f"
+      }
+    ]
+  }
+}
