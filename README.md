@@ -16,6 +16,12 @@ A private guest session opens automatically. Upload a PDF, PNG or JPEG up to 10 
 
 Choose English, Arabic or Both for narration. The player supports seeking, volume, speed, fullscreen, captions, transcript, WAV and a separately timed described edition. The backend checks owner, revision and job before serving a media stream. A changed review invalidates earlier stories. A deleted report loses platform access immediately. Engine copies may remain.
 
+## Public demo licensing
+
+Keep Piper weights, generated audio, model checkpoints and private source files outside Git and the public build. Arabic Piper redistribution rights remain unresolved. The local demo uses private Piper narration and audio descriptions. Do not publish these tracks or expose the local media service. Preserve the anatomy credits in the player and the asset license manifest. Respect share-alike restrictions for adapted assets.
+
+[Microsoft Azure Product Terms](https://www.microsoft.com/licensing/terms/product/MicrosoftAzure/all) permit paid-tier prebuilt neural TTS output. Confirm the paid tier and rights to the fictional text before using Azure Arabic narration. The current live route uses local Piper. A public demo requires an approved fictional-only Azure path and a fail-closed policy for both narration and descriptions if Azure is unavailable. Keep private reports out of cloud synthesis.
+
 ## Deployment
 
 Deploy only the frontend to Vercel. Set VITE_API_URL to the HTTPS platform backend origin. Configure exact allowed origins, secure cookies, private service secrets, durable encrypted report and media storage and a persistent backend database. Use a frontend and API on the same site, such as app.example.org and api.example.org, so authenticated media requests can use same-site cookies. The default local proxy uses the same origin. Do not place a service token in the browser.
