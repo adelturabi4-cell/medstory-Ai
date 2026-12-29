@@ -1,0 +1,83 @@
+{
+  "fictional": true,
+  "simulated_review": true,
+  "clinical_validation": false,
+  "source_id": "FINAL-04",
+  "sha256": "f720248a9b8f8b2c8987713a46bc17d202db471fbf730a72e8a85d6e986bb344",
+  "pages": [
+    {
+      "page": 1,
+      "text": "FICTIONAL - TEST ONLY\n\nNeurology observation sheet\n\nConfirmed cerebral infarction.\n\nNumbness in the right hand for two hours.\n\nNo headache. Possible chronic kidney disease.\n\nGlucose 116 mg/dL\n"
+    }
+  ],
+  "source_review": {
+    "revision": 8,
+    "source_checked": true,
+    "complete": true,
+    "pages": [
+      {
+        "page": 1,
+        "text": "FICTIONAL - TEST ONLY\n\nNeurology observation sheet\n\nConfirmed cerebral infarction.\n\nNumbness in the right hand for two hours.\n\nNo headache. Possible chronic kidney disease.\n\nGlucose 116 mg/dL\n"
+      }
+    ]
+  },
+  "decisions": [
+    {
+      "revision": 0,
+      "fact_id": "f1",
+      "action": "verified",
+      "source_checked": true
+    },
+    {
+      "revision": 1,
+      "fact_id": "f2",
+      "action": "verified",
+      "source_checked": true
+    },
+    {
+      "revision": 2,
+      "fact_id": "f6",
+      "action": "verified",
+      "source_checked": true
+    },
+    {
+      "revision": 3,
+      "fact_id": "f8",
+      "action": "verified",
+      "source_checked": true,
+      "checked_fields": [
+        "flag",
+        "name",
+        "qualifier",
+        "reference_interval",
+        "reference_unit",
+        "unit",
+        "value"
+      ]
+    },
+    {
+      "revision": 4,
+      "fact_id": "f3",
+      "action": "verified",
+      "source_checked": true
+    },
+    {
+      "revision": 5,
+      "fact_id": "f4",
+      "action": "verified",
+      "source_checked": true
+    },
+    {
+      "revision": 6,
+      "fact_id": "f5",
+      "action": "verified",
+      "source_checked": true
+    },
+    {
+      "revision": 7,
+      "fact_id": "f7",
+      "action": "rejected",
+      "source_checked": true
+    }
+  ]
+}

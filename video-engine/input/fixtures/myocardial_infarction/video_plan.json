@@ -1,0 +1,291 @@
+{
+  "schema_version": "1.0",
+  "revision": 12,
+  "strategy": "template",
+  "fallback_reason": null,
+  "scenes": [
+    {
+      "scene_type": "documented_condition",
+      "title": {
+        "en": "Documented conditions",
+        "ar": "الحالات الموثقة"
+      },
+      "narration_en": "Let’s walk through what your report says. Your report lists myocardial infarction.",
+      "narration_ar": "لنراجع معًا ما ورد في تقريرك. يذكر تقريرك احتشاء عضلة القلب.",
+      "patient_fact_ids": [
+        "f1"
+      ],
+      "medical_evidence_ids": [],
+      "source_references": [
+        {
+          "source_id": "FINAL-03",
+          "page": 1,
+          "start": 65,
+          "end": 86,
+          "method": "pdf_text",
+          "document_sha256": "f4fcbce3fb4f5bfd904c8b54585852eea3e92e84583e281908333828516a6580"
+        }
+      ],
+      "anatomical_targets": [],
+      "comparison": null,
+      "scene_id": "scene-01",
+      "duration_seconds": 8,
+      "camera_instructions": "static_card",
+      "animation_instructions": "show_text",
+      "on_screen_text": {
+        "en": "myocardial infarction",
+        "ar": "احتشاء عضلة القلب"
+      },
+      "review_status": "requires_review"
+    },
+    {
+      "scene_type": "history",
+      "title": {
+        "en": "Past history",
+        "ar": "التاريخ المرضي السابق"
+      },
+      "narration_en": "The report lists Ischemic stroke in the past history.",
+      "narration_ar": "يتضمن التاريخ المرضي السابق السكتة الدماغية الإقفارية.",
+      "patient_fact_ids": [
+        "f10"
+      ],
+      "medical_evidence_ids": [],
+      "source_references": [
+        {
+          "source_id": "FINAL-03",
+          "page": 1,
+          "start": 154,
+          "end": 169,
+          "method": "pdf_text",
+          "document_sha256": "f4fcbce3fb4f5bfd904c8b54585852eea3e92e84583e281908333828516a6580"
+        }
+      ],
+      "anatomical_targets": [],
+      "comparison": null,
+      "scene_id": "scene-02",
+      "duration_seconds": 5,
+      "camera_instructions": "static_card",
+      "animation_instructions": "show_text",
+      "on_screen_text": {
+        "en": "Past history",
+        "ar": "التاريخ المرضي السابق"
+      },
+      "review_status": "requires_review"
+    },
+    {
+      "scene_type": "organ_function",
+      "title": {
+        "en": "How it normally works",
+        "ar": "كيف يعمل العضو عادةً"
+      },
+      "narration_en": "How does this organ work? The heart pumps blood around the body. Its muscle also needs a supply of oxygen.",
+      "narration_ar": "كيف يعمل هذا العضو عادةً؟ يضخ القلب الدم إلى أنحاء الجسم، وتحتاج عضلته أيضًا إلى الأكسجين.",
+      "patient_fact_ids": [],
+      "medical_evidence_ids": [
+        "myocardial_infarction.function"
+      ],
+      "source_references": [],
+      "anatomical_targets": [
+        "heart",
+        "coronary_arteries",
+        "myocardium"
+      ],
+      "comparison": null,
+      "scene_id": "scene-03",
+      "duration_seconds": 9,
+      "camera_instructions": "focus_semantic_targets",
+      "animation_instructions": "illustrate_normal_function",
+      "on_screen_text": {
+        "en": "How it normally works",
+        "ar": "كيف يعمل العضو عادةً"
+      },
+      "review_status": "requires_review"
+    },
+    {
+      "scene_type": "disease_mechanism",
+      "title": {
+        "en": "What can change",
+        "ar": "ما الذي قد يتغيّر"
+      },
+      "narration_en": "What can change? A myocardial infarction is also called a heart attack. Part of the heart muscle receives too little blood. An interruption in blood flow through a coronary artery can reduce the oxygen reaching the heart muscle.",
+      "narration_ar": "ما الذي قد يتغيّر بشكل عام؟ يُسمّى احتشاء عضلة القلب أيضًا نوبة قلبية. ويحدث عندما لا يصل ما يكفي من الدم إلى جزء من عضلة القلب. قد يؤدي انقطاع تدفق الدم عبر شريان تاجي إلى تقليل الأكسجين الواصل إلى عضلة القلب.",
+      "patient_fact_ids": [],
+      "medical_evidence_ids": [
+        "myocardial_infarction.definition",
+        "myocardial_infarction.mechanism"
+      ],
+      "source_references": [],
+      "anatomical_targets": [
+        "heart",
+        "coronary_arteries",
+        "myocardium"
+      ],
+      "comparison": null,
+      "scene_id": "scene-04",
+      "duration_seconds": 18,
+      "camera_instructions": "focus_semantic_targets",
+      "animation_instructions": "illustrate_general_mechanism",
+      "on_screen_text": {
+        "en": "What can change",
+        "ar": "ما الذي قد يتغيّر"
+      },
+      "review_status": "requires_review"
+    },
+    {
+      "scene_type": "symptom",
+      "title": {
+        "en": "Reported symptoms",
+        "ar": "الأعراض المذكورة"
+      },
+      "narration_en": "Your report notes severe chest pain in the chest radiating to the left arm for 30 minutes.",
+      "narration_ar": "ورد في التقرير ألم الصدر شديد في الصدر يمتد إلى الذراع الأيسر لمدة 30 دقيقة.",
+      "patient_fact_ids": [
+        "f5",
+        "f2",
+        "f4",
+        "f6",
+        "f9",
+        "f3"
+      ],
+      "medical_evidence_ids": [],
+      "source_references": [
+        {
+          "source_id": "FINAL-03",
+          "page": 1,
+          "start": 95,
+          "end": 105,
+          "method": "pdf_text",
+          "document_sha256": "f4fcbce3fb4f5bfd904c8b54585852eea3e92e84583e281908333828516a6580"
+        },
+        {
+          "source_id": "FINAL-03",
+          "page": 1,
+          "start": 88,
+          "end": 94,
+          "method": "pdf_text",
+          "document_sha256": "f4fcbce3fb4f5bfd904c8b54585852eea3e92e84583e281908333828516a6580"
+        },
+        {
+          "source_id": "FINAL-03",
+          "page": 1,
+          "start": 95,
+          "end": 100,
+          "method": "pdf_text",
+          "document_sha256": "f4fcbce3fb4f5bfd904c8b54585852eea3e92e84583e281908333828516a6580"
+        },
+        {
+          "source_id": "FINAL-03",
+          "page": 1,
+          "start": 106,
+          "end": 131,
+          "method": "pdf_text",
+          "document_sha256": "f4fcbce3fb4f5bfd904c8b54585852eea3e92e84583e281908333828516a6580"
+        },
+        {
+          "source_id": "FINAL-03",
+          "page": 1,
+          "start": 132,
+          "end": 146,
+          "method": "pdf_text",
+          "document_sha256": "f4fcbce3fb4f5bfd904c8b54585852eea3e92e84583e281908333828516a6580"
+        },
+        {
+          "source_id": "FINAL-03",
+          "page": 1,
+          "start": 95,
+          "end": 100,
+          "method": "pdf_text",
+          "document_sha256": "f4fcbce3fb4f5bfd904c8b54585852eea3e92e84583e281908333828516a6580"
+        }
+      ],
+      "anatomical_targets": [],
+      "comparison": null,
+      "scene_id": "scene-05",
+      "duration_seconds": 8,
+      "camera_instructions": "static_card",
+      "animation_instructions": "show_text",
+      "on_screen_text": {
+        "en": "Reported symptoms",
+        "ar": "الأعراض المذكورة"
+      },
+      "review_status": "requires_review"
+    },
+    {
+      "scene_type": "laboratory",
+      "title": {
+        "en": "Troponin I",
+        "ar": "التروبونين I"
+      },
+      "narration_en": "Now, your lab results. Troponin is a protein found mainly in heart muscle cells. The test measures its level in blood. Your troponin i was 38 nanograms per liter. That’s above the stated range of 0 to 16. That’s what your report records.",
+      "narration_ar": "لننتقل إلى نتائج الفحوص. التروبونين بروتين يوجد أساسًا في خلايا عضلة القلب، ويقيس الفحص مستواه في الدم. بلغت نتيجة فحص التروبونين I 38 نانوغرام لكل لتر. وهي أعلى من المجال المرجعي من 0 إلى 16. هذا ما ورد في تقريرك.",
+      "patient_fact_ids": [
+        "f11"
+      ],
+      "medical_evidence_ids": [
+        "lab.troponin"
+      ],
+      "source_references": [
+        {
+          "source_id": "FINAL-03",
+          "page": 1,
+          "start": 195,
+          "end": 222,
+          "method": "pdf_text",
+          "document_sha256": "f4fcbce3fb4f5bfd904c8b54585852eea3e92e84583e281908333828516a6580"
+        }
+      ],
+      "anatomical_targets": [
+        "myocardium"
+      ],
+      "comparison": "above",
+      "scene_id": "scene-06",
+      "duration_seconds": 19,
+      "camera_instructions": "focus_semantic_targets",
+      "animation_instructions": "highlight_targets",
+      "on_screen_text": {
+        "en": "Troponin I · 38 ng/L · 0–16",
+        "ar": "التروبونين I · 38 ng/L · 0–16"
+      },
+      "review_status": "requires_review"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "myocardial_infarction.function",
+      "url": "https://www.nhlbi.nih.gov/health/heart",
+      "publisher": "NHLBI",
+      "locator": "L93",
+      "excerpt": "pumps blood through your body",
+      "en": "The heart pumps blood around the body. Its muscle also needs a supply of oxygen.",
+      "ar": "يضخ القلب الدم إلى أنحاء الجسم، وتحتاج عضلته أيضًا إلى الأكسجين."
+    },
+    {
+      "id": "myocardial_infarction.definition",
+      "url": "https://www.cdc.gov/heart-disease/about/heart-attack.html",
+      "publisher": "CDC",
+      "locator": "L35",
+      "excerpt": "a part of the heart muscle doesn't get enough blood",
+      "en": "A myocardial infarction is also called a heart attack. Part of the heart muscle receives too little blood.",
+      "ar": "يُسمّى احتشاء عضلة القلب أيضًا نوبة قلبية. ويحدث عندما لا يصل ما يكفي من الدم إلى جزء من عضلة القلب."
+    },
+    {
+      "id": "myocardial_infarction.mechanism",
+      "url": "https://www.cdc.gov/heart-disease/about/heart-attack.html",
+      "publisher": "CDC",
+      "locator": "L39",
+      "excerpt": "a coronary artery that can stop blood flow to the heart muscle",
+      "en": "An interruption in blood flow through a coronary artery can reduce the oxygen reaching the heart muscle.",
+      "ar": "قد يؤدي انقطاع تدفق الدم عبر شريان تاجي إلى تقليل الأكسجين الواصل إلى عضلة القلب."
+    },
+    {
+      "id": "lab.troponin",
+      "url": "https://medlineplus.gov/lab-tests/troponin-test/",
+      "publisher": "MedlinePlus",
+      "locator": "L46",
+      "excerpt": "Troponin is a protein that's mostly found in the cells of your heart muscle.",
+      "en": "Troponin is a protein found mainly in heart muscle cells. The test measures its level in blood.",
+      "ar": "التروبونين بروتين يوجد أساسًا في خلايا عضلة القلب، ويقيس الفحص مستواه في الدم."
+    }
+  ],
+  "review_status": "requires_review"
+}

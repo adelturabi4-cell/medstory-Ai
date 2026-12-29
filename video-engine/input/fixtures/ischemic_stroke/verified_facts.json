@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "review_id": "fictional-ischemic_stroke",
+  "revision": 9,
+  "facts": [
+    {
+      "fact_id": "f1",
+      "state": "verified",
+      "label": "condition",
+      "text": "cerebral infarction",
+      "assertion": "documented",
+      "condition_id": "ischemic_stroke",
+      "measurement": null,
+      "symptom_id": null,
+      "source": {
+        "source_id": "FINAL-04",
+        "page": 1,
+        "start": 62,
+        "end": 81,
+        "method": "ocr",
+        "document_sha256": "f720248a9b8f8b2c8987713a46bc17d202db471fbf730a72e8a85d6e986bb344"
+      }
+    },
+    {
+      "fact_id": "f2",
+      "state": "verified",
+      "label": "symptom_type",
+      "text": "Numbness",
+      "assertion": "documented",
+      "condition_id": null,
+      "measurement": null,
+      "symptom_id": null,
+      "source": {
+        "source_id": "FINAL-04",
+        "page": 1,
+        "start": 84,
+        "end": 92,
+        "method": "ocr",
+        "document_sha256": "f720248a9b8f8b2c8987713a46bc17d202db471fbf730a72e8a85d6e986bb344"
+      }
+    },
+    {
+      "fact_id": "f3",
+      "state": "verified",
+      "label": "location",
+      "text": "right hand",
+      "assertion": "documented",
+      "condition_id": null,
+      "measurement": null,
+      "symptom_id": "f2",
+      "source": {
+        "source_id": "FINAL-04",
+        "page": 1,
+        "start": 100,
+        "end": 110,
+        "method": "ocr",
+        "document_sha256": "f720248a9b8f8b2c8987713a46bc17d202db471fbf730a72e8a85d6e986bb344"
+      }
+    },
+    {
+      "fact_id": "f4",
+      "state": "verified",
+      "label": "body_region",
+      "text": "hand",
+      "assertion": "documented",
+      "condition_id": null,
+      "measurement": null,
+      "symptom_id": "f2",
+      "source": {
+        "source_id": "FINAL-04",
+        "page": 1,
+        "start": 106,
+        "end": 110,
+        "method": "ocr",
+        "document_sha256": "f720248a9b8f8b2c8987713a46bc17d202db471fbf730a72e8a85d6e986bb344"
+      }
+    },
+    {
+      "fact_id": "f5",
+      "state": "verified",
+      "label": "duration",
+      "text": "for two hours",
+      "assertion": "documented",
+      "condition_id": null,
+      "measurement": null,
+      "symptom_id": "f2",
+      "source": {
+        "source_id": "FINAL-04",
+        "page": 1,
+        "start": 111,
+        "end": 124,
+        "method": "ocr",
+        "document_sha256": "f720248a9b8f8b2c8987713a46bc17d202db471fbf730a72e8a85d6e986bb344"
+      }
+    },
+    {
+      "fact_id": "f6",
+      "state": "verified",
+      "label": "symptom_type",
+      "text": "headache",
+      "assertion": "negated",
+      "condition_id": null,
+      "measurement": null,
+      "symptom_id": null,
+      "source": {
+        "source_id": "FINAL-04",
+        "page": 1,
+        "start": 130,
+        "end": 138,
+        "method": "ocr",
+        "document_sha256": "f720248a9b8f8b2c8987713a46bc17d202db471fbf730a72e8a85d6e986bb344"
+      }
+    },
+    {
+      "fact_id": "f8",
+      "state": "verified",
+      "label": "laboratory",
+      "text": null,
+      "assertion": null,
+      "condition_id": null,
+      "measurement": {
+        "name": "Glucose",
+        "value": "116",
+        "unit": "mg/dL",
+        "reference_interval": null,
+        "reference_unit": null,
+        "qualifier": null,
+        "flag": null
+      },
+      "symptom_id": null,
+      "source": {
+        "source_id": "FINAL-04",
+        "page": 1,
+        "start": 174,
+        "end": 191,
+        "method": "ocr",
+        "document_sha256": "f720248a9b8f8b2c8987713a46bc17d202db471fbf730a72e8a85d6e986bb344"
+      }
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0",
+  "review_id": "fictional-myocardial_infarction",
+  "revision": 12,
+  "facts": [
+    {
+      "fact_id": "f1",
+      "state": "verified",
+      "label": "condition",
+      "text": "myocardial infarction",
+      "assertion": "documented",
+      "condition_id": "myocardial_infarction",
+      "measurement": null,
+      "symptom_id": null,
+      "source": {
+        "source_id": "FINAL-03",
+        "page": 1,
+        "start": 65,
+        "end": 86,
+        "method": "pdf_text",
+        "document_sha256": "f4fcbce3fb4f5bfd904c8b54585852eea3e92e84583e281908333828516a6580"
+      }
+    },
+    {
+      "fact_id": "f2",
+      "state": "verified",
+      "label": "pain_severity",
+      "text": "Severe",
+      "assertion": "documented",
+      "condition_id": null,
+      "measurement": null,
+      "symptom_id": "f5",
+      "source": {
+        "source_id": "FINAL-03",
+        "page": 1,
+        "start": 88,
+        "end": 94,
+        "method": "pdf_text",
+        "document_sha256": "f4fcbce3fb4f5bfd904c8b54585852eea3e92e84583e281908333828516a6580"
+      }
+    },
+    {
+      "fact_id": "f3",
+      "state": "verified",
+      "label": "body_region",
+      "text": "chest",
+      "assertion": "documented",
+      "condition_id": null,
+      "measurement": null,
+      "symptom_id": "f5",
+      "source": {
+        "source_id": "FINAL-03",
+        "page": 1,
+        "start": 95,
+        "end": 100,
+        "method": "pdf_text",
+        "document_sha256": "f4fcbce3fb4f5bfd904c8b54585852eea3e92e84583e281908333828516a6580"
+      }
+    },
+    {
+      "fact_id": "f4",
+      "state": "verified",
+      "label": "location",
+      "text": "chest",
+      "assertion": "documented",
+      "condition_id": null,
+      "measurement": null,
+      "symptom_id": "f5",
+      "source": {
+        "source_id": "FINAL-03",
+        "page": 1,
+        "start": 95,
+        "end": 100,
+        "method": "pdf_text",
+        "document_sha256": "f4fcbce3fb4f5bfd904c8b54585852eea3e92e84583e281908333828516a6580"
+      }
+    },
+    {
+      "fact_id": "f5",
+      "state": "verified",
+      "label": "symptom_type",
+      "text": "chest pain",
+      "assertion": "documented",
+      "condition_id": null,
+      "measurement": null,
+      "symptom_id": null,
+      "source": {
+        "source_id": "FINAL-03",
+        "page": 1,
+        "start": 95,
+        "end": 105,
+        "method": "pdf_text",
+        "document_sha256": "f4fcbce3fb4f5bfd904c8b54585852eea3e92e84583e281908333828516a6580"
+      }
+    },
+    {
+      "fact_id": "f6",
+      "state": "verified",
+      "label": "spread",
+      "text": "radiating to the left arm",
+      "assertion": "documented",
+      "condition_id": null,
+      "measurement": null,
+      "symptom_id": "f5",
+      "source": {
+        "source_id": "FINAL-03",
+        "page": 1,
+        "start": 106,
+        "end": 131,
+        "method": "pdf_text",
+        "document_sha256": "f4fcbce3fb4f5bfd904c8b54585852eea3e92e84583e281908333828516a6580"
+      }
+    },
+    {
+      "fact_id": "f9",
+      "state": "verified",
+      "label": "duration",
+      "text": "for 30 minutes",
+      "assertion": "documented",
+      "condition_id": null,
+      "measurement": null,
+      "symptom_id": "f5",
+      "source": {
+        "source_id": "FINAL-03",
+        "page": 1,
+        "start": 132,
+        "end": 146,
+        "method": "pdf_text",
+        "document_sha256": "f4fcbce3fb4f5bfd904c8b54585852eea3e92e84583e281908333828516a6580"
+      }
+    },
+    {
+      "fact_id": "f10",
+      "state": "verified",
+      "label": "condition",
+      "text": "ischemic stroke",
+      "assertion": "historical",
+      "condition_id": "ischemic_stroke",
+      "measurement": null,
+      "symptom_id": null,
+      "source": {
+        "source_id": "FINAL-03",
+        "page": 1,
+        "start": 154,
+        "end": 169,
+        "method": "pdf_text",
+        "document_sha256": "f4fcbce3fb4f5bfd904c8b54585852eea3e92e84583e281908333828516a6580"
+      }
+    },
+    {
+      "fact_id": "f11",
+      "state": "verified",
+      "label": "laboratory",
+      "text": null,
+      "assertion": null,
+      "condition_id": null,
+      "measurement": {
+        "name": "Troponin I",
+        "value": "38",
+        "unit": "ng/L",
+        "reference_interval": [
+          "0",
+          "16"
+        ],
+        "reference_unit": null,
+        "qualifier": null,
+        "flag": null
+      },
+      "symptom_id": null,
+      "source": {
+        "source_id": "FINAL-03",
+        "page": 1,
+        "start": 195,
+        "end": 222,
+        "method": "pdf_text",
+        "document_sha256": "f4fcbce3fb4f5bfd904c8b54585852eea3e92e84583e281908333828516a6580"
+      }
+    }
+  ]
+}

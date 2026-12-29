@@ -1,0 +1,92 @@
+{
+  "fictional": true,
+  "simulated_review": true,
+  "clinical_validation": false,
+  "source_id": "DEMO-042",
+  "sha256": "8417dba825e9a532897062c928cbb568ece9b93ff65a8e62c22e48f010b3876e",
+  "pages": [
+    {
+      "page": 1,
+      "text": "FICTIONAL REPORT - TEST ONLY\nEmergency department findings\nConfirmed myocardial infarction and ischemic stroke.\nNausea for two hours. No headache.\nPotassium 4.3 mmol/L (3.6 - 5.2)\nTroponin I 27 ng/L (0 - 15)\nFollow up with your clinician.\n"
+    }
+  ],
+  "source_review": {
+    "revision": 0,
+    "complete": true,
+    "source_checked": true,
+    "pages": [
+      {
+        "page": 1,
+        "text": "FICTIONAL REPORT - TEST ONLY\nEmergency department findings\nConfirmed myocardial infarction and ischemic stroke.\nNausea for two hours. No headache.\nPotassium 4.3 mmol/L (3.6 - 5.2)\nTroponin I 27 ng/L (0 - 15)\nFollow up with your clinician.\n"
+      }
+    ]
+  },
+  "decisions": [
+    {
+      "revision": 1,
+      "fact_id": "f1",
+      "action": "verified",
+      "source_checked": true
+    },
+    {
+      "revision": 2,
+      "fact_id": "f2",
+      "action": "verified",
+      "source_checked": true
+    },
+    {
+      "revision": 3,
+      "fact_id": "f3",
+      "action": "verified",
+      "source_checked": true
+    },
+    {
+      "revision": 4,
+      "fact_id": "f5",
+      "action": "verified",
+      "source_checked": true
+    },
+    {
+      "revision": 5,
+      "fact_id": "f6",
+      "action": "verified",
+      "source_checked": true,
+      "checked_fields": [
+        "flag",
+        "name",
+        "qualifier",
+        "reference_interval",
+        "reference_unit",
+        "unit",
+        "value"
+      ]
+    },
+    {
+      "revision": 6,
+      "fact_id": "f7",
+      "action": "verified",
+      "source_checked": true,
+      "checked_fields": [
+        "flag",
+        "name",
+        "qualifier",
+        "reference_interval",
+        "reference_unit",
+        "unit",
+        "value"
+      ]
+    },
+    {
+      "revision": 7,
+      "fact_id": "f8",
+      "action": "verified",
+      "source_checked": true
+    },
+    {
+      "revision": 8,
+      "fact_id": "f4",
+      "action": "verified",
+      "source_checked": true
+    }
+  ]
+}

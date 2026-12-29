@@ -1,0 +1,1043 @@
+{
+  "version": "2",
+  "synthetic": true,
+  "records": [
+    {
+      "id": "demo-0",
+      "group_id": "fiction-0",
+      "source_id": "source-0",
+      "source_kind": "document",
+      "language": "en",
+      "text": "Lower back pain 7/10 for two days radiating to my left leg.",
+      "spans": [
+        {
+          "label": "body_region",
+          "start": 6,
+          "end": 10,
+          "text": "back"
+        },
+        {
+          "label": "symptom_type",
+          "start": 11,
+          "end": 15,
+          "text": "pain"
+        },
+        {
+          "label": "location",
+          "start": 0,
+          "end": 10,
+          "text": "Lower back"
+        },
+        {
+          "label": "pain_severity",
+          "start": 16,
+          "end": 20,
+          "text": "7/10"
+        },
+        {
+          "label": "duration",
+          "start": 21,
+          "end": 33,
+          "text": "for two days"
+        },
+        {
+          "label": "spread",
+          "start": 34,
+          "end": 58,
+          "text": "radiating to my left leg"
+        }
+      ],
+      "template_id": "scenario-0"
+    },
+    {
+      "id": "demo-1",
+      "group_id": "fiction-1",
+      "source_id": "source-1",
+      "source_kind": "patient",
+      "language": "ar",
+      "text": "ألم شديد في أسفل الظهر منذ يومين يمتد إلى الساق اليسرى.",
+      "spans": [
+        {
+          "label": "body_region",
+          "start": 17,
+          "end": 22,
+          "text": "الظهر"
+        },
+        {
+          "label": "symptom_type",
+          "start": 0,
+          "end": 3,
+          "text": "ألم"
+        },
+        {
+          "label": "location",
+          "start": 12,
+          "end": 22,
+          "text": "أسفل الظهر"
+        },
+        {
+          "label": "pain_severity",
+          "start": 4,
+          "end": 8,
+          "text": "شديد"
+        },
+        {
+          "label": "duration",
+          "start": 23,
+          "end": 32,
+          "text": "منذ يومين"
+        },
+        {
+          "label": "spread",
+          "start": 33,
+          "end": 54,
+          "text": "يمتد إلى الساق اليسرى"
+        }
+      ],
+      "template_id": "scenario-0"
+    },
+    {
+      "id": "demo-2",
+      "group_id": "fiction-2",
+      "source_id": "source-2",
+      "source_kind": "patient",
+      "language": "en",
+      "text": "Mild pain in my right knee for a week.",
+      "spans": [
+        {
+          "label": "body_region",
+          "start": 22,
+          "end": 26,
+          "text": "knee"
+        },
+        {
+          "label": "symptom_type",
+          "start": 5,
+          "end": 9,
+          "text": "pain"
+        },
+        {
+          "label": "location",
+          "start": 16,
+          "end": 26,
+          "text": "right knee"
+        },
+        {
+          "label": "pain_severity",
+          "start": 0,
+          "end": 4,
+          "text": "Mild"
+        },
+        {
+          "label": "duration",
+          "start": 27,
+          "end": 37,
+          "text": "for a week"
+        }
+      ],
+      "template_id": "scenario-1"
+    },
+    {
+      "id": "demo-3",
+      "group_id": "fiction-3",
+      "source_id": "source-3",
+      "source_kind": "document",
+      "language": "ar",
+      "text": "ألم في الركبة اليمنى بدرجة ٤/١٠ منذ أسبوع.",
+      "spans": [
+        {
+          "label": "body_region",
+          "start": 7,
+          "end": 13,
+          "text": "الركبة"
+        },
+        {
+          "label": "symptom_type",
+          "start": 0,
+          "end": 3,
+          "text": "ألم"
+        },
+        {
+          "label": "location",
+          "start": 7,
+          "end": 20,
+          "text": "الركبة اليمنى"
+        },
+        {
+          "label": "pain_severity",
+          "start": 27,
+          "end": 31,
+          "text": "٤/١٠"
+        },
+        {
+          "label": "duration",
+          "start": 32,
+          "end": 41,
+          "text": "منذ أسبوع"
+        }
+      ],
+      "template_id": "scenario-1"
+    },
+    {
+      "id": "demo-4",
+      "group_id": "fiction-4",
+      "source_id": "source-4",
+      "source_kind": "patient",
+      "language": "en",
+      "text": "Tingling in the left hand for 3 hours.",
+      "spans": [
+        {
+          "label": "body_region",
+          "start": 21,
+          "end": 25,
+          "text": "hand"
+        },
+        {
+          "label": "symptom_type",
+          "start": 0,
+          "end": 8,
+          "text": "Tingling"
+        },
+        {
+          "label": "location",
+          "start": 16,
+          "end": 25,
+          "text": "left hand"
+        },
+        {
+          "label": "duration",
+          "start": 26,
+          "end": 37,
+          "text": "for 3 hours"
+        }
+      ],
+      "template_id": "scenario-2"
+    },
+    {
+      "id": "demo-5",
+      "group_id": "fiction-5",
+      "source_id": "source-5",
+      "source_kind": "patient",
+      "language": "ar",
+      "text": "تنميل في اليد اليسرى منذ ثلاث ساعات.",
+      "spans": [
+        {
+          "label": "body_region",
+          "start": 9,
+          "end": 13,
+          "text": "اليد"
+        },
+        {
+          "label": "symptom_type",
+          "start": 0,
+          "end": 5,
+          "text": "تنميل"
+        },
+        {
+          "label": "location",
+          "start": 9,
+          "end": 20,
+          "text": "اليد اليسرى"
+        },
+        {
+          "label": "duration",
+          "start": 21,
+          "end": 35,
+          "text": "منذ ثلاث ساعات"
+        }
+      ],
+      "template_id": "scenario-2"
+    },
+    {
+      "id": "demo-6",
+      "group_id": "fiction-6",
+      "source_id": "source-6",
+      "source_kind": "document",
+      "language": "en",
+      "text": "Neck pain spreading to the shoulder.",
+      "spans": [
+        {
+          "label": "body_region",
+          "start": 0,
+          "end": 4,
+          "text": "Neck"
+        },
+        {
+          "label": "symptom_type",
+          "start": 5,
+          "end": 9,
+          "text": "pain"
+        },
+        {
+          "label": "location",
+          "start": 0,
+          "end": 4,
+          "text": "Neck"
+        },
+        {
+          "label": "spread",
+          "start": 10,
+          "end": 35,
+          "text": "spreading to the shoulder"
+        }
+      ],
+      "template_id": "scenario-3"
+    },
+    {
+      "id": "demo-7",
+      "group_id": "fiction-7",
+      "source_id": "source-7",
+      "source_kind": "patient",
+      "language": "ar",
+      "text": "ألم في الرقبة ينتشر إلى الكتف.",
+      "spans": [
+        {
+          "label": "body_region",
+          "start": 7,
+          "end": 13,
+          "text": "الرقبة"
+        },
+        {
+          "label": "symptom_type",
+          "start": 0,
+          "end": 3,
+          "text": "ألم"
+        },
+        {
+          "label": "location",
+          "start": 7,
+          "end": 13,
+          "text": "الرقبة"
+        },
+        {
+          "label": "spread",
+          "start": 14,
+          "end": 29,
+          "text": "ينتشر إلى الكتف"
+        }
+      ],
+      "template_id": "scenario-3"
+    },
+    {
+      "id": "demo-8",
+      "group_id": "fiction-8",
+      "source_id": "source-8",
+      "source_kind": "patient",
+      "language": "en",
+      "text": "Visit recorded.",
+      "spans": [],
+      "template_id": "scenario-4"
+    },
+    {
+      "id": "demo-9",
+      "group_id": "fiction-9",
+      "source_id": "source-9",
+      "source_kind": "document",
+      "language": "ar",
+      "text": "موعد مراجعة.",
+      "spans": [],
+      "template_id": "scenario-4"
+    },
+    {
+      "id": "demo-10",
+      "group_id": "fiction-10",
+      "source_id": "source-10",
+      "source_kind": "patient",
+      "language": "en",
+      "text": "Possible numbness in my right arm.",
+      "spans": [
+        {
+          "label": "body_region",
+          "start": 30,
+          "end": 33,
+          "text": "arm"
+        },
+        {
+          "label": "symptom_type",
+          "start": 9,
+          "end": 17,
+          "text": "numbness"
+        },
+        {
+          "label": "location",
+          "start": 24,
+          "end": 33,
+          "text": "right arm"
+        }
+      ],
+      "template_id": "scenario-5"
+    },
+    {
+      "id": "demo-11",
+      "group_id": "fiction-11",
+      "source_id": "source-11",
+      "source_kind": "patient",
+      "language": "ar",
+      "text": "ربما يوجد خدر في الذراع الأيمن.",
+      "spans": [
+        {
+          "label": "body_region",
+          "start": 17,
+          "end": 23,
+          "text": "الذراع"
+        },
+        {
+          "label": "symptom_type",
+          "start": 10,
+          "end": 13,
+          "text": "خدر"
+        },
+        {
+          "label": "location",
+          "start": 17,
+          "end": 30,
+          "text": "الذراع الأيمن"
+        }
+      ],
+      "template_id": "scenario-5"
+    },
+    {
+      "id": "demo-12",
+      "group_id": "fiction-12",
+      "source_id": "source-12",
+      "source_kind": "document",
+      "language": "en",
+      "text": "No chest pain.",
+      "spans": [
+        {
+          "label": "body_region",
+          "start": 3,
+          "end": 8,
+          "text": "chest"
+        },
+        {
+          "label": "symptom_type",
+          "start": 9,
+          "end": 13,
+          "text": "pain"
+        },
+        {
+          "label": "location",
+          "start": 3,
+          "end": 8,
+          "text": "chest"
+        }
+      ],
+      "template_id": "scenario-6"
+    },
+    {
+      "id": "demo-13",
+      "group_id": "fiction-13",
+      "source_id": "source-13",
+      "source_kind": "patient",
+      "language": "ar",
+      "text": "لا يوجد ألم في الصدر.",
+      "spans": [
+        {
+          "label": "body_region",
+          "start": 15,
+          "end": 20,
+          "text": "الصدر"
+        },
+        {
+          "label": "symptom_type",
+          "start": 8,
+          "end": 11,
+          "text": "ألم"
+        },
+        {
+          "label": "location",
+          "start": 15,
+          "end": 20,
+          "text": "الصدر"
+        }
+      ],
+      "template_id": "scenario-6"
+    },
+    {
+      "id": "demo-14",
+      "group_id": "fiction-14",
+      "source_id": "source-14",
+      "source_kind": "patient",
+      "language": "mixed",
+      "text": "ألم في الظهر 5/10 for two days.",
+      "spans": [
+        {
+          "label": "body_region",
+          "start": 7,
+          "end": 12,
+          "text": "الظهر"
+        },
+        {
+          "label": "symptom_type",
+          "start": 0,
+          "end": 3,
+          "text": "ألم"
+        },
+        {
+          "label": "location",
+          "start": 7,
+          "end": 12,
+          "text": "الظهر"
+        },
+        {
+          "label": "pain_severity",
+          "start": 13,
+          "end": 17,
+          "text": "5/10"
+        },
+        {
+          "label": "duration",
+          "start": 18,
+          "end": 30,
+          "text": "for two days"
+        }
+      ],
+      "template_id": "scenario-0"
+    },
+    {
+      "id": "demo-15",
+      "group_id": "fiction-15",
+      "source_id": "source-15",
+      "source_kind": "document",
+      "language": "en",
+      "text": "Severe pain in the left shoulder since yesterday radiates to the arm.",
+      "spans": [
+        {
+          "label": "body_region",
+          "start": 24,
+          "end": 32,
+          "text": "shoulder"
+        },
+        {
+          "label": "symptom_type",
+          "start": 7,
+          "end": 11,
+          "text": "pain"
+        },
+        {
+          "label": "location",
+          "start": 19,
+          "end": 32,
+          "text": "left shoulder"
+        },
+        {
+          "label": "pain_severity",
+          "start": 0,
+          "end": 6,
+          "text": "Severe"
+        },
+        {
+          "label": "duration",
+          "start": 33,
+          "end": 48,
+          "text": "since yesterday"
+        },
+        {
+          "label": "spread",
+          "start": 49,
+          "end": 68,
+          "text": "radiates to the arm"
+        }
+      ],
+      "template_id": "scenario-7"
+    },
+    {
+      "id": "demo-16",
+      "group_id": "fiction-16",
+      "source_id": "source-16",
+      "source_kind": "patient",
+      "language": "ar",
+      "text": "ألم خفيف في الكتف الأيسر منذ أمس يمتد إلى الذراع.",
+      "spans": [
+        {
+          "label": "body_region",
+          "start": 12,
+          "end": 17,
+          "text": "الكتف"
+        },
+        {
+          "label": "symptom_type",
+          "start": 0,
+          "end": 3,
+          "text": "ألم"
+        },
+        {
+          "label": "location",
+          "start": 12,
+          "end": 24,
+          "text": "الكتف الأيسر"
+        },
+        {
+          "label": "pain_severity",
+          "start": 4,
+          "end": 8,
+          "text": "خفيف"
+        },
+        {
+          "label": "duration",
+          "start": 25,
+          "end": 32,
+          "text": "منذ أمس"
+        },
+        {
+          "label": "spread",
+          "start": 33,
+          "end": 48,
+          "text": "يمتد إلى الذراع"
+        }
+      ],
+      "template_id": "scenario-7"
+    },
+    {
+      "id": "demo-17",
+      "group_id": "fiction-17",
+      "source_id": "source-17",
+      "source_kind": "patient",
+      "language": "en",
+      "text": "Headache for two hours.",
+      "spans": [
+        {
+          "label": "symptom_type",
+          "start": 0,
+          "end": 8,
+          "text": "Headache"
+        },
+        {
+          "label": "duration",
+          "start": 9,
+          "end": 22,
+          "text": "for two hours"
+        }
+      ]
+    },
+    {
+      "id": "demo-18",
+      "group_id": "fiction-18",
+      "source_id": "source-18",
+      "source_kind": "document",
+      "language": "en",
+      "text": "2025-03-04 Brain MRI: possible cerebral infarction. Left arm weakness.",
+      "spans": [
+        {
+          "label": "condition",
+          "text": "cerebral infarction",
+          "condition_id": "ischemic_stroke",
+          "start": 31,
+          "end": 50
+        },
+        {
+          "label": "body_region",
+          "text": "arm",
+          "start": 57,
+          "end": 60
+        },
+        {
+          "label": "symptom_type",
+          "text": "weakness",
+          "start": 61,
+          "end": 69
+        },
+        {
+          "label": "location",
+          "text": "Left arm",
+          "start": 52,
+          "end": 60
+        }
+      ],
+      "template_id": "scenario-8"
+    },
+    {
+      "id": "demo-19",
+      "group_id": "fiction-19",
+      "source_id": "source-19",
+      "source_kind": "document",
+      "language": "ar",
+      "text": "اشتباه في سكتة دماغية إقفارية. ضعف في الذراع الأيسر.",
+      "spans": [
+        {
+          "label": "condition",
+          "text": "سكتة دماغية إقفارية",
+          "condition_id": "ischemic_stroke",
+          "start": 10,
+          "end": 29
+        },
+        {
+          "label": "body_region",
+          "text": "الذراع",
+          "start": 38,
+          "end": 44
+        },
+        {
+          "label": "symptom_type",
+          "text": "ضعف",
+          "start": 31,
+          "end": 34
+        },
+        {
+          "label": "location",
+          "text": "الذراع الأيسر",
+          "start": 38,
+          "end": 51
+        }
+      ],
+      "template_id": "scenario-8"
+    },
+    {
+      "id": "demo-20",
+      "group_id": "fiction-20",
+      "source_id": "source-20",
+      "source_kind": "document",
+      "language": "en",
+      "text": "No ischemic stroke on this report.",
+      "spans": [
+        {
+          "label": "condition",
+          "text": "ischemic stroke",
+          "condition_id": "ischemic_stroke",
+          "start": 3,
+          "end": 18
+        }
+      ]
+    },
+    {
+      "id": "demo-21",
+      "group_id": "fiction-21",
+      "source_id": "source-21",
+      "source_kind": "document",
+      "language": "ar",
+      "text": "التقرير يذكر احتشاء دماغي.",
+      "spans": [
+        {
+          "label": "condition",
+          "text": "احتشاء دماغي",
+          "condition_id": "ischemic_stroke",
+          "start": 13,
+          "end": 25
+        }
+      ]
+    },
+    {
+      "id": "demo-22",
+      "group_id": "fiction-22",
+      "source_id": "source-22",
+      "source_kind": "document",
+      "language": "en",
+      "text": "History of myocardial infarction. Chest pain 6/10 radiating to left arm.",
+      "spans": [
+        {
+          "label": "condition",
+          "text": "myocardial infarction",
+          "condition_id": "myocardial_infarction",
+          "start": 11,
+          "end": 32
+        },
+        {
+          "label": "body_region",
+          "text": "Chest",
+          "start": 34,
+          "end": 39
+        },
+        {
+          "label": "symptom_type",
+          "text": "pain",
+          "start": 40,
+          "end": 44
+        },
+        {
+          "label": "location",
+          "text": "Chest",
+          "start": 34,
+          "end": 39
+        },
+        {
+          "label": "pain_severity",
+          "text": "6/10",
+          "start": 45,
+          "end": 49
+        },
+        {
+          "label": "spread",
+          "text": "radiating to left arm",
+          "start": 50,
+          "end": 71
+        }
+      ]
+    },
+    {
+      "id": "demo-23",
+      "group_id": "fiction-23",
+      "source_id": "source-23",
+      "source_kind": "document",
+      "language": "ar",
+      "text": "لا يوجد احتشاء عضلة القلب. ألم في الصدر منذ ساعتين.",
+      "spans": [
+        {
+          "label": "condition",
+          "text": "احتشاء عضلة القلب",
+          "condition_id": "myocardial_infarction",
+          "start": 8,
+          "end": 25
+        },
+        {
+          "label": "body_region",
+          "text": "الصدر",
+          "start": 34,
+          "end": 39
+        },
+        {
+          "label": "symptom_type",
+          "text": "ألم",
+          "start": 27,
+          "end": 30
+        },
+        {
+          "label": "location",
+          "text": "الصدر",
+          "start": 34,
+          "end": 39
+        },
+        {
+          "label": "duration",
+          "text": "منذ ساعتين",
+          "start": 40,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "demo-24",
+      "group_id": "fiction-24",
+      "source_id": "source-24",
+      "source_kind": "document",
+      "language": "en",
+      "text": "2025-04-01 ECG reviewed. Heart attack ruled out.",
+      "spans": [
+        {
+          "label": "condition",
+          "text": "Heart attack",
+          "condition_id": "myocardial_infarction",
+          "start": 25,
+          "end": 37
+        }
+      ]
+    },
+    {
+      "id": "demo-25",
+      "group_id": "fiction-25",
+      "source_id": "source-25",
+      "source_kind": "document",
+      "language": "ar",
+      "text": "نوبة قلبية سابقة.",
+      "spans": [
+        {
+          "label": "condition",
+          "text": "نوبة قلبية",
+          "condition_id": "myocardial_infarction",
+          "start": 0,
+          "end": 10
+        }
+      ]
+    },
+    {
+      "id": "demo-26",
+      "group_id": "fiction-26",
+      "source_id": "source-26",
+      "source_kind": "document",
+      "language": "en",
+      "text": "Chronic kidney disease. Swelling in the ankles.",
+      "spans": [
+        {
+          "label": "condition",
+          "text": "Chronic kidney disease",
+          "condition_id": "ckd",
+          "start": 0,
+          "end": 22
+        },
+        {
+          "label": "body_region",
+          "text": "ankles",
+          "start": 40,
+          "end": 46
+        },
+        {
+          "label": "symptom_type",
+          "text": "Swelling",
+          "start": 24,
+          "end": 32
+        },
+        {
+          "label": "location",
+          "text": "ankles",
+          "start": 40,
+          "end": 46
+        }
+      ],
+      "template_id": "scenario-9"
+    },
+    {
+      "id": "demo-27",
+      "group_id": "fiction-27",
+      "source_id": "source-27",
+      "source_kind": "document",
+      "language": "ar",
+      "text": "مرض الكلى المزمن. تورم في القدمين.",
+      "spans": [
+        {
+          "label": "condition",
+          "text": "مرض الكلى المزمن",
+          "condition_id": "ckd",
+          "start": 0,
+          "end": 16
+        },
+        {
+          "label": "body_region",
+          "text": "القدمين",
+          "start": 26,
+          "end": 33
+        },
+        {
+          "label": "symptom_type",
+          "text": "تورم",
+          "start": 18,
+          "end": 22
+        },
+        {
+          "label": "location",
+          "text": "القدمين",
+          "start": 26,
+          "end": 33
+        }
+      ],
+      "template_id": "scenario-9"
+    },
+    {
+      "id": "demo-28",
+      "group_id": "fiction-28",
+      "source_id": "source-28",
+      "source_kind": "document",
+      "language": "en",
+      "text": "CKD review. eGFR 48 mL/min/1.73m².",
+      "spans": [
+        {
+          "label": "condition",
+          "text": "CKD",
+          "condition_id": "ckd",
+          "start": 0,
+          "end": 3
+        }
+      ]
+    },
+    {
+      "id": "demo-29",
+      "group_id": "fiction-29",
+      "source_id": "source-29",
+      "source_kind": "document",
+      "language": "ar",
+      "text": "تاريخ عائلي من المرض الكلوي المزمن.",
+      "spans": [
+        {
+          "label": "condition",
+          "text": "المرض الكلوي المزمن",
+          "condition_id": "ckd",
+          "start": 15,
+          "end": 34
+        }
+      ]
+    },
+    {
+      "id": "demo-30",
+      "group_id": "fiction-30",
+      "source_id": "source-30",
+      "source_kind": "document",
+      "language": "en",
+      "text": "Type 2 diabetes mellitus. Frequent urination for two weeks.",
+      "spans": [
+        {
+          "label": "condition",
+          "text": "Type 2 diabetes mellitus",
+          "condition_id": "t2d",
+          "start": 0,
+          "end": 24
+        },
+        {
+          "label": "symptom_type",
+          "text": "Frequent urination",
+          "start": 26,
+          "end": 44
+        },
+        {
+          "label": "duration",
+          "text": "for two weeks",
+          "start": 45,
+          "end": 58
+        }
+      ],
+      "template_id": "scenario-10"
+    },
+    {
+      "id": "demo-31",
+      "group_id": "fiction-31",
+      "source_id": "source-31",
+      "source_kind": "document",
+      "language": "ar",
+      "text": "السكري من النوع الثاني. عطش منذ أسبوعين.",
+      "spans": [
+        {
+          "label": "condition",
+          "text": "السكري من النوع الثاني",
+          "condition_id": "t2d",
+          "start": 0,
+          "end": 22
+        },
+        {
+          "label": "symptom_type",
+          "text": "عطش",
+          "start": 24,
+          "end": 27
+        },
+        {
+          "label": "duration",
+          "text": "منذ أسبوعين",
+          "start": 28,
+          "end": 39
+        }
+      ],
+      "template_id": "scenario-10"
+    },
+    {
+      "id": "demo-32",
+      "group_id": "fiction-32",
+      "source_id": "source-32",
+      "source_kind": "document",
+      "language": "en",
+      "text": "Family history of T2D. HbA1c 5.4%.",
+      "spans": [
+        {
+          "label": "condition",
+          "text": "T2D",
+          "condition_id": "t2d",
+          "start": 18,
+          "end": 21
+        }
+      ]
+    },
+    {
+      "id": "demo-33",
+      "group_id": "fiction-33",
+      "source_id": "source-33",
+      "source_kind": "document",
+      "language": "ar",
+      "text": "مراجعة داء السكري من النوع الثاني.",
+      "spans": [
+        {
+          "label": "condition",
+          "text": "داء السكري من النوع الثاني",
+          "condition_id": "t2d",
+          "start": 7,
+          "end": 33
+        }
+      ]
+    }
+  ]
+}

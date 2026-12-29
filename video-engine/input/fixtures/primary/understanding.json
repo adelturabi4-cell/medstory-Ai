@@ -1,0 +1,696 @@
+{
+  "schema_version": "1.0",
+  "revision": 29,
+  "summary": {
+    "en": "Recorded date — 2025-11-18\nDocumented condition — Your report documents Type 2 diabetes mellitus.\nDocumented condition — Your report documents Chronic kidney disease.\nReported symptoms — Your report notes fatigue. Duration — for three weeks.\nReported symptoms — Your report notes tingling. Location — both feet. Duration — for ten days.\nReported symptoms — Your report notes burning pain. Severity — Mild. Location — soles of both feet. Pain score — 3/10. Duration — for five days.\nReported as absent — The report explicitly denies chest pain.\nReported as absent — The report explicitly denies shortness of breath.\nHbA1c — 8.2 %. This is above the stated reference interval of 4.0–5.6.\nFasting glucose — 155 mg/dL. This is above the stated reference interval of 70–99.\nSerum creatinine — 1.8 mg/dL. This is above the stated reference interval of 0.7–1.3.\neGFR — 43 mL/min/1.73 m2. No reference interval was provided.\nPotassium — 4.7 mmol/L. This is within the stated reference interval of 3.5–5.1.\nRecorded follow-up — Review the recorded laboratory results with the treating clinician.",
+    "ar": "التاريخ المذكور — 2025-11-18\nحالة موثقة — يوثّق تقريرك داء السكري من النوع الثاني.\nحالة موثقة — يوثّق تقريرك مرض الكلى المزمن.\nالأعراض المذكورة — ورد في تقريرك تعب. المدة — لمدة ثلاثة أسابيع.\nالأعراض المذكورة — ورد في تقريرك تنميل. الموقع — القدمان. المدة — لمدة عشرة أيام.\nالأعراض المذكورة — ورد في تقريرك ألم حارق. الشدة — خفيف. الموقع — باطن القدمين. درجة الألم — 3/10. المدة — لمدة خمسة أيام.\nما ورد نفيه — ينفي التقرير وجود ألم الصدر.\nما ورد نفيه — ينفي التقرير وجود ضيق التنفس.\nالسكر التراكمي — 8.2 %. هذه القيمة أعلى من المجال المرجعي المذكور 4.0–5.6.\nسكر الدم الصائم — 155 mg/dL. هذه القيمة أعلى من المجال المرجعي المذكور 70–99.\nكرياتينين المصل — 1.8 mg/dL. هذه القيمة أعلى من المجال المرجعي المذكور 0.7–1.3.\nمعدل الترشيح الكبيبي المقدر — 43 mL/min/1.73 m2. لم يُذكر مجال مرجعي.\nالبوتاسيوم — 4.7 mmol/L. هذه القيمة ضمن المجال المرجعي المذكور 3.5–5.1.\nالمتابعة المذكورة — راجع نتائج المختبر المسجلة مع الطبيب المعالج."
+  },
+  "statements": [
+    {
+      "scene_type": "date",
+      "title": {
+        "en": "Recorded date",
+        "ar": "التاريخ المذكور"
+      },
+      "narration_en": "2025-11-18",
+      "narration_ar": "2025-11-18",
+      "patient_fact_ids": [
+        "f27"
+      ],
+      "medical_evidence_ids": [],
+      "source_references": [
+        {
+          "source_id": "DEMO-EN-021-SIMULATION",
+          "page": 1,
+          "start": 133,
+          "end": 143,
+          "method": "pdf_text",
+          "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+        }
+      ],
+      "anatomical_targets": [],
+      "comparison": null
+    },
+    {
+      "scene_type": "documented_condition",
+      "title": {
+        "en": "Documented condition",
+        "ar": "حالة موثقة"
+      },
+      "narration_en": "Your report documents Type 2 diabetes mellitus.",
+      "narration_ar": "يوثّق تقريرك داء السكري من النوع الثاني.",
+      "patient_fact_ids": [
+        "f1"
+      ],
+      "medical_evidence_ids": [],
+      "source_references": [
+        {
+          "source_id": "DEMO-EN-021-SIMULATION",
+          "page": 1,
+          "start": 210,
+          "end": 234,
+          "method": "pdf_text",
+          "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+        }
+      ],
+      "anatomical_targets": [],
+      "comparison": null
+    },
+    {
+      "scene_type": "organ_function",
+      "title": {
+        "en": "How it normally works",
+        "ar": "كيف يعمل العضو عادةً"
+      },
+      "narration_en": "The pancreas makes insulin. Insulin helps sugar move from the blood into cells for energy.",
+      "narration_ar": "ينتج البنكرياس الإنسولين، وهو هرمون يساعد السكر على الانتقال من الدم إلى الخلايا لتوفير الطاقة.",
+      "patient_fact_ids": [],
+      "medical_evidence_ids": [
+        "t2d.function"
+      ],
+      "source_references": [],
+      "anatomical_targets": [
+        "pancreas",
+        "bloodstream",
+        "cells"
+      ],
+      "comparison": null
+    },
+    {
+      "scene_type": "disease_mechanism",
+      "title": {
+        "en": "What can change",
+        "ar": "ما الذي قد يتغيّر"
+      },
+      "narration_en": "Type 2 diabetes involves problems using insulin or making enough of it. When insulin works less effectively, more sugar can remain in the blood.",
+      "narration_ar": "في السكري من النوع الثاني، لا يستخدم الجسم الإنسولين بكفاءة أو لا ينتج ما يكفي منه. عندما تقل فعالية الإنسولين، قد يبقى المزيد من السكر في الدم.",
+      "patient_fact_ids": [],
+      "medical_evidence_ids": [
+        "t2d.definition",
+        "t2d.mechanism"
+      ],
+      "source_references": [],
+      "anatomical_targets": [
+        "pancreas",
+        "bloodstream",
+        "cells"
+      ],
+      "comparison": null
+    },
+    {
+      "scene_type": "documented_condition",
+      "title": {
+        "en": "Documented condition",
+        "ar": "حالة موثقة"
+      },
+      "narration_en": "Your report documents Chronic kidney disease.",
+      "narration_ar": "يوثّق تقريرك مرض الكلى المزمن.",
+      "patient_fact_ids": [
+        "f2"
+      ],
+      "medical_evidence_ids": [],
+      "source_references": [
+        {
+          "source_id": "DEMO-EN-021-SIMULATION",
+          "page": 1,
+          "start": 239,
+          "end": 261,
+          "method": "pdf_text",
+          "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+        }
+      ],
+      "anatomical_targets": [],
+      "comparison": null
+    },
+    {
+      "scene_type": "organ_function",
+      "title": {
+        "en": "How it normally works",
+        "ar": "كيف يعمل العضو عادةً"
+      },
+      "narration_en": "The kidneys filter the blood, removing waste and extra fluid.",
+      "narration_ar": "تصفّي الكليتان الدم وتزيلان الفضلات والسوائل الزائدة.",
+      "patient_fact_ids": [],
+      "medical_evidence_ids": [
+        "ckd.function"
+      ],
+      "source_references": [],
+      "anatomical_targets": [
+        "kidneys",
+        "nephrons"
+      ],
+      "comparison": null
+    },
+    {
+      "scene_type": "disease_mechanism",
+      "title": {
+        "en": "What can change",
+        "ar": "ما الذي قد يتغيّر"
+      },
+      "narration_en": "Chronic kidney disease is a long-term problem with the kidneys’ ability to filter blood. When kidney filtering is reduced, waste and extra fluid can build up.",
+      "narration_ar": "مرض الكلى المزمن مشكلة طويلة الأمد تؤثر في قدرة الكليتين على تصفية الدم. عندما تقل قدرة الكليتين على التصفية، قد تتراكم الفضلات والسوائل الزائدة.",
+      "patient_fact_ids": [],
+      "medical_evidence_ids": [
+        "ckd.definition",
+        "ckd.mechanism"
+      ],
+      "source_references": [],
+      "anatomical_targets": [
+        "kidneys",
+        "nephrons"
+      ],
+      "comparison": null
+    },
+    {
+      "scene_type": "symptom",
+      "title": {
+        "en": "Reported symptoms",
+        "ar": "الأعراض المذكورة"
+      },
+      "narration_en": "Your report notes fatigue. Duration — for three weeks.",
+      "narration_ar": "ورد في تقريرك تعب. المدة — لمدة ثلاثة أسابيع.",
+      "patient_fact_ids": [
+        "f3",
+        "f4"
+      ],
+      "medical_evidence_ids": [],
+      "source_references": [
+        {
+          "source_id": "DEMO-EN-021-SIMULATION",
+          "page": 1,
+          "start": 283,
+          "end": 290,
+          "method": "pdf_text",
+          "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+        },
+        {
+          "source_id": "DEMO-EN-021-SIMULATION",
+          "page": 1,
+          "start": 291,
+          "end": 306,
+          "method": "pdf_text",
+          "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+        }
+      ],
+      "anatomical_targets": [],
+      "comparison": null
+    },
+    {
+      "scene_type": "symptom",
+      "title": {
+        "en": "Reported symptoms",
+        "ar": "الأعراض المذكورة"
+      },
+      "narration_en": "Your report notes tingling. Location — both feet. Duration — for ten days.",
+      "narration_ar": "ورد في تقريرك تنميل. الموقع — القدمان. المدة — لمدة عشرة أيام.",
+      "patient_fact_ids": [
+        "f5",
+        "f6",
+        "f8"
+      ],
+      "medical_evidence_ids": [],
+      "source_references": [
+        {
+          "source_id": "DEMO-EN-021-SIMULATION",
+          "page": 1,
+          "start": 311,
+          "end": 319,
+          "method": "pdf_text",
+          "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+        },
+        {
+          "source_id": "DEMO-EN-021-SIMULATION",
+          "page": 1,
+          "start": 323,
+          "end": 332,
+          "method": "pdf_text",
+          "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+        },
+        {
+          "source_id": "DEMO-EN-021-SIMULATION",
+          "page": 1,
+          "start": 333,
+          "end": 345,
+          "method": "pdf_text",
+          "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+        }
+      ],
+      "anatomical_targets": [],
+      "comparison": null
+    },
+    {
+      "scene_type": "symptom",
+      "title": {
+        "en": "Reported symptoms",
+        "ar": "الأعراض المذكورة"
+      },
+      "narration_en": "Your report notes burning pain. Severity — Mild. Location — soles of both feet. Pain score — 3/10. Duration — for five days.",
+      "narration_ar": "ورد في تقريرك ألم حارق. الشدة — خفيف. الموقع — باطن القدمين. درجة الألم — 3/10. المدة — لمدة خمسة أيام.",
+      "patient_fact_ids": [
+        "f10",
+        "f9",
+        "f12",
+        "f14",
+        "f15"
+      ],
+      "medical_evidence_ids": [],
+      "source_references": [
+        {
+          "source_id": "DEMO-EN-021-SIMULATION",
+          "page": 1,
+          "start": 352,
+          "end": 364,
+          "method": "pdf_text",
+          "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+        },
+        {
+          "source_id": "DEMO-EN-021-SIMULATION",
+          "page": 1,
+          "start": 347,
+          "end": 351,
+          "method": "pdf_text",
+          "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+        },
+        {
+          "source_id": "DEMO-EN-021-SIMULATION",
+          "page": 1,
+          "start": 372,
+          "end": 390,
+          "method": "pdf_text",
+          "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+        },
+        {
+          "source_id": "DEMO-EN-021-SIMULATION",
+          "page": 1,
+          "start": 398,
+          "end": 402,
+          "method": "pdf_text",
+          "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+        },
+        {
+          "source_id": "DEMO-EN-021-SIMULATION",
+          "page": 1,
+          "start": 404,
+          "end": 417,
+          "method": "pdf_text",
+          "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+        }
+      ],
+      "anatomical_targets": [],
+      "comparison": null
+    },
+    {
+      "scene_type": "negation",
+      "title": {
+        "en": "Reported as absent",
+        "ar": "ما ورد نفيه"
+      },
+      "narration_en": "The report explicitly denies chest pain.",
+      "narration_ar": "ينفي التقرير وجود ألم الصدر.",
+      "patient_fact_ids": [
+        "f18"
+      ],
+      "medical_evidence_ids": [],
+      "source_references": [
+        {
+          "source_id": "DEMO-EN-021-SIMULATION",
+          "page": 1,
+          "start": 438,
+          "end": 448,
+          "method": "pdf_text",
+          "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+        }
+      ],
+      "anatomical_targets": [],
+      "comparison": null
+    },
+    {
+      "scene_type": "negation",
+      "title": {
+        "en": "Reported as absent",
+        "ar": "ما ورد نفيه"
+      },
+      "narration_en": "The report explicitly denies shortness of breath.",
+      "narration_ar": "ينفي التقرير وجود ضيق التنفس.",
+      "patient_fact_ids": [
+        "f19"
+      ],
+      "medical_evidence_ids": [],
+      "source_references": [
+        {
+          "source_id": "DEMO-EN-021-SIMULATION",
+          "page": 1,
+          "start": 453,
+          "end": 472,
+          "method": "pdf_text",
+          "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+        }
+      ],
+      "anatomical_targets": [],
+      "comparison": null
+    },
+    {
+      "scene_type": "laboratory",
+      "title": {
+        "en": "HbA1c",
+        "ar": "السكر التراكمي"
+      },
+      "narration_en": "HbA1c — 8.2 %. This is above the stated reference interval of 4.0–5.6.",
+      "narration_ar": "السكر التراكمي — 8.2 %. هذه القيمة أعلى من المجال المرجعي المذكور 4.0–5.6.",
+      "patient_fact_ids": [
+        "f22"
+      ],
+      "medical_evidence_ids": [],
+      "source_references": [
+        {
+          "source_id": "DEMO-EN-021-SIMULATION",
+          "page": 1,
+          "start": 617,
+          "end": 638,
+          "method": "pdf_text",
+          "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+        }
+      ],
+      "anatomical_targets": [],
+      "comparison": "above"
+    },
+    {
+      "scene_type": "lab_education",
+      "title": {
+        "en": "What this test measures",
+        "ar": "ماذا يقيس هذا الفحص"
+      },
+      "narration_en": "HbA1c reflects average blood sugar over roughly the past two to three months.",
+      "narration_ar": "يعكس HbA1c متوسط سكر الدم خلال الشهرين إلى الثلاثة أشهر الماضية تقريبًا.",
+      "patient_fact_ids": [],
+      "medical_evidence_ids": [
+        "lab.hba1c"
+      ],
+      "source_references": [],
+      "anatomical_targets": [
+        "bloodstream"
+      ],
+      "comparison": null
+    },
+    {
+      "scene_type": "laboratory",
+      "title": {
+        "en": "Fasting glucose",
+        "ar": "سكر الدم الصائم"
+      },
+      "narration_en": "Fasting glucose — 155 mg/dL. This is above the stated reference interval of 70–99.",
+      "narration_ar": "سكر الدم الصائم — 155 mg/dL. هذه القيمة أعلى من المجال المرجعي المذكور 70–99.",
+      "patient_fact_ids": [
+        "f23"
+      ],
+      "medical_evidence_ids": [],
+      "source_references": [
+        {
+          "source_id": "DEMO-EN-021-SIMULATION",
+          "page": 1,
+          "start": 639,
+          "end": 672,
+          "method": "pdf_text",
+          "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+        }
+      ],
+      "anatomical_targets": [],
+      "comparison": "above"
+    },
+    {
+      "scene_type": "lab_education",
+      "title": {
+        "en": "What this test measures",
+        "ar": "ماذا يقيس هذا الفحص"
+      },
+      "narration_en": "This test measures the amount of sugar in the blood at the time of sampling.",
+      "narration_ar": "يقيس هذا الفحص كمية السكر في الدم وقت أخذ العينة.",
+      "patient_fact_ids": [],
+      "medical_evidence_ids": [
+        "lab.glucose"
+      ],
+      "source_references": [],
+      "anatomical_targets": [
+        "bloodstream"
+      ],
+      "comparison": null
+    },
+    {
+      "scene_type": "laboratory",
+      "title": {
+        "en": "Serum creatinine",
+        "ar": "كرياتينين المصل"
+      },
+      "narration_en": "Serum creatinine — 1.8 mg/dL. This is above the stated reference interval of 0.7–1.3.",
+      "narration_ar": "كرياتينين المصل — 1.8 mg/dL. هذه القيمة أعلى من المجال المرجعي المذكور 0.7–1.3.",
+      "patient_fact_ids": [
+        "f24"
+      ],
+      "medical_evidence_ids": [],
+      "source_references": [
+        {
+          "source_id": "DEMO-EN-021-SIMULATION",
+          "page": 1,
+          "start": 673,
+          "end": 709,
+          "method": "pdf_text",
+          "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+        }
+      ],
+      "anatomical_targets": [],
+      "comparison": "above"
+    },
+    {
+      "scene_type": "lab_education",
+      "title": {
+        "en": "What this test measures",
+        "ar": "ماذا يقيس هذا الفحص"
+      },
+      "narration_en": "Creatinine is a waste product from normal muscle activity. Its measurement is used when checking kidney function.",
+      "narration_ar": "الكرياتينين ناتج عن النشاط الطبيعي للعضلات، ويُستخدم قياسه عند تقييم وظائف الكلى.",
+      "patient_fact_ids": [],
+      "medical_evidence_ids": [
+        "lab.creatinine"
+      ],
+      "source_references": [],
+      "anatomical_targets": [
+        "kidneys"
+      ],
+      "comparison": null
+    },
+    {
+      "scene_type": "laboratory",
+      "title": {
+        "en": "eGFR",
+        "ar": "معدل الترشيح الكبيبي المقدر"
+      },
+      "narration_en": "eGFR — 43 mL/min/1.73 m2. No reference interval was provided.",
+      "narration_ar": "معدل الترشيح الكبيبي المقدر — 43 mL/min/1.73 m2. لم يُذكر مجال مرجعي.",
+      "patient_fact_ids": [
+        "f25"
+      ],
+      "medical_evidence_ids": [],
+      "source_references": [
+        {
+          "source_id": "DEMO-EN-021-SIMULATION",
+          "page": 1,
+          "start": 710,
+          "end": 745,
+          "method": "pdf_text",
+          "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+        }
+      ],
+      "anatomical_targets": [],
+      "comparison": "unavailable"
+    },
+    {
+      "scene_type": "lab_education",
+      "title": {
+        "en": "What this test measures",
+        "ar": "ماذا يقيس هذا الفحص"
+      },
+      "narration_en": "eGFR estimates how quickly the kidneys filter blood.",
+      "narration_ar": "يقدّر معدل الترشيح الكبيبي سرعة تصفية الكليتين للدم.",
+      "patient_fact_ids": [],
+      "medical_evidence_ids": [
+        "lab.egfr"
+      ],
+      "source_references": [],
+      "anatomical_targets": [
+        "kidneys"
+      ],
+      "comparison": null
+    },
+    {
+      "scene_type": "laboratory",
+      "title": {
+        "en": "Potassium",
+        "ar": "البوتاسيوم"
+      },
+      "narration_en": "Potassium — 4.7 mmol/L. This is within the stated reference interval of 3.5–5.1.",
+      "narration_ar": "البوتاسيوم — 4.7 mmol/L. هذه القيمة ضمن المجال المرجعي المذكور 3.5–5.1.",
+      "patient_fact_ids": [
+        "f26"
+      ],
+      "medical_evidence_ids": [],
+      "source_references": [
+        {
+          "source_id": "DEMO-EN-021-SIMULATION",
+          "page": 1,
+          "start": 746,
+          "end": 776,
+          "method": "pdf_text",
+          "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+        }
+      ],
+      "anatomical_targets": [],
+      "comparison": "within"
+    },
+    {
+      "scene_type": "lab_education",
+      "title": {
+        "en": "What this test measures",
+        "ar": "ماذا يقيس هذا الفحص"
+      },
+      "narration_en": "This test measures the amount of potassium in the blood.",
+      "narration_ar": "يقيس هذا الفحص كمية البوتاسيوم في الدم.",
+      "patient_fact_ids": [],
+      "medical_evidence_ids": [
+        "lab.potassium"
+      ],
+      "source_references": [],
+      "anatomical_targets": [
+        "bloodstream"
+      ],
+      "comparison": null
+    },
+    {
+      "scene_type": "follow_up",
+      "title": {
+        "en": "Recorded follow-up",
+        "ar": "المتابعة المذكورة"
+      },
+      "narration_en": "Review the recorded laboratory results with the treating clinician.",
+      "narration_ar": "راجع نتائج المختبر المسجلة مع الطبيب المعالج.",
+      "patient_fact_ids": [
+        "f28"
+      ],
+      "medical_evidence_ids": [],
+      "source_references": [
+        {
+          "source_id": "DEMO-EN-021-SIMULATION",
+          "page": 1,
+          "start": 870,
+          "end": 937,
+          "method": "pdf_text",
+          "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+        }
+      ],
+      "anatomical_targets": [],
+      "comparison": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "t2d.function",
+      "url": "https://www.cdc.gov/diabetes/about/about-type-2-diabetes.html",
+      "publisher": "CDC",
+      "locator": "L58",
+      "excerpt": "Insulin is a hormone made by your pancreas.",
+      "en": "The pancreas makes insulin. Insulin helps sugar move from the blood into cells for energy.",
+      "ar": "ينتج البنكرياس الإنسولين، وهو هرمون يساعد السكر على الانتقال من الدم إلى الخلايا لتوفير الطاقة."
+    },
+    {
+      "id": "t2d.definition",
+      "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-2-diabetes",
+      "publisher": "NIDDK",
+      "locator": "L136",
+      "excerpt": "your body doesn’t make enough insulin or doesn’t use insulin well",
+      "en": "Type 2 diabetes involves problems using insulin or making enough of it.",
+      "ar": "في السكري من النوع الثاني، لا يستخدم الجسم الإنسولين بكفاءة أو لا ينتج ما يكفي منه."
+    },
+    {
+      "id": "t2d.mechanism",
+      "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-2-diabetes",
+      "publisher": "NIDDK",
+      "locator": "L136",
+      "excerpt": "Too much glucose then stays in your blood",
+      "en": "When insulin works less effectively, more sugar can remain in the blood.",
+      "ar": "عندما تقل فعالية الإنسولين، قد يبقى المزيد من السكر في الدم."
+    },
+    {
+      "id": "ckd.function",
+      "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work",
+      "publisher": "NIDDK",
+      "locator": "L171",
+      "excerpt": "Your kidneys remove wastes and extra fluid from your body.",
+      "en": "The kidneys filter the blood, removing waste and extra fluid.",
+      "ar": "تصفّي الكليتان الدم وتزيلان الفضلات والسوائل الزائدة."
+    },
+    {
+      "id": "ckd.definition",
+      "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/what-is-chronic-kidney-disease",
+      "publisher": "NIDDK",
+      "locator": "L130",
+      "excerpt": "prevents them from filtering blood the way they should",
+      "en": "Chronic kidney disease is a long-term problem with the kidneys’ ability to filter blood.",
+      "ar": "مرض الكلى المزمن مشكلة طويلة الأمد تؤثر في قدرة الكليتين على تصفية الدم."
+    },
+    {
+      "id": "ckd.mechanism",
+      "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/what-is-chronic-kidney-disease",
+      "publisher": "NIDDK",
+      "locator": "L130",
+      "excerpt": "waste and extra fluid can build up in your body",
+      "en": "When kidney filtering is reduced, waste and extra fluid can build up.",
+      "ar": "عندما تقل قدرة الكليتين على التصفية، قد تتراكم الفضلات والسوائل الزائدة."
+    },
+    {
+      "id": "lab.hba1c",
+      "url": "https://medlineplus.gov/lab-tests/hemoglobin-a1c-hba1c-test/",
+      "publisher": "MedlinePlus",
+      "locator": "L46",
+      "excerpt": "over the past two to three months",
+      "en": "HbA1c reflects average blood sugar over roughly the past two to three months.",
+      "ar": "يعكس HbA1c متوسط سكر الدم خلال الشهرين إلى الثلاثة أشهر الماضية تقريبًا."
+    },
+    {
+      "id": "lab.glucose",
+      "url": "https://medlineplus.gov/lab-tests/blood-glucose-test/",
+      "publisher": "MedlinePlus",
+      "locator": "L46",
+      "excerpt": "test measures the glucose levels in your blood",
+      "en": "This test measures the amount of sugar in the blood at the time of sampling.",
+      "ar": "يقيس هذا الفحص كمية السكر في الدم وقت أخذ العينة."
+    },
+    {
+      "id": "lab.creatinine",
+      "url": "https://medlineplus.gov/lab-tests/creatinine-test/",
+      "publisher": "MedlinePlus",
+      "locator": "L46",
+      "excerpt": "Creatinine is a normal waste product in your body.",
+      "en": "Creatinine is a waste product from normal muscle activity. Its measurement is used when checking kidney function.",
+      "ar": "الكرياتينين ناتج عن النشاط الطبيعي للعضلات، ويُستخدم قياسه عند تقييم وظائف الكلى."
+    },
+    {
+      "id": "lab.egfr",
+      "url": "https://medlineplus.gov/lab-tests/estimated-glomerular-filtration-rate-egfr-and-gfr-tests/",
+      "publisher": "MedlinePlus",
+      "locator": "L46",
+      "excerpt": "tests check how well your kidneys are working",
+      "en": "eGFR estimates how quickly the kidneys filter blood.",
+      "ar": "يقدّر معدل الترشيح الكبيبي سرعة تصفية الكليتين للدم."
+    },
+    {
+      "id": "lab.potassium",
+      "url": "https://medlineplus.gov/lab-tests/potassium-blood-test/",
+      "publisher": "MedlinePlus",
+      "locator": "L51",
+      "excerpt": "A potassium blood test measures the amount of potassium in your blood.",
+      "en": "This test measures the amount of potassium in the blood.",
+      "ar": "يقيس هذا الفحص كمية البوتاسيوم في الدم."
+    }
+  ],
+  "limitations": [],
+  "review_status": "requires_review"
+}

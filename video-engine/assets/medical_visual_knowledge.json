@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0",
+  "target_catalog": {
+    "heart": {
+      "aliases": ["heart", "myocardium", "cardiac muscle"],
+      "asset_group_id": "bodyparts3d.heart",
+      "focus": "heart",
+      "camera_preset": "heart-close",
+      "animation_ids": ["medstory.heartbeat", "medstory.cardiac-circulation"],
+      "visual_sequence": ["heart", "coronary", "blood", "obstruction"]
+    },
+    "coronary_vessels": {
+      "aliases": ["coronary artery", "coronary arteries", "coronary vessel", "coronary vessels"],
+      "asset_group_id": "bodyparts3d.heart",
+      "focus": "heart",
+      "camera_preset": "coronary-close",
+      "animation_ids": ["medstory.cardiac-circulation", "medstory.vessel-obstruction"],
+      "visual_sequence": ["coronary", "blood", "obstruction"]
+    },
+    "brain": {
+      "aliases": ["brain", "brain cells"],
+      "asset_group_id": "bodyparts3d.brain",
+      "focus": "brain",
+      "camera_preset": "brain-close",
+      "animation_ids": ["medstory.cerebral-circulation"],
+      "visual_sequence": ["brain", "blood"]
+    },
+    "cerebral_vessels": {
+      "aliases": ["cerebral arteries", "cerebral circulation"],
+      "asset_group_id": "bodyparts3d.brain",
+      "focus": "brain",
+      "camera_preset": "cerebral-vessel-close",
+      "animation_ids": ["medstory.cerebral-circulation"],
+      "visual_sequence": ["brain", "blood"]
+    },
+    "pancreas": {
+      "aliases": ["pancreas", "pancreatic islets", "islets of langerhans"],
+      "asset_group_id": "zanatomy.pancreas",
+      "focus": "pancreas",
+      "camera_preset": "upper-abdomen-close",
+      "animation_ids": ["medstory.insulin-activity", "medstory.glucose-transport"],
+      "visual_sequence": ["pancreas", "glucose", "cellular"]
+    },
+    "kidneys": {
+      "aliases": ["kidney", "kidneys", "renal", "nephron", "nephrons", "glomerulus", "glomeruli"],
+      "asset_group_id": "bodyparts3d.kidneys",
+      "focus": "kidneys",
+      "camera_preset": "renal-close",
+      "animation_ids": ["medstory.kidney-filtration"],
+      "visual_sequence": ["kidneys", "filtration"]
+    },
+    "lungs": {
+      "aliases": ["lung", "lungs", "respiratory", "bronchus", "bronchi", "alveoli"],
+      "asset_group_id": "bodyparts3d.lungs",
+      "focus": "lungs",
+      "camera_preset": "thorax-close",
+      "animation_ids": ["medstory.breathing"],
+      "visual_sequence": ["lungs"]
+    },
+    "liver": {
+      "aliases": ["liver", "hepatic"],
+      "asset_group_id": "bodyparts3d.liver",
+      "focus": "liver",
+      "camera_preset": "upper-abdomen-close",
+      "animation_ids": [],
+      "visual_sequence": ["organ"]
+    },
+    "digestive_system": {
+      "aliases": ["stomach", "duodenum", "intestine", "small intestine", "large intestine", "colon", "digestive"],
+      "asset_group_id": "bodyparts3d.digestive",
+      "focus": "digestive_system",
+      "camera_preset": "abdomen-close",
+      "animation_ids": [],
+      "visual_sequence": ["organ"]
+    },
+    "bloodstream": {
+      "aliases": ["blood", "bloodstream", "blood vessel", "blood vessels", "artery", "vein", "circulation"],
+      "asset_group_id": "bodyparts3d.vessels",
+      "focus": "bloodstream",
+      "camera_preset": "vascular-micro",
+      "animation_ids": ["medstory.blood-circulation", "medstory.vessel-obstruction"],
+      "visual_sequence": ["blood", "obstruction"]
+    },
+    "cells": {
+      "aliases": ["cell", "cells", "cellular", "glucose uptake", "insulin receptor"],
+      "asset_group_id": "medstory.cellular-processes",
+      "focus": "cells",
+      "camera_preset": "cellular-close",
+      "animation_ids": ["medstory.insulin-activity", "medstory.cellular-processes"],
+      "visual_sequence": ["cellular"]
+    }
+  },
+  "condition_playbooks": {
+    "t2d": {
+      "anatomical_targets": ["pancreas", "bloodstream", "cells"],
+      "normal_function_animation_ids": ["medstory.insulin-activity", "medstory.glucose-transport", "medstory.cellular-processes"],
+      "mechanism_animation_ids": ["medstory.insulin-activity", "medstory.glucose-transport", "medstory.cellular-processes"],
+      "laboratory_fact_names": ["HbA1c", "glucose"],
+      "lab_only_diagnosis": false,
+      "patient_specific_damage": false
+    },
+    "ckd": {
+      "anatomical_targets": ["kidneys", "bloodstream"],
+      "normal_function_animation_ids": ["medstory.kidney-filtration", "medstory.blood-circulation"],
+      "mechanism_animation_ids": ["medstory.kidney-filtration"],
+      "laboratory_fact_names": ["creatinine", "eGFR"],
+      "lab_only_diagnosis": false,
+      "patient_specific_damage": false
+    },
+    "myocardial_infarction": {
+      "anatomical_targets": ["heart", "bloodstream"],
+      "normal_function_animation_ids": ["medstory.heartbeat", "medstory.cardiac-circulation"],
+      "mechanism_animation_ids": ["medstory.vessel-obstruction", "medstory.cardiac-circulation"],
+      "laboratory_fact_names": ["troponin", "CK-MB"],
+      "lab_only_diagnosis": false,
+      "patient_specific_damage": false
+    },
+    "coronary_artery_disease": {
+      "anatomical_targets": ["heart", "coronary_vessels", "bloodstream"],
+      "normal_function_animation_ids": ["medstory.heartbeat", "medstory.cardiac-circulation"],
+      "mechanism_animation_ids": ["medstory.cardiac-circulation", "medstory.vessel-obstruction"],
+      "laboratory_fact_names": ["LDL", "total cholesterol", "triglycerides"],
+      "lab_only_diagnosis": false,
+      "patient_specific_damage": false
+    },
+    "ischemic_stroke": {
+      "anatomical_targets": ["brain", "bloodstream"],
+      "normal_function_animation_ids": ["medstory.cerebral-circulation", "medstory.blood-circulation"],
+      "mechanism_animation_ids": ["medstory.vessel-obstruction", "medstory.cerebral-circulation"],
+      "laboratory_fact_names": [],
+      "lab_only_diagnosis": false,
+      "patient_specific_damage": false
+    }
+  },
+  "safety": {
+    "condition_requires_documented_verified_fact": true,
+    "laboratory_values_never_establish_diagnosis": true,
+    "generic_mechanism_is_not_patient_imaging": true,
+    "patient_specific_anatomical_damage": false,
+    "narration_source": "validated medical story; never generated by the visual planner"
+  },
+  "procedural_anatomy_sequences": {
+    "medstory.pancreas-orbit": {
+      "target_key": "pancreas",
+      "shot": "pancreas",
+      "local_path": "frames/pancreas",
+      "animation_kind": "anatomical_camera_motion",
+      "purpose": "Show the selected pancreas model from its pre-rendered anatomical motion sequence; this does not depict disease or patient-specific damage.",
+      "source_asset_id": "bodyparts3d.pancreas",
+      "medical_review_status": "anatomy_only_not_clinician_reviewed"
+    },
+    "medstory.kidneys-orbit": {
+      "target_key": "kidneys",
+      "shot": "kidneys",
+      "local_path": "frames/kidneys",
+      "animation_kind": "anatomical_camera_motion",
+      "purpose": "Show the selected kidney model from its pre-rendered anatomical motion sequence; this does not depict disease or patient-specific damage.",
+      "source_asset_id": "bodyparts3d.kidneys",
+      "medical_review_status": "anatomy_only_not_clinician_reviewed"
+    }
+  }
+}

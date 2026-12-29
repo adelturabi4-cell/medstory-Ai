@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "mode": "status",
+  "data": {
+    "status": "up",
+    "model_status": "experimental",
+    "model_ready": false,
+    "device": "cuda",
+    "epoch": 4,
+    "ocr_ready": true,
+    "ollama_enabled": false,
+    "baseline_available": true
+  },
+  "error": null,
+  "notice": "Educational use only. Check the original source and review uncertainty before use."
+}

@@ -1,0 +1,271 @@
+{
+  "schema_version": "1.0",
+  "revision": 9,
+  "strategy": "template",
+  "fallback_reason": null,
+  "scenes": [
+    {
+      "scene_type": "documented_condition",
+      "title": {
+        "en": "Documented conditions",
+        "ar": "الحالات الموثقة"
+      },
+      "narration_en": "Let’s walk through what your report says. Your report lists ischemic stroke.",
+      "narration_ar": "لنراجع معًا ما ورد في تقريرك. يذكر تقريرك السكتة الدماغية الإقفارية.",
+      "patient_fact_ids": [
+        "f1"
+      ],
+      "medical_evidence_ids": [],
+      "source_references": [
+        {
+          "source_id": "FINAL-04",
+          "page": 1,
+          "start": 62,
+          "end": 81,
+          "method": "ocr",
+          "document_sha256": "f720248a9b8f8b2c8987713a46bc17d202db471fbf730a72e8a85d6e986bb344"
+        }
+      ],
+      "anatomical_targets": [],
+      "comparison": null,
+      "scene_id": "scene-01",
+      "duration_seconds": 8,
+      "camera_instructions": "static_card",
+      "animation_instructions": "show_text",
+      "on_screen_text": {
+        "en": "ischemic stroke",
+        "ar": "السكتة الدماغية الإقفارية"
+      },
+      "review_status": "requires_review"
+    },
+    {
+      "scene_type": "organ_function",
+      "title": {
+        "en": "How it normally works",
+        "ar": "كيف يعمل العضو عادةً"
+      },
+      "narration_en": "How does this organ work? Blood brings oxygen and nutrients that brain cells need to work.",
+      "narration_ar": "كيف يعمل هذا العضو عادةً؟ ينقل الدم الأكسجين والمواد الغذائية التي تحتاج إليها خلايا الدماغ لتعمل.",
+      "patient_fact_ids": [],
+      "medical_evidence_ids": [
+        "ischemic_stroke.function"
+      ],
+      "source_references": [],
+      "anatomical_targets": [
+        "brain",
+        "cerebral_arteries"
+      ],
+      "comparison": null,
+      "scene_id": "scene-02",
+      "duration_seconds": 7,
+      "camera_instructions": "focus_semantic_targets",
+      "animation_instructions": "illustrate_normal_function",
+      "on_screen_text": {
+        "en": "How it normally works",
+        "ar": "كيف يعمل العضو عادةً"
+      },
+      "review_status": "requires_review"
+    },
+    {
+      "scene_type": "disease_mechanism",
+      "title": {
+        "en": "What can change",
+        "ar": "ما الذي قد يتغيّر"
+      },
+      "narration_en": "What can change? An ischemic stroke happens when a blockage interrupts blood flow to part of the brain. A clot can block a vessel and reduce the oxygen supply to brain cells.",
+      "narration_ar": "ما الذي قد يتغيّر بشكل عام؟ تحدث السكتة الدماغية الإقفارية عندما يعيق انسداد تدفق الدم إلى جزء من الدماغ. قد تسد جلطة وعاءً دمويًا وتقلل وصول الأكسجين إلى خلايا الدماغ.",
+      "patient_fact_ids": [],
+      "medical_evidence_ids": [
+        "ischemic_stroke.definition",
+        "ischemic_stroke.mechanism"
+      ],
+      "source_references": [],
+      "anatomical_targets": [
+        "brain",
+        "cerebral_arteries"
+      ],
+      "comparison": null,
+      "scene_id": "scene-03",
+      "duration_seconds": 14,
+      "camera_instructions": "focus_semantic_targets",
+      "animation_instructions": "illustrate_general_mechanism",
+      "on_screen_text": {
+        "en": "What can change",
+        "ar": "ما الذي قد يتغيّر"
+      },
+      "review_status": "requires_review"
+    },
+    {
+      "scene_type": "symptom",
+      "title": {
+        "en": "Reported symptoms",
+        "ar": "الأعراض المذكورة"
+      },
+      "narration_en": "Your report notes Numbness in the right hand for two hours.",
+      "narration_ar": "ورد في التقرير خدر في اليد اليمنى منذ ساعتين.",
+      "patient_fact_ids": [
+        "f2",
+        "f3",
+        "f5",
+        "f4"
+      ],
+      "medical_evidence_ids": [],
+      "source_references": [
+        {
+          "source_id": "FINAL-04",
+          "page": 1,
+          "start": 84,
+          "end": 92,
+          "method": "ocr",
+          "document_sha256": "f720248a9b8f8b2c8987713a46bc17d202db471fbf730a72e8a85d6e986bb344"
+        },
+        {
+          "source_id": "FINAL-04",
+          "page": 1,
+          "start": 100,
+          "end": 110,
+          "method": "ocr",
+          "document_sha256": "f720248a9b8f8b2c8987713a46bc17d202db471fbf730a72e8a85d6e986bb344"
+        },
+        {
+          "source_id": "FINAL-04",
+          "page": 1,
+          "start": 111,
+          "end": 124,
+          "method": "ocr",
+          "document_sha256": "f720248a9b8f8b2c8987713a46bc17d202db471fbf730a72e8a85d6e986bb344"
+        },
+        {
+          "source_id": "FINAL-04",
+          "page": 1,
+          "start": 106,
+          "end": 110,
+          "method": "ocr",
+          "document_sha256": "f720248a9b8f8b2c8987713a46bc17d202db471fbf730a72e8a85d6e986bb344"
+        }
+      ],
+      "anatomical_targets": [],
+      "comparison": null,
+      "scene_id": "scene-04",
+      "duration_seconds": 5,
+      "camera_instructions": "static_card",
+      "animation_instructions": "show_text",
+      "on_screen_text": {
+        "en": "Reported symptoms",
+        "ar": "الأعراض المذكورة"
+      },
+      "review_status": "requires_review"
+    },
+    {
+      "scene_type": "negation",
+      "title": {
+        "en": "Reported as absent",
+        "ar": "ما ورد نفيه"
+      },
+      "narration_en": "The report records no headache.",
+      "narration_ar": "ويذكر التقرير عدم وجود صداع.",
+      "patient_fact_ids": [
+        "f6"
+      ],
+      "medical_evidence_ids": [],
+      "source_references": [
+        {
+          "source_id": "FINAL-04",
+          "page": 1,
+          "start": 130,
+          "end": 138,
+          "method": "ocr",
+          "document_sha256": "f720248a9b8f8b2c8987713a46bc17d202db471fbf730a72e8a85d6e986bb344"
+        }
+      ],
+      "anatomical_targets": [],
+      "comparison": null,
+      "scene_id": "scene-05",
+      "duration_seconds": 4,
+      "camera_instructions": "static_card",
+      "animation_instructions": "show_text",
+      "on_screen_text": {
+        "en": "Reported as absent",
+        "ar": "ما ورد نفيه"
+      },
+      "review_status": "requires_review"
+    },
+    {
+      "scene_type": "laboratory",
+      "title": {
+        "en": "Glucose",
+        "ar": "سكر الدم"
+      },
+      "narration_en": "Now, your lab results. This test measures blood sugar at the time of sampling. Your glucose was 116 milligrams per deciliter. The report gives no reference range. That’s what your report records.",
+      "narration_ar": "لننتقل إلى نتائج الفحوص. يقيس هذا الفحص كمية السكر في الدم وقت أخذ العينة. بلغت نتيجة فحص سكر الدم 116 مليغرام لكل ديسيلتر. لم يذكر التقرير مجالًا مرجعيًا. هذا ما ورد في تقريرك.",
+      "patient_fact_ids": [
+        "f8"
+      ],
+      "medical_evidence_ids": [
+        "lab.glucose"
+      ],
+      "source_references": [
+        {
+          "source_id": "FINAL-04",
+          "page": 1,
+          "start": 174,
+          "end": 191,
+          "method": "ocr",
+          "document_sha256": "f720248a9b8f8b2c8987713a46bc17d202db471fbf730a72e8a85d6e986bb344"
+        }
+      ],
+      "anatomical_targets": [
+        "bloodstream"
+      ],
+      "comparison": "unavailable",
+      "scene_id": "scene-06",
+      "duration_seconds": 15,
+      "camera_instructions": "focus_semantic_targets",
+      "animation_instructions": "highlight_targets",
+      "on_screen_text": {
+        "en": "Glucose · 116 mg/dL",
+        "ar": "سكر الدم · 116 mg/dL"
+      },
+      "review_status": "requires_review"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ischemic_stroke.function",
+      "url": "https://www.nhlbi.nih.gov/health/heart",
+      "publisher": "NHLBI",
+      "locator": "L94",
+      "excerpt": "Your blood carries the oxygen and nutrients that your organs need to work properly.",
+      "en": "Blood brings oxygen and nutrients that brain cells need to work.",
+      "ar": "ينقل الدم الأكسجين والمواد الغذائية التي تحتاج إليها خلايا الدماغ لتعمل."
+    },
+    {
+      "id": "ischemic_stroke.definition",
+      "url": "https://www.nhlbi.nih.gov/health/stroke",
+      "publisher": "NHLBI",
+      "locator": "L99",
+      "excerpt": "blood flow to the brain is blocked",
+      "en": "An ischemic stroke happens when a blockage interrupts blood flow to part of the brain.",
+      "ar": "تحدث السكتة الدماغية الإقفارية عندما يعيق انسداد تدفق الدم إلى جزء من الدماغ."
+    },
+    {
+      "id": "ischemic_stroke.mechanism",
+      "url": "https://www.cdc.gov/stroke/about/index.html",
+      "publisher": "CDC",
+      "locator": "L57",
+      "excerpt": "blood clots or other particles block the blood vessels to the brain",
+      "en": "A clot can block a vessel and reduce the oxygen supply to brain cells.",
+      "ar": "قد تسد جلطة وعاءً دمويًا وتقلل وصول الأكسجين إلى خلايا الدماغ."
+    },
+    {
+      "id": "lab.glucose",
+      "url": "https://medlineplus.gov/lab-tests/blood-glucose-test/",
+      "publisher": "MedlinePlus",
+      "locator": "L46",
+      "excerpt": "test measures the glucose levels in your blood",
+      "en": "This test measures the amount of sugar in the blood at the time of sampling.",
+      "ar": "يقيس هذا الفحص كمية السكر في الدم وقت أخذ العينة."
+    }
+  ],
+  "review_status": "requires_review"
+}

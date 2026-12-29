@@ -1,0 +1,491 @@
+{
+  "schema_version": "1.0",
+  "review_id": "fictional-primary",
+  "revision": 29,
+  "facts": [
+    {
+      "fact_id": "f1",
+      "state": "verified",
+      "label": "condition",
+      "text": "Type 2 diabetes mellitus",
+      "assertion": "documented",
+      "condition_id": "t2d",
+      "measurement": null,
+      "symptom_id": null,
+      "source": {
+        "source_id": "DEMO-EN-021-SIMULATION",
+        "page": 1,
+        "start": 210,
+        "end": 234,
+        "method": "pdf_text",
+        "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+      }
+    },
+    {
+      "fact_id": "f2",
+      "state": "verified",
+      "label": "condition",
+      "text": "chronic kidney disease",
+      "assertion": "documented",
+      "condition_id": "ckd",
+      "measurement": null,
+      "symptom_id": null,
+      "source": {
+        "source_id": "DEMO-EN-021-SIMULATION",
+        "page": 1,
+        "start": 239,
+        "end": 261,
+        "method": "pdf_text",
+        "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+      }
+    },
+    {
+      "fact_id": "f3",
+      "state": "verified",
+      "label": "symptom_type",
+      "text": "fatigue",
+      "assertion": "documented",
+      "condition_id": null,
+      "measurement": null,
+      "symptom_id": null,
+      "source": {
+        "source_id": "DEMO-EN-021-SIMULATION",
+        "page": 1,
+        "start": 283,
+        "end": 290,
+        "method": "pdf_text",
+        "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+      }
+    },
+    {
+      "fact_id": "f4",
+      "state": "verified",
+      "label": "duration",
+      "text": "for three weeks",
+      "assertion": "documented",
+      "condition_id": null,
+      "measurement": null,
+      "symptom_id": "f3",
+      "source": {
+        "source_id": "DEMO-EN-021-SIMULATION",
+        "page": 1,
+        "start": 291,
+        "end": 306,
+        "method": "pdf_text",
+        "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+      }
+    },
+    {
+      "fact_id": "f5",
+      "state": "verified",
+      "label": "symptom_type",
+      "text": "tingling",
+      "assertion": "documented",
+      "condition_id": null,
+      "measurement": null,
+      "symptom_id": null,
+      "source": {
+        "source_id": "DEMO-EN-021-SIMULATION",
+        "page": 1,
+        "start": 311,
+        "end": 319,
+        "method": "pdf_text",
+        "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+      }
+    },
+    {
+      "fact_id": "f6",
+      "state": "verified",
+      "label": "location",
+      "text": "both feet",
+      "assertion": "documented",
+      "condition_id": null,
+      "measurement": null,
+      "symptom_id": "f5",
+      "source": {
+        "source_id": "DEMO-EN-021-SIMULATION",
+        "page": 1,
+        "start": 323,
+        "end": 332,
+        "method": "pdf_text",
+        "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+      }
+    },
+    {
+      "fact_id": "f7",
+      "state": "verified",
+      "label": "body_region",
+      "text": "feet",
+      "assertion": "documented",
+      "condition_id": null,
+      "measurement": null,
+      "symptom_id": "f5",
+      "source": {
+        "source_id": "DEMO-EN-021-SIMULATION",
+        "page": 1,
+        "start": 328,
+        "end": 332,
+        "method": "pdf_text",
+        "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+      }
+    },
+    {
+      "fact_id": "f8",
+      "state": "verified",
+      "label": "duration",
+      "text": "for ten days",
+      "assertion": "documented",
+      "condition_id": null,
+      "measurement": null,
+      "symptom_id": "f5",
+      "source": {
+        "source_id": "DEMO-EN-021-SIMULATION",
+        "page": 1,
+        "start": 333,
+        "end": 345,
+        "method": "pdf_text",
+        "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+      }
+    },
+    {
+      "fact_id": "f9",
+      "state": "verified",
+      "label": "pain_severity",
+      "text": "Mild",
+      "assertion": "documented",
+      "condition_id": null,
+      "measurement": null,
+      "symptom_id": "f10",
+      "source": {
+        "source_id": "DEMO-EN-021-SIMULATION",
+        "page": 1,
+        "start": 347,
+        "end": 351,
+        "method": "pdf_text",
+        "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+      }
+    },
+    {
+      "fact_id": "f10",
+      "state": "verified",
+      "label": "symptom_type",
+      "text": "burning pain",
+      "assertion": "documented",
+      "condition_id": null,
+      "measurement": null,
+      "symptom_id": null,
+      "source": {
+        "source_id": "DEMO-EN-021-SIMULATION",
+        "page": 1,
+        "start": 352,
+        "end": 364,
+        "method": "pdf_text",
+        "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+      }
+    },
+    {
+      "fact_id": "f11",
+      "state": "verified",
+      "label": "body_region",
+      "text": "soles",
+      "assertion": "documented",
+      "condition_id": null,
+      "measurement": null,
+      "symptom_id": "f10",
+      "source": {
+        "source_id": "DEMO-EN-021-SIMULATION",
+        "page": 1,
+        "start": 372,
+        "end": 377,
+        "method": "pdf_text",
+        "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+      }
+    },
+    {
+      "fact_id": "f12",
+      "state": "verified",
+      "label": "location",
+      "text": "soles of both feet",
+      "assertion": "documented",
+      "condition_id": null,
+      "measurement": null,
+      "symptom_id": "f10",
+      "source": {
+        "source_id": "DEMO-EN-021-SIMULATION",
+        "page": 1,
+        "start": 372,
+        "end": 390,
+        "method": "pdf_text",
+        "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+      }
+    },
+    {
+      "fact_id": "f13",
+      "state": "verified",
+      "label": "body_region",
+      "text": "feet",
+      "assertion": "documented",
+      "condition_id": null,
+      "measurement": null,
+      "symptom_id": "f10",
+      "source": {
+        "source_id": "DEMO-EN-021-SIMULATION",
+        "page": 1,
+        "start": 386,
+        "end": 390,
+        "method": "pdf_text",
+        "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+      }
+    },
+    {
+      "fact_id": "f14",
+      "state": "verified",
+      "label": "pain_severity",
+      "text": "3/10",
+      "assertion": "documented",
+      "condition_id": null,
+      "measurement": null,
+      "symptom_id": "f10",
+      "source": {
+        "source_id": "DEMO-EN-021-SIMULATION",
+        "page": 1,
+        "start": 398,
+        "end": 402,
+        "method": "pdf_text",
+        "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+      }
+    },
+    {
+      "fact_id": "f15",
+      "state": "verified",
+      "label": "duration",
+      "text": "for five days",
+      "assertion": "documented",
+      "condition_id": null,
+      "measurement": null,
+      "symptom_id": "f10",
+      "source": {
+        "source_id": "DEMO-EN-021-SIMULATION",
+        "page": 1,
+        "start": 404,
+        "end": 417,
+        "method": "pdf_text",
+        "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+      }
+    },
+    {
+      "fact_id": "f18",
+      "state": "verified",
+      "label": "symptom_type",
+      "text": "chest pain",
+      "assertion": "negated",
+      "condition_id": null,
+      "measurement": null,
+      "symptom_id": null,
+      "source": {
+        "source_id": "DEMO-EN-021-SIMULATION",
+        "page": 1,
+        "start": 438,
+        "end": 448,
+        "method": "pdf_text",
+        "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+      }
+    },
+    {
+      "fact_id": "f19",
+      "state": "verified",
+      "label": "symptom_type",
+      "text": "shortness of breath",
+      "assertion": "negated",
+      "condition_id": null,
+      "measurement": null,
+      "symptom_id": null,
+      "source": {
+        "source_id": "DEMO-EN-021-SIMULATION",
+        "page": 1,
+        "start": 453,
+        "end": 472,
+        "method": "pdf_text",
+        "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+      }
+    },
+    {
+      "fact_id": "f22",
+      "state": "verified",
+      "label": "laboratory",
+      "text": null,
+      "assertion": null,
+      "condition_id": null,
+      "measurement": {
+        "name": "HbA1c",
+        "value": "8.2",
+        "unit": "%",
+        "reference_interval": [
+          "4.0",
+          "5.6"
+        ],
+        "reference_unit": null,
+        "qualifier": null,
+        "flag": null
+      },
+      "symptom_id": null,
+      "source": {
+        "source_id": "DEMO-EN-021-SIMULATION",
+        "page": 1,
+        "start": 617,
+        "end": 638,
+        "method": "pdf_text",
+        "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+      }
+    },
+    {
+      "fact_id": "f23",
+      "state": "verified",
+      "label": "laboratory",
+      "text": null,
+      "assertion": null,
+      "condition_id": null,
+      "measurement": {
+        "name": "Fasting glucose",
+        "value": "155",
+        "unit": "mg/dL",
+        "reference_interval": [
+          "70",
+          "99"
+        ],
+        "reference_unit": null,
+        "qualifier": null,
+        "flag": null
+      },
+      "symptom_id": null,
+      "source": {
+        "source_id": "DEMO-EN-021-SIMULATION",
+        "page": 1,
+        "start": 639,
+        "end": 672,
+        "method": "pdf_text",
+        "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+      }
+    },
+    {
+      "fact_id": "f24",
+      "state": "verified",
+      "label": "laboratory",
+      "text": null,
+      "assertion": null,
+      "condition_id": null,
+      "measurement": {
+        "name": "Serum creatinine",
+        "value": "1.8",
+        "unit": "mg/dL",
+        "reference_interval": [
+          "0.7",
+          "1.3"
+        ],
+        "reference_unit": null,
+        "qualifier": null,
+        "flag": null
+      },
+      "symptom_id": null,
+      "source": {
+        "source_id": "DEMO-EN-021-SIMULATION",
+        "page": 1,
+        "start": 673,
+        "end": 709,
+        "method": "pdf_text",
+        "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+      }
+    },
+    {
+      "fact_id": "f25",
+      "state": "verified",
+      "label": "laboratory",
+      "text": null,
+      "assertion": null,
+      "condition_id": null,
+      "measurement": {
+        "name": "eGFR",
+        "value": "43",
+        "unit": "mL/min/1.73 m2",
+        "reference_interval": null,
+        "reference_unit": null,
+        "qualifier": null,
+        "flag": null
+      },
+      "symptom_id": null,
+      "source": {
+        "source_id": "DEMO-EN-021-SIMULATION",
+        "page": 1,
+        "start": 710,
+        "end": 745,
+        "method": "pdf_text",
+        "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+      }
+    },
+    {
+      "fact_id": "f26",
+      "state": "verified",
+      "label": "laboratory",
+      "text": null,
+      "assertion": null,
+      "condition_id": null,
+      "measurement": {
+        "name": "Potassium",
+        "value": "4.7",
+        "unit": "mmol/L",
+        "reference_interval": [
+          "3.5",
+          "5.1"
+        ],
+        "reference_unit": null,
+        "qualifier": null,
+        "flag": null
+      },
+      "symptom_id": null,
+      "source": {
+        "source_id": "DEMO-EN-021-SIMULATION",
+        "page": 1,
+        "start": 746,
+        "end": 776,
+        "method": "pdf_text",
+        "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+      }
+    },
+    {
+      "fact_id": "f27",
+      "state": "verified",
+      "label": "event_date",
+      "text": "2025-11-18",
+      "assertion": null,
+      "condition_id": null,
+      "measurement": null,
+      "symptom_id": null,
+      "source": {
+        "source_id": "DEMO-EN-021-SIMULATION",
+        "page": 1,
+        "start": 133,
+        "end": 143,
+        "method": "pdf_text",
+        "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+      }
+    },
+    {
+      "fact_id": "f28",
+      "state": "verified",
+      "label": "follow_up",
+      "text": "Review the recorded laboratory results with the treating clinician.",
+      "assertion": null,
+      "condition_id": null,
+      "measurement": null,
+      "symptom_id": null,
+      "source": {
+        "source_id": "DEMO-EN-021-SIMULATION",
+        "page": 1,
+        "start": 870,
+        "end": 937,
+        "method": "pdf_text",
+        "document_sha256": "e0f2c34db587ff5af6fd0f732a3808625b2b6eed42ad924644ed08310c72af18"
+      }
+    }
+  ]
+}

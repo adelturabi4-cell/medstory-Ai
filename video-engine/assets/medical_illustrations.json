@@ -1,0 +1,2849 @@
+{
+  "schema_version": "1.0",
+  "source": "Wikimedia Commons API (categorymembers + imageinfo.extmetadata; 1 cached-manifest recovery)",
+  "generated_from_discovery_count": 99,
+  "commercial_license_policy": "CC BY, CC BY-SA, CC0, or public domain; NC and ND excluded",
+  "target_counts": {
+    "cardiovascular": 25,
+    "neurological": 20,
+    "diabetes": 25,
+    "renal": 20,
+    "respiratory": 10
+  },
+  "acquired_counts": {
+    "cardiovascular": 25,
+    "neurological": 20,
+    "diabetes": 25,
+    "renal": 20,
+    "respiratory": 10
+  },
+  "asset_count": 100,
+  "assets": [
+    {
+      "asset_id": "commons.illustration.106924467",
+      "page_id": 106924467,
+      "asset_name": "Adult brain structure changes due to high-quality, targeted cognitively and linguistically stimulating center-based care.png",
+      "synonyms": [
+        "Adult brain structure changes due to high-quality, targeted cognitively and linguistically stimulating center-based care.png",
+        "Adult brain structure changes due to high-quality, targeted cognitively and linguistically stimulating center-based care"
+      ],
+      "topic": "neurological",
+      "tags": [
+        "brain",
+        "neurological"
+      ],
+      "local_path": "assets/medical_illustrations/commons/106924467.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Adult_brain_structure_changes_due_to_high-quality,_targeted_cognitively_and_linguistically_stimulating_center-based_care.png",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Adult_brain_structure_changes_due_to_high-quality%2C_targeted_cognitively_and_linguistically_stimulating_center-based_care.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Authors of the study: Martha J. Farah, Saul Sternberg, Thomas A. Nichols, Jeffrey T. Duda, Terry Lohrenz, Yi Luo, Libbie Sonnier, Sharon L. Ramey, Read Montague, Craig T. Ramey | https://direct.mit.edu/jocn/article/33/6/1197/98115/Randomized-Manipulation-of-Early-Cognitive",
+      "sha256": "ba12845364a2ae5582cf4c27a9074294f303b33598fe2714bb826606d3e9a8fa",
+      "width": 1600,
+      "height": 911,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.112888115",
+      "page_id": 112888115,
+      "asset_name": "Heart chambers and valves schematic.svg",
+      "synonyms": [
+        "Heart chambers and valves schematic.svg",
+        "Heart chambers and valves schematic"
+      ],
+      "topic": "cardiovascular",
+      "tags": [
+        "cardiovascular",
+        "heart"
+      ],
+      "local_path": "assets/medical_illustrations/commons/112888115.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Heart_chambers_and_valves_schematic.svg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Heart_chambers_and_valves_schematic.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Laurens R. Krol based on an earlier file by Sam-kendrick | Own work",
+      "sha256": "f7ba410e701eac5914d725cbb35ce8065bbbaddc9b582ee51d9082cef52667ba",
+      "width": 1501,
+      "height": 1200,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.112909883",
+      "page_id": 112909883,
+      "asset_name": "Animated Heart.gif",
+      "synonyms": [
+        "Animated Heart.gif",
+        "Animated Heart"
+      ],
+      "topic": "cardiovascular",
+      "tags": [
+        "cardiovascular",
+        "heart"
+      ],
+      "local_path": "assets/medical_illustrations/commons/112909883.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Animated_Heart.gif",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Animated_Heart.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "DrJanaOfficial | Own work",
+      "sha256": "24606811cf2ecff210392ed77c3de4a3eeb8ba5b916556137b01cc08861fac1a",
+      "width": 800,
+      "height": 800,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.11527726",
+      "page_id": 11527726,
+      "asset_name": "Kidneytransplant pl.jpg",
+      "synonyms": [
+        "Kidneytransplant pl.jpg",
+        "Kidneytransplant pl"
+      ],
+      "topic": "renal",
+      "tags": [
+        "kidney",
+        "renal"
+      ],
+      "local_path": "assets/medical_illustrations/commons/11527726.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kidneytransplant_pl.jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Kidneytransplant_pl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "license_url": "",
+      "attribution": "Kidtransplant.jpg : NIH derivative work: Pl2241 ( talk ) | Kidtransplant.jpg",
+      "sha256": "dec1d56ce3604315c10e0a7a6f7ccb852cf59150d6df50e1c48c858cbc51bb78",
+      "width": 598,
+      "height": 583,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.119974366",
+      "page_id": 119974366,
+      "asset_name": "A Three Pig Lungs.jpg",
+      "synonyms": [
+        "A Three Pig Lungs.jpg",
+        "A Three Pig Lungs"
+      ],
+      "topic": "respiratory",
+      "tags": [
+        "respiratory"
+      ],
+      "local_path": "assets/medical_illustrations/commons/119974366.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_Three_Pig_Lungs.jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/A_Three_Pig_Lungs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Peachyeung316 | Own work",
+      "sha256": "2a4f4b3b82f7ada135ca221ada77019b73c4144b95c80f7f2804cdb67988d64d",
+      "width": 900,
+      "height": 1200,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.120793220",
+      "page_id": 120793220,
+      "asset_name": "01 Circulation petite grande.svg",
+      "synonyms": [
+        "01 Circulation petite grande.svg",
+        "01 Circulation petite grande"
+      ],
+      "topic": "cardiovascular",
+      "tags": [
+        "cardiovascular",
+        "circulation"
+      ],
+      "local_path": "assets/medical_illustrations/commons/120793220.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:01_Circulation_petite_grande.svg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/01_Circulation_petite_grande.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Drpaulineneveu | Own work",
+      "sha256": "b2f45280de3fb68d76e68f31e5113579962a8a039423a4bc2b631954865a98df",
+      "width": 780,
+      "height": 1200,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.120793295",
+      "page_id": 120793295,
+      "asset_name": "01 Circulation petite grande shunts.svg",
+      "synonyms": [
+        "01 Circulation petite grande shunts.svg",
+        "01 Circulation petite grande shunts"
+      ],
+      "topic": "cardiovascular",
+      "tags": [
+        "cardiovascular",
+        "circulation"
+      ],
+      "local_path": "assets/medical_illustrations/commons/120793295.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:01_Circulation_petite_grande_shunts.svg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/01_Circulation_petite_grande_shunts.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Drpaulineneveu | Own work",
+      "sha256": "79a704ae2c7ad98348032cab00d2917f6950007682802785dde199b6ff336b20",
+      "width": 882,
+      "height": 1200,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.120793602",
+      "page_id": 120793602,
+      "asset_name": "01 Coeur Heart coupe contour.svg",
+      "synonyms": [
+        "01 Coeur Heart coupe contour.svg",
+        "01 Coeur Heart coupe contour"
+      ],
+      "topic": "cardiovascular",
+      "tags": [
+        "cardiovascular",
+        "heart"
+      ],
+      "local_path": "assets/medical_illustrations/commons/120793602.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:01_Coeur_Heart_coupe_contour.svg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/01_Coeur_Heart_coupe_contour.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Drpaulineneveu | Own work",
+      "sha256": "25c55052e7f063e470a7eddd4155e314045a8cee6d014d3dabdea375a7047309",
+      "width": 1593,
+      "height": 1200,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.120793671",
+      "page_id": 120793671,
+      "asset_name": "01 Coeur Heart coupe couleurs.svg",
+      "synonyms": [
+        "01 Coeur Heart coupe couleurs.svg",
+        "01 Coeur Heart coupe couleurs"
+      ],
+      "topic": "cardiovascular",
+      "tags": [
+        "cardiovascular",
+        "heart"
+      ],
+      "local_path": "assets/medical_illustrations/commons/120793671.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:01_Coeur_Heart_coupe_couleurs.svg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/01_Coeur_Heart_coupe_couleurs.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Drpaulineneveu | Own work",
+      "sha256": "2452735be09d9a7243b53baa7f336e00c127a8783ecb738bbb29513ffbc92bfc",
+      "width": 1600,
+      "height": 1105,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.120793733",
+      "page_id": 120793733,
+      "asset_name": "01 Coeur Heart dans ballon pericarde.svg",
+      "synonyms": [
+        "01 Coeur Heart dans ballon pericarde.svg",
+        "01 Coeur Heart dans ballon pericarde"
+      ],
+      "topic": "cardiovascular",
+      "tags": [
+        "cardiovascular",
+        "heart"
+      ],
+      "local_path": "assets/medical_illustrations/commons/120793733.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:01_Coeur_Heart_dans_ballon_pericarde.svg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/01_Coeur_Heart_dans_ballon_pericarde.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Drpaulineneveu | Own work",
+      "sha256": "bf107efca43dcef76fe7ce81902483e3589fe62ef095650c583ed86b87e7eded",
+      "width": 1600,
+      "height": 1173,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.120793758",
+      "page_id": 120793758,
+      "asset_name": "01 Coeur Heart muscles papillaires fonctionnement papillary.svg",
+      "synonyms": [
+        "01 Coeur Heart muscles papillaires fonctionnement papillary.svg",
+        "01 Coeur Heart muscles papillaires fonctionnement papillary"
+      ],
+      "topic": "cardiovascular",
+      "tags": [
+        "cardiovascular",
+        "heart"
+      ],
+      "local_path": "assets/medical_illustrations/commons/120793758.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:01_Coeur_Heart_muscles_papillaires_fonctionnement_papillary.svg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/01_Coeur_Heart_muscles_papillaires_fonctionnement_papillary.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Drpaulineneveu | Own work",
+      "sha256": "fc42b86eb0c9b462d0ca580614199be6736985ea77fa966e86eacb55b38b8d65",
+      "width": 850,
+      "height": 1200,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.120793779",
+      "page_id": 120793779,
+      "asset_name": "01 Coeur Heart muscles papillaires papillary.svg",
+      "synonyms": [
+        "01 Coeur Heart muscles papillaires papillary.svg",
+        "01 Coeur Heart muscles papillaires papillary"
+      ],
+      "topic": "cardiovascular",
+      "tags": [
+        "cardiovascular",
+        "heart"
+      ],
+      "local_path": "assets/medical_illustrations/commons/120793779.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:01_Coeur_Heart_muscles_papillaires_papillary.svg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/01_Coeur_Heart_muscles_papillaires_papillary.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Drpaulineneveu | Own work",
+      "sha256": "2815145dccb0acf0bbdd5b2e71245dad436f6412a33bb93162e025dbcad42a8c",
+      "width": 1323,
+      "height": 1200,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.120793822",
+      "page_id": 120793822,
+      "asset_name": "01 Coeur Heart oreillette droite right atrium.svg",
+      "synonyms": [
+        "01 Coeur Heart oreillette droite right atrium.svg",
+        "01 Coeur Heart oreillette droite right atrium"
+      ],
+      "topic": "cardiovascular",
+      "tags": [
+        "cardiovascular",
+        "heart"
+      ],
+      "local_path": "assets/medical_illustrations/commons/120793822.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:01_Coeur_Heart_oreillette_droite_right_atrium.svg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/01_Coeur_Heart_oreillette_droite_right_atrium.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Drpaulineneveu | Own work",
+      "sha256": "55c69594009bfb18cad713c04fa2bba5eea5bd4fc1b06e0b8cff4ae026de49c9",
+      "width": 1580,
+      "height": 1200,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.120793896",
+      "page_id": 120793896,
+      "asset_name": "01 Coeur Heart oreillette gauche left atrium.svg",
+      "synonyms": [
+        "01 Coeur Heart oreillette gauche left atrium.svg",
+        "01 Coeur Heart oreillette gauche left atrium"
+      ],
+      "topic": "cardiovascular",
+      "tags": [
+        "cardiovascular",
+        "heart"
+      ],
+      "local_path": "assets/medical_illustrations/commons/120793896.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:01_Coeur_Heart_oreillette_gauche_left_atrium.svg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/01_Coeur_Heart_oreillette_gauche_left_atrium.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Drpaulineneveu | Own work",
+      "sha256": "eed8bfd9c1f935166404e9025d80401bb74ae4533cec447d14c05bb62271838c",
+      "width": 1600,
+      "height": 1049,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.120793965",
+      "page_id": 120793965,
+      "asset_name": "01 Coeur Heart valves.svg",
+      "synonyms": [
+        "01 Coeur Heart valves.svg",
+        "01 Coeur Heart valves"
+      ],
+      "topic": "cardiovascular",
+      "tags": [
+        "cardiovascular",
+        "heart"
+      ],
+      "local_path": "assets/medical_illustrations/commons/120793965.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:01_Coeur_Heart_valves.svg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/01_Coeur_Heart_valves.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Drpaulineneveu | Own work",
+      "sha256": "fb18a29e9968e5f004fbf126b308e552c67c6dcf7f5c1dd759d14aa8cbbb4bbb",
+      "width": 1600,
+      "height": 995,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.120793994",
+      "page_id": 120793994,
+      "asset_name": "01 Coeur Heart ventricule droit right.svg",
+      "synonyms": [
+        "01 Coeur Heart ventricule droit right.svg",
+        "01 Coeur Heart ventricule droit right"
+      ],
+      "topic": "cardiovascular",
+      "tags": [
+        "cardiovascular",
+        "heart"
+      ],
+      "local_path": "assets/medical_illustrations/commons/120793994.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:01_Coeur_Heart_ventricule_droit_right.svg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/01_Coeur_Heart_ventricule_droit_right.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Drpaulineneveu | Own work",
+      "sha256": "c36e4a9d1e5eaed26194ccd12cf38eeb32f19767aa459aaf14fcd76d00796dfe",
+      "width": 1600,
+      "height": 1025,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.120794019",
+      "page_id": 120794019,
+      "asset_name": "01 Coeur Heart ventricule gauche left.svg",
+      "synonyms": [
+        "01 Coeur Heart ventricule gauche left.svg",
+        "01 Coeur Heart ventricule gauche left"
+      ],
+      "topic": "cardiovascular",
+      "tags": [
+        "cardiovascular",
+        "heart"
+      ],
+      "local_path": "assets/medical_illustrations/commons/120794019.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:01_Coeur_Heart_ventricule_gauche_left.svg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/01_Coeur_Heart_ventricule_gauche_left.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Drpaulineneveu | Own work",
+      "sha256": "82f1993b14a4bf35d8e7ef0243ae245263fa7860f4a3eda192141b3ff9a443e2",
+      "width": 1600,
+      "height": 1038,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.121736558",
+      "page_id": 121736558,
+      "asset_name": "014-insulin-4ins.png",
+      "synonyms": [
+        "014-insulin-4ins.png",
+        "014-insulin-4ins"
+      ],
+      "topic": "diabetes",
+      "tags": [
+        "diabetes",
+        "insulin"
+      ],
+      "local_path": "assets/medical_illustrations/commons/121736558.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:014-insulin-4ins.png",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/014-insulin-4ins.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "David Goodsell | doi: 10.2210/rcsb_pdb/mom_2001_2",
+      "sha256": "42dc00c304566b0bc4d880159f653fe35576c6f6dcdb0910f233b1aa933b0a3a",
+      "width": 324,
+      "height": 316,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.125215833",
+      "page_id": 125215833,
+      "asset_name": "Air curtain sign of a normal lung as shown on ultrasound in sagittal view.png",
+      "synonyms": [
+        "Air curtain sign of a normal lung as shown on ultrasound in sagittal view.png",
+        "Air curtain sign of a normal lung as shown on ultrasound in sagittal view"
+      ],
+      "topic": "respiratory",
+      "tags": [
+        "respiratory"
+      ],
+      "local_path": "assets/medical_illustrations/commons/125215833.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Air_curtain_sign_of_a_normal_lung_as_shown_on_ultrasound_in_sagittal_view.png",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Air_curtain_sign_of_a_normal_lung_as_shown_on_ultrasound_in_sagittal_view.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Cerevisae | Own work",
+      "sha256": "2c48afbdd6883adbddd15aeb28c0a24e32e37e371ac0f423c2bc5df7f3c81958",
+      "width": 1024,
+      "height": 698,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.126464032",
+      "page_id": 126464032,
+      "asset_name": "Anatomytool Alveolar exchange of oxygen English labels.jpg",
+      "synonyms": [
+        "Anatomytool Alveolar exchange of oxygen English labels.jpg",
+        "Anatomytool Alveolar exchange of oxygen English labels"
+      ],
+      "topic": "respiratory",
+      "tags": [
+        "respiratory"
+      ],
+      "local_path": "assets/medical_illustrations/commons/126464032.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anatomytool_Alveolar_exchange_of_oxygen_English_labels.jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Anatomytool_Alveolar_exchange_of_oxygen_English_labels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Cenveo | https://anatomytool.org/content/cenveo-drawing-alveolar-exchange-oxygen-english-labels",
+      "sha256": "8acbfb4db817871de97217319f45317f69616cea026a3bb8a7b3124c3d4ded75",
+      "width": 761,
+      "height": 948,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.126464458",
+      "page_id": 126464458,
+      "asset_name": "Anatomytool Dually innervated heart and lungs English.jpg",
+      "synonyms": [
+        "Anatomytool Dually innervated heart and lungs English.jpg",
+        "Anatomytool Dually innervated heart and lungs English"
+      ],
+      "topic": "respiratory",
+      "tags": [
+        "heart",
+        "neuron",
+        "respiratory"
+      ],
+      "local_path": "assets/medical_illustrations/commons/126464458.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anatomytool_Dually_innervated_heart_and_lungs_English.jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Anatomytool_Dually_innervated_heart_and_lungs_English.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Cenveo | https://anatomytool.org/content/cenveo-drawing-dually-innervated-heart-and-lungs-english-labels",
+      "sha256": "9bef31e19dd09d76f276ede62b5c17c9b582ddeffe1421921bdd96fa866d9832",
+      "width": 810,
+      "height": 388,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.13674188",
+      "page_id": 13674188,
+      "asset_name": "Anatomy and physiology of animals Kidney tubule or nephron.jpg",
+      "synonyms": [
+        "Anatomy and physiology of animals Kidney tubule or nephron.jpg",
+        "Anatomy and physiology of animals Kidney tubule or nephron"
+      ],
+      "topic": "renal",
+      "tags": [
+        "kidney",
+        "nephron",
+        "renal"
+      ],
+      "local_path": "assets/medical_illustrations/commons/13674188.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anatomy_and_physiology_of_animals_Kidney_tubule_or_nephron.jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Anatomy_and_physiology_of_animals_Kidney_tubule_or_nephron.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "The original uploader was Sunshineconnelly at English Wikibooks . | Transferred from en.wikibooks to Commons by Adrignola using CommonsHelper .",
+      "sha256": "bcb45e3bcff4e8fe0a41bf8313ac185ff3f0bb10b6a4df03a0c8341add04e014",
+      "width": 632,
+      "height": 351,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.13683539",
+      "page_id": 13683539,
+      "asset_name": "Anatomy and physiology of animals Several kidney tubules or nephrons.jpg",
+      "synonyms": [
+        "Anatomy and physiology of animals Several kidney tubules or nephrons.jpg",
+        "Anatomy and physiology of animals Several kidney tubules or nephrons"
+      ],
+      "topic": "renal",
+      "tags": [
+        "kidney",
+        "nephron",
+        "renal"
+      ],
+      "local_path": "assets/medical_illustrations/commons/13683539.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anatomy_and_physiology_of_animals_Several_kidney_tubules_or_nephrons.jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Anatomy_and_physiology_of_animals_Several_kidney_tubules_or_nephrons.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "The original uploader was Sunshineconnelly at English Wikibooks . | Transferred from en.wikibooks to Commons by Adrignola using CommonsHelper .",
+      "sha256": "2b6a1046f6bfe4c6bba74b0bdf2b30dcd93374ff0774e2aa30930b462700066d",
+      "width": 591,
+      "height": 328,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.141120037",
+      "page_id": 141120037,
+      "asset_name": "3D model of a human heart.stl",
+      "synonyms": [
+        "3D model of a human heart.stl",
+        "3D model of a human heart"
+      ],
+      "topic": "cardiovascular",
+      "tags": [
+        "cardiovascular",
+        "heart"
+      ],
+      "local_path": "assets/medical_illustrations/commons/141120037.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:3D_model_of_a_human_heart.stl",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/3D_model_of_a_human_heart.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "\"Realistic Human Heart\" by neshallads is licensed under Creative Commons Attribution ( http://creativecommons.org/licenses/by/4.0/ ). | https://sketchfab.com/3d-models/realistic-human-heart-3f8072336ce94d18b3d0d055a1ece089",
+      "sha256": "8c864fd137b4cd5871cf917dfd0dfdc3cbe881e170212543d5c81d4c160d5fc5",
+      "width": 1600,
+      "height": 1200,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.141800782",
+      "page_id": 141800782,
+      "asset_name": "Central (cardiovascular) and peripheral (skeletal muscle) adaptations to exercise training.jpg",
+      "synonyms": [
+        "Central (cardiovascular) and peripheral (skeletal muscle) adaptations to exercise training.jpg",
+        "Central (cardiovascular) and peripheral (skeletal muscle) adaptations to exercise training"
+      ],
+      "topic": "cardiovascular",
+      "tags": [
+        "cardiovascular",
+        "vascular"
+      ],
+      "local_path": "assets/medical_illustrations/commons/141800782.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Central_(cardiovascular)_and_peripheral_(skeletal_muscle)_adaptations_to_exercise_training.jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Central_%28cardiovascular%29_and_peripheral_%28skeletal_muscle%29_adaptations_to_exercise_training.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "John A. Hawley, Michael J. Joyner, Daniel J. Green | https://physoc.onlinelibrary.wiley.com/doi/full/10.1113/JP278761",
+      "sha256": "c3928f3e547e990405f65fcb5a9ec3362819eebdb9e73e9120134870ff184c30",
+      "width": 998,
+      "height": 1200,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.142168163",
+      "page_id": 142168163,
+      "asset_name": "Brain AS.stl",
+      "synonyms": [
+        "Brain AS.stl",
+        "Brain AS"
+      ],
+      "topic": "neurological",
+      "tags": [
+        "brain",
+        "neurological"
+      ],
+      "local_path": "assets/medical_illustrations/commons/142168163.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Brain_AS.stl",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Brain_AS.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "AgnieszkaStarostecka | Own work",
+      "sha256": "0c1cc6e39844a0b17d0e2db988848b8085ce02047d61fb19df436a23fcfda46e",
+      "width": 1600,
+      "height": 1200,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.145265897",
+      "page_id": 145265897,
+      "asset_name": "Aortic and ventricular pressure over two cardiac cycles.svg",
+      "synonyms": [
+        "Aortic and ventricular pressure over two cardiac cycles.svg",
+        "Aortic and ventricular pressure over two cardiac cycles"
+      ],
+      "topic": "cardiovascular",
+      "tags": [
+        "cardiovascular",
+        "heart"
+      ],
+      "local_path": "assets/medical_illustrations/commons/145265897.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aortic_and_ventricular_pressure_over_two_cardiac_cycles.svg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Aortic_and_ventricular_pressure_over_two_cardiac_cycles.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "MikeRun | Own work",
+      "sha256": "b2258ea55b87f6132070de7da49a46c0ca1ef7ea0b484afec3dfe4f2d790c189",
+      "width": 1600,
+      "height": 571,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.145266261",
+      "page_id": 145266261,
+      "asset_name": "Aortic and ventricular pressure over two cardiac cycles DE.svg",
+      "synonyms": [
+        "Aortic and ventricular pressure over two cardiac cycles DE.svg",
+        "Aortic and ventricular pressure over two cardiac cycles DE"
+      ],
+      "topic": "cardiovascular",
+      "tags": [
+        "cardiovascular",
+        "heart"
+      ],
+      "local_path": "assets/medical_illustrations/commons/145266261.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aortic_and_ventricular_pressure_over_two_cardiac_cycles_DE.svg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Aortic_and_ventricular_pressure_over_two_cardiac_cycles_DE.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "MikeRun | Own work",
+      "sha256": "264f98998f9ab81ab736cf2e93cc156dfc199f78a681b7aca0a1058bbd85bdeb",
+      "width": 1600,
+      "height": 571,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.148189918",
+      "page_id": 148189918,
+      "asset_name": "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53680592261).jpg",
+      "synonyms": [
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53680592261).jpg",
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53680592261)"
+      ],
+      "topic": "diabetes",
+      "tags": [
+        "diabetes",
+        "insulin"
+      ],
+      "local_path": "assets/medical_illustrations/commons/148189918.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:26.04.2024_-_Cerimônia_de_inauguração_da_planta_de_produção_de_insulina_da_Biomm_(53680592261).jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/26.04.2024_-_Cerim%C3%B4nia_de_inaugura%C3%A7%C3%A3o_da_planta_de_produ%C3%A7%C3%A3o_de_insulina_da_Biomm_%2853680592261%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "attribution": "Lula Oficial | 26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm",
+      "sha256": "080381adc856af3d4141299de8ece5e4f2dce5b0aaa84015d8ed15b84ccebd97",
+      "width": 1600,
+      "height": 1048,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.148189919",
+      "page_id": 148189919,
+      "asset_name": "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53680956199).jpg",
+      "synonyms": [
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53680956199).jpg",
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53680956199)"
+      ],
+      "topic": "diabetes",
+      "tags": [
+        "diabetes",
+        "insulin"
+      ],
+      "local_path": "assets/medical_illustrations/commons/148189919.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:26.04.2024_-_Cerimônia_de_inauguração_da_planta_de_produção_de_insulina_da_Biomm_(53680956199).jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/26.04.2024_-_Cerim%C3%B4nia_de_inaugura%C3%A7%C3%A3o_da_planta_de_produ%C3%A7%C3%A3o_de_insulina_da_Biomm_%2853680956199%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "attribution": "Lula Oficial | 26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm",
+      "sha256": "779007d2f1c3009db5f87c937a7f6486e28d5c8f95684ed69cbe830536d4cccd",
+      "width": 1600,
+      "height": 1077,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.148189920",
+      "page_id": 148189920,
+      "asset_name": "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53680956259).jpg",
+      "synonyms": [
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53680956259).jpg",
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53680956259)"
+      ],
+      "topic": "diabetes",
+      "tags": [
+        "diabetes",
+        "insulin"
+      ],
+      "local_path": "assets/medical_illustrations/commons/148189920.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:26.04.2024_-_Cerimônia_de_inauguração_da_planta_de_produção_de_insulina_da_Biomm_(53680956259).jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/26.04.2024_-_Cerim%C3%B4nia_de_inaugura%C3%A7%C3%A3o_da_planta_de_produ%C3%A7%C3%A3o_de_insulina_da_Biomm_%2853680956259%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "attribution": "Lula Oficial | 26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm",
+      "sha256": "6ae98a9ecf34e62979f3d3f6803da3ad7b48a903f2f049dc78008e0bb7ef6248",
+      "width": 1600,
+      "height": 1036,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.148189922",
+      "page_id": 148189922,
+      "asset_name": "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53680818143).jpg",
+      "synonyms": [
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53680818143).jpg",
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53680818143)"
+      ],
+      "topic": "diabetes",
+      "tags": [
+        "diabetes",
+        "insulin"
+      ],
+      "local_path": "assets/medical_illustrations/commons/148189922.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:26.04.2024_-_Cerimônia_de_inauguração_da_planta_de_produção_de_insulina_da_Biomm_(53680818143).jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/26.04.2024_-_Cerim%C3%B4nia_de_inaugura%C3%A7%C3%A3o_da_planta_de_produ%C3%A7%C3%A3o_de_insulina_da_Biomm_%2853680818143%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "attribution": "Lula Oficial | 26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm",
+      "sha256": "da4cdb2703314f08bd7fcdabe9f8a1529c824001c5cbcab28c16b272d47e0454",
+      "width": 1599,
+      "height": 1200,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.148189923",
+      "page_id": 148189923,
+      "asset_name": "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53680818163).jpg",
+      "synonyms": [
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53680818163).jpg",
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53680818163)"
+      ],
+      "topic": "diabetes",
+      "tags": [
+        "diabetes",
+        "insulin"
+      ],
+      "local_path": "assets/medical_illustrations/commons/148189923.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:26.04.2024_-_Cerimônia_de_inauguração_da_planta_de_produção_de_insulina_da_Biomm_(53680818163).jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/26.04.2024_-_Cerim%C3%B4nia_de_inaugura%C3%A7%C3%A3o_da_planta_de_produ%C3%A7%C3%A3o_de_insulina_da_Biomm_%2853680818163%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "attribution": "Lula Oficial | 26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm",
+      "sha256": "708eae8f7085888a3d92c8e565eb60864ce56dbf39cfe411f500be20843dcec0",
+      "width": 1600,
+      "height": 1077,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.148189925",
+      "page_id": 148189925,
+      "asset_name": "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53680592126).jpg",
+      "synonyms": [
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53680592126).jpg",
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53680592126)"
+      ],
+      "topic": "diabetes",
+      "tags": [
+        "diabetes",
+        "insulin"
+      ],
+      "local_path": "assets/medical_illustrations/commons/148189925.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:26.04.2024_-_Cerimônia_de_inauguração_da_planta_de_produção_de_insulina_da_Biomm_(53680592126).jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/26.04.2024_-_Cerim%C3%B4nia_de_inaugura%C3%A7%C3%A3o_da_planta_de_produ%C3%A7%C3%A3o_de_insulina_da_Biomm_%2853680592126%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "attribution": "Lula Oficial | 26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm",
+      "sha256": "813bf3bd2f27a880fd569058bac21ae922997948ac5f8e59002d0b2ed1343b41",
+      "width": 1522,
+      "height": 1200,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.148189926",
+      "page_id": 148189926,
+      "asset_name": "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53679730677).jpg",
+      "synonyms": [
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53679730677).jpg",
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53679730677)"
+      ],
+      "topic": "diabetes",
+      "tags": [
+        "diabetes",
+        "insulin"
+      ],
+      "local_path": "assets/medical_illustrations/commons/148189926.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:26.04.2024_-_Cerimônia_de_inauguração_da_planta_de_produção_de_insulina_da_Biomm_(53679730677).jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/26.04.2024_-_Cerim%C3%B4nia_de_inaugura%C3%A7%C3%A3o_da_planta_de_produ%C3%A7%C3%A3o_de_insulina_da_Biomm_%2853679730677%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "attribution": "Lula Oficial | 26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm",
+      "sha256": "2ca95f33ec530c0b90d558e1bfe7cd396038c3fc65ea55bfa1bd6a3c09ef383b",
+      "width": 1600,
+      "height": 945,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.148189927",
+      "page_id": 148189927,
+      "asset_name": "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53679730582).jpg",
+      "synonyms": [
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53679730582).jpg",
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53679730582)"
+      ],
+      "topic": "diabetes",
+      "tags": [
+        "diabetes",
+        "insulin"
+      ],
+      "local_path": "assets/medical_illustrations/commons/148189927.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:26.04.2024_-_Cerimônia_de_inauguração_da_planta_de_produção_de_insulina_da_Biomm_(53679730582).jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/26.04.2024_-_Cerim%C3%B4nia_de_inaugura%C3%A7%C3%A3o_da_planta_de_produ%C3%A7%C3%A3o_de_insulina_da_Biomm_%2853679730582%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "attribution": "Lula Oficial | 26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm",
+      "sha256": "b4a141d56ff9c83b4aafb13daef963b4cad5f2c27ac572147bde985088f59153",
+      "width": 1233,
+      "height": 1200,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.148189928",
+      "page_id": 148189928,
+      "asset_name": "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53681051135).jpg",
+      "synonyms": [
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53681051135).jpg",
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53681051135)"
+      ],
+      "topic": "diabetes",
+      "tags": [
+        "diabetes",
+        "insulin"
+      ],
+      "local_path": "assets/medical_illustrations/commons/148189928.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:26.04.2024_-_Cerimônia_de_inauguração_da_planta_de_produção_de_insulina_da_Biomm_(53681051135).jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/26.04.2024_-_Cerim%C3%B4nia_de_inaugura%C3%A7%C3%A3o_da_planta_de_produ%C3%A7%C3%A3o_de_insulina_da_Biomm_%2853681051135%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "attribution": "Lula Oficial | 26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm",
+      "sha256": "930660df9e965646e453f40615fca64fc5fa5480d6325c194f8c0887a2735bbe",
+      "width": 1600,
+      "height": 936,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.148189930",
+      "page_id": 148189930,
+      "asset_name": "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53679730607).jpg",
+      "synonyms": [
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53679730607).jpg",
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53679730607)"
+      ],
+      "topic": "diabetes",
+      "tags": [
+        "diabetes",
+        "insulin"
+      ],
+      "local_path": "assets/medical_illustrations/commons/148189930.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:26.04.2024_-_Cerimônia_de_inauguração_da_planta_de_produção_de_insulina_da_Biomm_(53679730607).jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/26.04.2024_-_Cerim%C3%B4nia_de_inaugura%C3%A7%C3%A3o_da_planta_de_produ%C3%A7%C3%A3o_de_insulina_da_Biomm_%2853679730607%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "attribution": "Lula Oficial | 26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm",
+      "sha256": "bb2a5cf6fcff9ecd7851b495298d152757bb2292e6e04dfe397081f8a3061188",
+      "width": 1600,
+      "height": 996,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.148189932",
+      "page_id": 148189932,
+      "asset_name": "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53681051045).jpg",
+      "synonyms": [
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53681051045).jpg",
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53681051045)"
+      ],
+      "topic": "diabetes",
+      "tags": [
+        "diabetes",
+        "insulin"
+      ],
+      "local_path": "assets/medical_illustrations/commons/148189932.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:26.04.2024_-_Cerimônia_de_inauguração_da_planta_de_produção_de_insulina_da_Biomm_(53681051045).jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/26.04.2024_-_Cerim%C3%B4nia_de_inaugura%C3%A7%C3%A3o_da_planta_de_produ%C3%A7%C3%A3o_de_insulina_da_Biomm_%2853681051045%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "attribution": "Lula Oficial | 26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm",
+      "sha256": "fb8aacbce0bcc075b4348236cdaade1d2160975f3183b342680e151344762a06",
+      "width": 1600,
+      "height": 996,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.148189933",
+      "page_id": 148189933,
+      "asset_name": "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53680817938).jpg",
+      "synonyms": [
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53680817938).jpg",
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53680817938)"
+      ],
+      "topic": "diabetes",
+      "tags": [
+        "diabetes",
+        "insulin"
+      ],
+      "local_path": "assets/medical_illustrations/commons/148189933.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:26.04.2024_-_Cerimônia_de_inauguração_da_planta_de_produção_de_insulina_da_Biomm_(53680817938).jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/26.04.2024_-_Cerim%C3%B4nia_de_inaugura%C3%A7%C3%A3o_da_planta_de_produ%C3%A7%C3%A3o_de_insulina_da_Biomm_%2853680817938%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "attribution": "Lula Oficial | 26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm",
+      "sha256": "cda2d74d9d3ff4e9d3d0586c48bb1c46257ce706a851e7197b8886fd4527d8f4",
+      "width": 1600,
+      "height": 996,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.148189935",
+      "page_id": 148189935,
+      "asset_name": "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53681004909).jpg",
+      "synonyms": [
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53681004909).jpg",
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53681004909)"
+      ],
+      "topic": "diabetes",
+      "tags": [
+        "diabetes",
+        "insulin"
+      ],
+      "local_path": "assets/medical_illustrations/commons/148189935.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:26.04.2024_-_Cerimônia_de_inauguração_da_planta_de_produção_de_insulina_da_Biomm_(53681004909).jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/26.04.2024_-_Cerim%C3%B4nia_de_inaugura%C3%A7%C3%A3o_da_planta_de_produ%C3%A7%C3%A3o_de_insulina_da_Biomm_%2853681004909%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "attribution": "Lula Oficial | 26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm",
+      "sha256": "b3e825ab25b932d18ea4055f06af63f46d994784260e2b45220d8d5219b752f9",
+      "width": 1417,
+      "height": 1200,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.148189936",
+      "page_id": 148189936,
+      "asset_name": "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53679779347).jpg",
+      "synonyms": [
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53679779347).jpg",
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53679779347)"
+      ],
+      "topic": "diabetes",
+      "tags": [
+        "diabetes",
+        "insulin"
+      ],
+      "local_path": "assets/medical_illustrations/commons/148189936.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:26.04.2024_-_Cerimônia_de_inauguração_da_planta_de_produção_de_insulina_da_Biomm_(53679779347).jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/26.04.2024_-_Cerim%C3%B4nia_de_inaugura%C3%A7%C3%A3o_da_planta_de_produ%C3%A7%C3%A3o_de_insulina_da_Biomm_%2853679779347%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "attribution": "Lula Oficial | 26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm",
+      "sha256": "ac164fe3d8a19445fcb1b0f107031b0345f7d2ef35ed687bccf9cafb04db46bb",
+      "width": 1600,
+      "height": 1137,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.148189939",
+      "page_id": 148189939,
+      "asset_name": "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53681004874).jpg",
+      "synonyms": [
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53681004874).jpg",
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53681004874)"
+      ],
+      "topic": "diabetes",
+      "tags": [
+        "diabetes",
+        "insulin"
+      ],
+      "local_path": "assets/medical_illustrations/commons/148189939.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:26.04.2024_-_Cerimônia_de_inauguração_da_planta_de_produção_de_insulina_da_Biomm_(53681004874).jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/26.04.2024_-_Cerim%C3%B4nia_de_inaugura%C3%A7%C3%A3o_da_planta_de_produ%C3%A7%C3%A3o_de_insulina_da_Biomm_%2853681004874%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "attribution": "Lula Oficial | 26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm",
+      "sha256": "3d5249cc5a6cdfd67eaeeb625aec22f0edea95a55e49120e5eba02fd467f204a",
+      "width": 1600,
+      "height": 1137,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.148189940",
+      "page_id": 148189940,
+      "asset_name": "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53681038713).jpg",
+      "synonyms": [
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53681038713).jpg",
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53681038713)"
+      ],
+      "topic": "diabetes",
+      "tags": [
+        "diabetes",
+        "insulin"
+      ],
+      "local_path": "assets/medical_illustrations/commons/148189940.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:26.04.2024_-_Cerimônia_de_inauguração_da_planta_de_produção_de_insulina_da_Biomm_(53681038713).jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/26.04.2024_-_Cerim%C3%B4nia_de_inaugura%C3%A7%C3%A3o_da_planta_de_produ%C3%A7%C3%A3o_de_insulina_da_Biomm_%2853681038713%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "attribution": "Lula Oficial | 26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm",
+      "sha256": "2e4b45f65bac97b71df3556a62313b697c5dc5007f6b9d23732cf98b59a84483",
+      "width": 1600,
+      "height": 1113,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.148189941",
+      "page_id": 148189941,
+      "asset_name": "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53680867103).jpg",
+      "synonyms": [
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53680867103).jpg",
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53680867103)"
+      ],
+      "topic": "diabetes",
+      "tags": [
+        "diabetes",
+        "insulin"
+      ],
+      "local_path": "assets/medical_illustrations/commons/148189941.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:26.04.2024_-_Cerimônia_de_inauguração_da_planta_de_produção_de_insulina_da_Biomm_(53680867103).jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/26.04.2024_-_Cerim%C3%B4nia_de_inaugura%C3%A7%C3%A3o_da_planta_de_produ%C3%A7%C3%A3o_de_insulina_da_Biomm_%2853680867103%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "attribution": "Lula Oficial | 26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm",
+      "sha256": "3c32c64082603b431b48ab30bb3e2f73787545c3a161dfce2036d1e4d046ee77",
+      "width": 1417,
+      "height": 1200,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.148189944",
+      "page_id": 148189944,
+      "asset_name": "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53680810796).jpg",
+      "synonyms": [
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53680810796).jpg",
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53680810796)"
+      ],
+      "topic": "diabetes",
+      "tags": [
+        "diabetes",
+        "insulin"
+      ],
+      "local_path": "assets/medical_illustrations/commons/148189944.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:26.04.2024_-_Cerimônia_de_inauguração_da_planta_de_produção_de_insulina_da_Biomm_(53680810796).jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/26.04.2024_-_Cerim%C3%B4nia_de_inaugura%C3%A7%C3%A3o_da_planta_de_produ%C3%A7%C3%A3o_de_insulina_da_Biomm_%2853680810796%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "attribution": "Lula Oficial | 26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm",
+      "sha256": "45e8bf9df30909f1b7fe43eb8fad987f68ee536a1f9e74185600ba437cc2d304",
+      "width": 1600,
+      "height": 1113,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.148189945",
+      "page_id": 148189945,
+      "asset_name": "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53681271095).jpg",
+      "synonyms": [
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53681271095).jpg",
+        "26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm (53681271095)"
+      ],
+      "topic": "diabetes",
+      "tags": [
+        "diabetes",
+        "insulin"
+      ],
+      "local_path": "assets/medical_illustrations/commons/148189945.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:26.04.2024_-_Cerimônia_de_inauguração_da_planta_de_produção_de_insulina_da_Biomm_(53681271095).jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/26.04.2024_-_Cerim%C3%B4nia_de_inaugura%C3%A7%C3%A3o_da_planta_de_produ%C3%A7%C3%A3o_de_insulina_da_Biomm_%2853681271095%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "attribution": "Lula Oficial | 26.04.2024 - Cerimônia de inauguração da planta de produção de insulina da Biomm",
+      "sha256": "3f60fc288502820c6824a019761f4f5ec455780a155ee8d55128466254e05ae9",
+      "width": 1600,
+      "height": 1113,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.148189986",
+      "page_id": 148189986,
+      "asset_name": "26.04.2024 - Visita à planta de produção de insulina da Biomm (53679342717).jpg",
+      "synonyms": [
+        "26.04.2024 - Visita à planta de produção de insulina da Biomm (53679342717).jpg",
+        "26.04.2024 - Visita à planta de produção de insulina da Biomm (53679342717)"
+      ],
+      "topic": "diabetes",
+      "tags": [
+        "diabetes",
+        "insulin"
+      ],
+      "local_path": "assets/medical_illustrations/commons/148189986.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:26.04.2024_-_Visita_à_planta_de_produção_de_insulina_da_Biomm_(53679342717).jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/26.04.2024_-_Visita_%C3%A0_planta_de_produ%C3%A7%C3%A3o_de_insulina_da_Biomm_%2853679342717%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "attribution": "Lula Oficial | 26.04.2024 - Visita à planta de produção de insulina da Biomm",
+      "sha256": "e7d5937ce4f1c60cebf22fc6ddf7c409ad9bec7641d25671613cb9a5ed927544",
+      "width": 1600,
+      "height": 915,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.148190022",
+      "page_id": 148190022,
+      "asset_name": "26.04.2024 - Visita à planta de produção de insulina da Biomm (53679342977).jpg",
+      "synonyms": [
+        "26.04.2024 - Visita à planta de produção de insulina da Biomm (53679342977).jpg",
+        "26.04.2024 - Visita à planta de produção de insulina da Biomm (53679342977)"
+      ],
+      "topic": "diabetes",
+      "tags": [
+        "diabetes",
+        "insulin"
+      ],
+      "local_path": "assets/medical_illustrations/commons/148190022.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:26.04.2024_-_Visita_à_planta_de_produção_de_insulina_da_Biomm_(53679342977).jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/26.04.2024_-_Visita_%C3%A0_planta_de_produ%C3%A7%C3%A3o_de_insulina_da_Biomm_%2853679342977%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "attribution": "Lula Oficial | 26.04.2024 - Visita à planta de produção de insulina da Biomm",
+      "sha256": "f2b7fc24b98fb7756d88bae353ab5bc79cc419faeeb644ed93ed99f09aadba99",
+      "width": 1600,
+      "height": 963,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.148190023",
+      "page_id": 148190023,
+      "asset_name": "26.04.2024 - Visita à planta de produção de insulina da Biomm (53679342837).jpg",
+      "synonyms": [
+        "26.04.2024 - Visita à planta de produção de insulina da Biomm (53679342837).jpg",
+        "26.04.2024 - Visita à planta de produção de insulina da Biomm (53679342837)"
+      ],
+      "topic": "diabetes",
+      "tags": [
+        "diabetes",
+        "insulin"
+      ],
+      "local_path": "assets/medical_illustrations/commons/148190023.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:26.04.2024_-_Visita_à_planta_de_produção_de_insulina_da_Biomm_(53679342837).jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/26.04.2024_-_Visita_%C3%A0_planta_de_produ%C3%A7%C3%A3o_de_insulina_da_Biomm_%2853679342837%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "attribution": "Lula Oficial | 26.04.2024 - Visita à planta de produção de insulina da Biomm",
+      "sha256": "c4ef2e1fc6b1bad87111ba4e8bd6856510b57c009a9284521d21f3a0ded36aaa",
+      "width": 1369,
+      "height": 1200,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.151627477",
+      "page_id": 151627477,
+      "asset_name": "Heart diagram with arrows.jpg",
+      "synonyms": [
+        "Heart diagram with arrows.jpg",
+        "Heart diagram with arrows"
+      ],
+      "topic": "cardiovascular",
+      "tags": [
+        "cardiovascular",
+        "heart"
+      ],
+      "local_path": "assets/medical_illustrations/commons/151627477.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Heart_diagram_with_arrows.jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Heart_diagram_with_arrows.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Rachel Sanchez Thwing | Own work",
+      "sha256": "4fe7a2404536eaec526c62db3f295b27f14a31d11e656ba2945714af08132e97",
+      "width": 960,
+      "height": 540,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.175261987",
+      "page_id": 175261987,
+      "asset_name": "Airway epithelial differentiation pathways.png",
+      "synonyms": [
+        "Airway epithelial differentiation pathways.png",
+        "Airway epithelial differentiation pathways"
+      ],
+      "topic": "respiratory",
+      "tags": [
+        "respiratory"
+      ],
+      "local_path": "assets/medical_illustrations/commons/175261987.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Airway_epithelial_differentiation_pathways.png",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Airway_epithelial_differentiation_pathways.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Cumplido-Laso, G.; Benitez, D.A.; Mulero-Navarro, S.; Carvajal-Gonzalez, J.M. | https://www.mdpi.com/1422-0067/24/19/14789 Cumplido-Laso, G.; Benitez, D.A.; Mulero-Navarro, S.; Carvajal-Gonzalez, J.M. Transcriptional Regulation of Airway Epithelial Cell Differentiation: Insights into the Notch Pathway and Beyond. Int. J. Mol. Sci. 2023, 24, 14789. https://doi.org/10.3390/ijms241914789",
+      "sha256": "16853ebe4e717ca20b4f541483eb68174913ac4e8e0b1f4ea17f5737efa14864",
+      "width": 1111,
+      "height": 1200,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.204749387",
+      "page_id": 204749387,
+      "asset_name": "Heart blood flow in Tamil.svg",
+      "synonyms": [
+        "Heart blood flow in Tamil.svg",
+        "Heart blood flow in Tamil"
+      ],
+      "topic": "cardiovascular",
+      "tags": [
+        "blood",
+        "cardiovascular",
+        "circulation",
+        "heart"
+      ],
+      "local_path": "assets/medical_illustrations/commons/204749387.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Heart_blood_flow_in_Tamil.svg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Heart_blood_flow_in_Tamil.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Preetha20 | Own work",
+      "sha256": "66e2d5a33bd50650cdd6decd95c54f078a2ad32e071e1496c0ac5e69a648a09b",
+      "width": 1600,
+      "height": 1067,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.205186973",
+      "page_id": 205186973,
+      "asset_name": "Blood circulation diagram Tamil.svg",
+      "synonyms": [
+        "Blood circulation diagram Tamil.svg",
+        "Blood circulation diagram Tamil"
+      ],
+      "topic": "cardiovascular",
+      "tags": [
+        "blood",
+        "cardiovascular",
+        "circulation"
+      ],
+      "local_path": "assets/medical_illustrations/commons/205186973.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Blood_circulation_diagram_Tamil.svg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Blood_circulation_diagram_Tamil.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Ashik411 | Own work",
+      "sha256": "b60285175cb85bc0095de97d64eb5fdb4a7cc1ea2265ed4e5d169893422017cd",
+      "width": 1600,
+      "height": 1040,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.205187101",
+      "page_id": 205187101,
+      "asset_name": "Alveoli gas exchange Tamil.svg",
+      "synonyms": [
+        "Alveoli gas exchange Tamil.svg",
+        "Alveoli gas exchange Tamil"
+      ],
+      "topic": "respiratory",
+      "tags": [
+        "respiratory"
+      ],
+      "local_path": "assets/medical_illustrations/commons/205187101.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Alveoli_gas_exchange_Tamil.svg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Alveoli_gas_exchange_Tamil.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Ashik411 | Own work",
+      "sha256": "475689076d309985cd85c8c1a142925e50803ec6a3d1417c9d3835f34d0b8a87",
+      "width": 1600,
+      "height": 1040,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.22471911",
+      "page_id": 22471911,
+      "asset_name": "Collective-Cell-Migration-Drives-Morphogenesis-of-the-Kidney-Nephron-pbio.1000009.sv006.ogv",
+      "synonyms": [
+        "Collective-Cell-Migration-Drives-Morphogenesis-of-the-Kidney-Nephron-pbio.1000009.sv006.ogv",
+        "Collective-Cell-Migration-Drives-Morphogenesis-of-the-Kidney-Nephron-pbio.1000009.sv006"
+      ],
+      "topic": "renal",
+      "tags": [
+        "cell",
+        "kidney",
+        "nephron",
+        "renal"
+      ],
+      "local_path": "assets/medical_illustrations/commons/22471911.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Collective-Cell-Migration-Drives-Morphogenesis-of-the-Kidney-Nephron-pbio.1000009.sv006.ogv",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Collective-Cell-Migration-Drives-Morphogenesis-of-the-Kidney-Nephron-pbio.1000009.sv006.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5/",
+      "attribution": "Vasilyev A, Liu Y, Mudumana S, Mangos S, Lam P, Majumdar A, Zhao J, Poon K, Kondrychyn I, Korzh V, Drummond I | Video S6 from Vasilyev A, Liu Y, Mudumana S, Mangos S, Lam P, Majumdar A, Zhao J, Poon K, Kondrychyn I, Korzh V, Drummond I (2009). \" Collective Cell Migration Drives Morphogenesis of the Kidney Nephron \". PLOS Biology . DOI : 10.1371/journal.pbio.1000009 . PMID 19127979 . PMC : 2613420 .",
+      "sha256": "9d57c248a15e54f91949b17c3bc987554431da5125944beb719a55ed07c1606f",
+      "width": 500,
+      "height": 250,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.22471913",
+      "page_id": 22471913,
+      "asset_name": "Collective-Cell-Migration-Drives-Morphogenesis-of-the-Kidney-Nephron-pbio.1000009.sv007.ogv",
+      "synonyms": [
+        "Collective-Cell-Migration-Drives-Morphogenesis-of-the-Kidney-Nephron-pbio.1000009.sv007.ogv",
+        "Collective-Cell-Migration-Drives-Morphogenesis-of-the-Kidney-Nephron-pbio.1000009.sv007"
+      ],
+      "topic": "renal",
+      "tags": [
+        "cell",
+        "kidney",
+        "nephron",
+        "renal"
+      ],
+      "local_path": "assets/medical_illustrations/commons/22471913.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Collective-Cell-Migration-Drives-Morphogenesis-of-the-Kidney-Nephron-pbio.1000009.sv007.ogv",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Collective-Cell-Migration-Drives-Morphogenesis-of-the-Kidney-Nephron-pbio.1000009.sv007.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5/",
+      "attribution": "Vasilyev A, Liu Y, Mudumana S, Mangos S, Lam P, Majumdar A, Zhao J, Poon K, Kondrychyn I, Korzh V, Drummond I | Video S7 from Vasilyev A, Liu Y, Mudumana S, Mangos S, Lam P, Majumdar A, Zhao J, Poon K, Kondrychyn I, Korzh V, Drummond I (2009). \" Collective Cell Migration Drives Morphogenesis of the Kidney Nephron \". PLOS Biology . DOI : 10.1371/journal.pbio.1000009 . PMID 19127979 . PMC : 2613420 .",
+      "sha256": "4102859611e1103dc3b904203f0a184b0d24b49cedcf26085379ce11299fb8c9",
+      "width": 250,
+      "height": 250,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.22471921",
+      "page_id": 22471921,
+      "asset_name": "Collective-Cell-Migration-Drives-Morphogenesis-of-the-Kidney-Nephron-pbio.1000009.sv009.ogv",
+      "synonyms": [
+        "Collective-Cell-Migration-Drives-Morphogenesis-of-the-Kidney-Nephron-pbio.1000009.sv009.ogv",
+        "Collective-Cell-Migration-Drives-Morphogenesis-of-the-Kidney-Nephron-pbio.1000009.sv009"
+      ],
+      "topic": "renal",
+      "tags": [
+        "cell",
+        "kidney",
+        "nephron",
+        "renal"
+      ],
+      "local_path": "assets/medical_illustrations/commons/22471921.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Collective-Cell-Migration-Drives-Morphogenesis-of-the-Kidney-Nephron-pbio.1000009.sv009.ogv",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Collective-Cell-Migration-Drives-Morphogenesis-of-the-Kidney-Nephron-pbio.1000009.sv009.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5/",
+      "attribution": "Vasilyev A, Liu Y, Mudumana S, Mangos S, Lam P, Majumdar A, Zhao J, Poon K, Kondrychyn I, Korzh V, Drummond I | Video S9 from Vasilyev A, Liu Y, Mudumana S, Mangos S, Lam P, Majumdar A, Zhao J, Poon K, Kondrychyn I, Korzh V, Drummond I (2009). \" Collective Cell Migration Drives Morphogenesis of the Kidney Nephron \". PLOS Biology . DOI : 10.1371/journal.pbio.1000009 . PMID 19127979 . PMC : 2613420 .",
+      "sha256": "13c47bb7f6052d512cbf2eeecb664b67c3e667ad96476a03aa18f8c72787b768",
+      "width": 500,
+      "height": 321,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.22471925",
+      "page_id": 22471925,
+      "asset_name": "Collective-Cell-Migration-Drives-Morphogenesis-of-the-Kidney-Nephron-pbio.1000009.sv011.ogv",
+      "synonyms": [
+        "Collective-Cell-Migration-Drives-Morphogenesis-of-the-Kidney-Nephron-pbio.1000009.sv011.ogv",
+        "Collective-Cell-Migration-Drives-Morphogenesis-of-the-Kidney-Nephron-pbio.1000009.sv011"
+      ],
+      "topic": "renal",
+      "tags": [
+        "cell",
+        "kidney",
+        "nephron",
+        "renal"
+      ],
+      "local_path": "assets/medical_illustrations/commons/22471925.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Collective-Cell-Migration-Drives-Morphogenesis-of-the-Kidney-Nephron-pbio.1000009.sv011.ogv",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Collective-Cell-Migration-Drives-Morphogenesis-of-the-Kidney-Nephron-pbio.1000009.sv011.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5/",
+      "attribution": "Vasilyev A, Liu Y, Mudumana S, Mangos S, Lam P, Majumdar A, Zhao J, Poon K, Kondrychyn I, Korzh V, Drummond I | Video S11 from Vasilyev A, Liu Y, Mudumana S, Mangos S, Lam P, Majumdar A, Zhao J, Poon K, Kondrychyn I, Korzh V, Drummond I (2009). \" Collective Cell Migration Drives Morphogenesis of the Kidney Nephron \". PLOS Biology . DOI : 10.1371/journal.pbio.1000009 . PMID 19127979 . PMC : 2613420 .",
+      "sha256": "3cda0635726d80796595805d801347708c1f2f95dd7f57b1f64f07508e5977ed",
+      "width": 250,
+      "height": 142,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.22471927",
+      "page_id": 22471927,
+      "asset_name": "Collective-Cell-Migration-Drives-Morphogenesis-of-the-Kidney-Nephron-pbio.1000009.sv017.ogv",
+      "synonyms": [
+        "Collective-Cell-Migration-Drives-Morphogenesis-of-the-Kidney-Nephron-pbio.1000009.sv017.ogv",
+        "Collective-Cell-Migration-Drives-Morphogenesis-of-the-Kidney-Nephron-pbio.1000009.sv017"
+      ],
+      "topic": "renal",
+      "tags": [
+        "cell",
+        "kidney",
+        "nephron",
+        "renal"
+      ],
+      "local_path": "assets/medical_illustrations/commons/22471927.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Collective-Cell-Migration-Drives-Morphogenesis-of-the-Kidney-Nephron-pbio.1000009.sv017.ogv",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Collective-Cell-Migration-Drives-Morphogenesis-of-the-Kidney-Nephron-pbio.1000009.sv017.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5/",
+      "attribution": "Vasilyev A, Liu Y, Mudumana S, Mangos S, Lam P, Majumdar A, Zhao J, Poon K, Kondrychyn I, Korzh V, Drummond I | Video S17 from Vasilyev A, Liu Y, Mudumana S, Mangos S, Lam P, Majumdar A, Zhao J, Poon K, Kondrychyn I, Korzh V, Drummond I (2009). \" Collective Cell Migration Drives Morphogenesis of the Kidney Nephron \". PLOS Biology . DOI : 10.1371/journal.pbio.1000009 . PMID 19127979 . PMC : 2613420 .",
+      "sha256": "94404e0c0c6d8ea11a8c3fcf869876bee7d77292979a9b451e40b0015b93aaf5",
+      "width": 500,
+      "height": 497,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.24367127",
+      "page_id": 24367127,
+      "asset_name": "Kidney Nephron.png",
+      "synonyms": [
+        "Kidney Nephron.png",
+        "Kidney Nephron"
+      ],
+      "topic": "renal",
+      "tags": [
+        "kidney",
+        "nephron",
+        "renal"
+      ],
+      "local_path": "assets/medical_illustrations/commons/24367127.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kidney_Nephron.png",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Kidney_Nephron.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "Artwork by Holly Fischer | http://open.umich.edu/education/med/resources/second-look-series/materials - Urinary Tract Slide 20, 26",
+      "sha256": "d1793eed4d3b70c106a5c70b52905a9fc1bd005f76638dd2b6bdc620213d4f44",
+      "width": 706,
+      "height": 1125,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.2538705",
+      "page_id": 2538705,
+      "asset_name": "Coronary heart disease-diagnostic algorithm 1 german.png",
+      "synonyms": [
+        "Coronary heart disease-diagnostic algorithm 1 german.png",
+        "Coronary heart disease-diagnostic algorithm 1 german"
+      ],
+      "topic": "cardiovascular",
+      "tags": [
+        "cardiovascular",
+        "coronary",
+        "heart"
+      ],
+      "local_path": "assets/medical_illustrations/commons/2538705.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Coronary_heart_disease-diagnostic_algorithm_1_german.png",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Coronary_heart_disease-diagnostic_algorithm_1_german.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "license_url": "",
+      "attribution": "Christian2003 | Own work",
+      "sha256": "ee60ddfa9c95150d1df535f6baad47f157fcb9dfd08309f88791a624908c4d5a",
+      "width": 1102,
+      "height": 827,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.26986554",
+      "page_id": 26986554,
+      "asset_name": "Blausen 0468 Heart-Lung Machine.png",
+      "synonyms": [
+        "Blausen 0468 Heart-Lung Machine.png",
+        "Blausen 0468 Heart-Lung Machine"
+      ],
+      "topic": "respiratory",
+      "tags": [
+        "heart",
+        "respiratory"
+      ],
+      "local_path": "assets/medical_illustrations/commons/26986554.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Blausen_0468_Heart-Lung_Machine.png",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Blausen_0468_Heart-Lung_Machine.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "Blausen Medical Communications, Inc. | see ticket for details",
+      "sha256": "9e10aa019611b46842d94f95ccb38ec753b92b0f288e7951afcffb25a1ee453e",
+      "width": 800,
+      "height": 600,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.26986798",
+      "page_id": 26986798,
+      "asset_name": "Blausen 0836 Stroke.png",
+      "synonyms": [
+        "Blausen 0836 Stroke.png",
+        "Blausen 0836 Stroke"
+      ],
+      "topic": "neurological",
+      "tags": [
+        "neurological",
+        "stroke"
+      ],
+      "local_path": "assets/medical_illustrations/commons/26986798.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Blausen_0836_Stroke.png",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Blausen_0836_Stroke.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "Blausen Medical Communications, Inc. | see ticket for details",
+      "sha256": "84850a115b1f898111a9ef546186a57e9eafcd37aaf1e3bd09d0512a66133b98",
+      "width": 550,
+      "height": 800,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.28639262",
+      "page_id": 28639262,
+      "asset_name": "Juxtamed-nephron.jpg",
+      "synonyms": [
+        "Juxtamed-nephron.jpg",
+        "Juxtamed-nephron"
+      ],
+      "topic": "renal",
+      "tags": [
+        "kidney",
+        "nephron",
+        "renal"
+      ],
+      "local_path": "assets/medical_illustrations/commons/28639262.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Juxtamed-nephron.jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Juxtamed-nephron.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution": "Aceofhearts1968 | Own work",
+      "sha256": "fc308d62cfdf4acdedaa4d6df0644cc2c97b04929b29bb62dc36e5a04013d38e",
+      "width": 817,
+      "height": 1200,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.29590099",
+      "page_id": 29590099,
+      "asset_name": "Atrial fib stroke.jpg",
+      "synonyms": [
+        "Atrial fib stroke.jpg",
+        "Atrial fib stroke"
+      ],
+      "topic": "neurological",
+      "tags": [
+        "neurological",
+        "stroke"
+      ],
+      "local_path": "assets/medical_illustrations/commons/29590099.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Atrial_fib_stroke.jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Atrial_fib_stroke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "license_url": "",
+      "attribution": "National Heart Lung and Blood Institute (NIH)",
+      "sha256": "a3f04aebd0200f1a75fdef8f23e014f8d4e39a08bb1dd8970e50c22838df5c73",
+      "width": 400,
+      "height": 510,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.31834964",
+      "page_id": 31834964,
+      "asset_name": "014-Insulin-4ins-figure.tiff",
+      "synonyms": [
+        "014-Insulin-4ins-figure.tiff",
+        "014-Insulin-4ins-figure"
+      ],
+      "topic": "diabetes",
+      "tags": [
+        "diabetes",
+        "insulin"
+      ],
+      "local_path": "assets/medical_illustrations/commons/31834964.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:014-Insulin-4ins-figure.tiff",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/014-Insulin-4ins-figure.tiff?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "David S. Goodsell | https://dx.doi.org/10.2210/rcsb_pdb/mom_2001_2",
+      "sha256": "4c7a52b1aab09ac769d120889c7e666047a27c0a5b7e2a78680e855ff53928c3",
+      "width": 330,
+      "height": 634,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.35858501",
+      "page_id": 35858501,
+      "asset_name": "Adult male brain - natural size Wellcome L0001030EB.jpg",
+      "synonyms": [
+        "Adult male brain - natural size Wellcome L0001030EB.jpg",
+        "Adult male brain - natural size Wellcome L0001030EB"
+      ],
+      "topic": "neurological",
+      "tags": [
+        "brain",
+        "neurological"
+      ],
+      "local_path": "assets/medical_illustrations/commons/35858501.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Adult_male_brain_-_natural_size_Wellcome_L0001030EB.jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Adult_male_brain_-_natural_size_Wellcome_L0001030EB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "https://wellcomeimages.org/indexplus/obf_images/1a/11/5c18f6d1d16e5eb34c0259d4c5ae.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0001030EB.html Wellcome Collection gallery (2018-03-23): https://wellcomecollection.org/works/wx8rsqvf CC-BY-4.0",
+      "sha256": "9a28ca1f276d254c692cff2ff7a39ad386e661e878b8803ffd9ed60ece14328d",
+      "width": 1325,
+      "height": 1200,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.36080286",
+      "page_id": 36080286,
+      "asset_name": "Acu-moxa chart; paralysis following stroke, Chinese MS Wellcome L0037890.jpg",
+      "synonyms": [
+        "Acu-moxa chart; paralysis following stroke, Chinese MS Wellcome L0037890.jpg",
+        "Acu-moxa chart; paralysis following stroke, Chinese MS Wellcome L0037890"
+      ],
+      "topic": "neurological",
+      "tags": [
+        "neurological",
+        "stroke"
+      ],
+      "local_path": "assets/medical_illustrations/commons/36080286.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Acu-moxa_chart;_paralysis_following_stroke,_Chinese_MS_Wellcome_L0037890.jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Acu-moxa_chart%3B_paralysis_following_stroke%2C_Chinese_MS_Wellcome_L0037890.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "https://wellcomeimages.org/indexplus/obf_images/a1/72/20ca17119d6ff0929901c7820452.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0037890.html Wellcome Collection gallery (2018-03-23): https://wellcomecollection.org/works/k933x7ms CC-BY-4.0",
+      "sha256": "a9dc4c3590ea1774d2f306d24c77d418ce68ac25774e51b52b96ecfadadb9258",
+      "width": 800,
+      "height": 1200,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.36266512",
+      "page_id": 36266512,
+      "asset_name": "A cerebral atlas Wellcome L0070279.jpg",
+      "synonyms": [
+        "A cerebral atlas Wellcome L0070279.jpg",
+        "A cerebral atlas Wellcome L0070279"
+      ],
+      "topic": "neurological",
+      "tags": [
+        "brain",
+        "neurological"
+      ],
+      "local_path": "assets/medical_illustrations/commons/36266512.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_cerebral_atlas_Wellcome_L0070279.jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/A_cerebral_atlas_Wellcome_L0070279.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "https://wellcomeimages.org/indexplus/obf_images/0e/6d/b5d0dbc2cc0c0f276d201009e3ad.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0070279.html Wellcome Collection gallery (2018-03-21): https://wellcomecollection.org/works/qgaphrz8 CC-BY-4.0",
+      "sha256": "93bf1c3e31af55e05be1f44b50584499ad3401364b20870c972994506bd2b65c",
+      "width": 980,
+      "height": 1200,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.36266522",
+      "page_id": 36266522,
+      "asset_name": "A cerebral atlas Wellcome L0070280.jpg",
+      "synonyms": [
+        "A cerebral atlas Wellcome L0070280.jpg",
+        "A cerebral atlas Wellcome L0070280"
+      ],
+      "topic": "neurological",
+      "tags": [
+        "brain",
+        "neurological"
+      ],
+      "local_path": "assets/medical_illustrations/commons/36266522.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_cerebral_atlas_Wellcome_L0070280.jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/A_cerebral_atlas_Wellcome_L0070280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "https://wellcomeimages.org/indexplus/obf_images/8a/18/08df334fbba8c474fd40b89bad1d.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0070280.html Wellcome Collection gallery (2018-03-21): https://wellcomecollection.org/works/ukt253x4 CC-BY-4.0",
+      "sha256": "228ba49ccac77cdbc5a9cf60045d9d2495a4490c62d9b8f4704a7e41f00471a7",
+      "width": 972,
+      "height": 1200,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.36295977",
+      "page_id": 36295977,
+      "asset_name": "72 year old stroke sufferer. Baumgartner, 1929 Wellcome L0074299.jpg",
+      "synonyms": [
+        "72 year old stroke sufferer. Baumgartner, 1929 Wellcome L0074299.jpg",
+        "72 year old stroke sufferer. Baumgartner, 1929 Wellcome L0074299"
+      ],
+      "topic": "neurological",
+      "tags": [
+        "neurological",
+        "stroke"
+      ],
+      "local_path": "assets/medical_illustrations/commons/36295977.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:72_year_old_stroke_sufferer._Baumgartner,_1929_Wellcome_L0074299.jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/72_year_old_stroke_sufferer._Baumgartner%2C_1929_Wellcome_L0074299.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "https://wellcomeimages.org/indexplus/obf_images/58/10/946d6ca5014d83f8bf2a0ad5caa0.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0074299.html Wellcome Collection gallery (2018-03-21): https://wellcomecollection.org/works/b49mjvub CC-BY-4.0",
+      "sha256": "5b249017f98e8b59144e8195b47c200a56c001116ddc2444e34000ddf50bdf8d",
+      "width": 840,
+      "height": 1200,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.36597096",
+      "page_id": 36597096,
+      "asset_name": "A brain, viewed from the top, supposedly from a subject with Wellcome V0030015.jpg",
+      "synonyms": [
+        "A brain, viewed from the top, supposedly from a subject with Wellcome V0030015.jpg",
+        "A brain, viewed from the top, supposedly from a subject with Wellcome V0030015"
+      ],
+      "topic": "neurological",
+      "tags": [
+        "brain",
+        "neurological"
+      ],
+      "local_path": "assets/medical_illustrations/commons/36597096.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_brain,_viewed_from_the_top,_supposedly_from_a_subject_with_Wellcome_V0030015.jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/A_brain%2C_viewed_from_the_top%2C_supposedly_from_a_subject_with_Wellcome_V0030015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "https://wellcomeimages.org/indexplus/obf_images/f2/e3/9a54169c56e6d4f20e189598b354.jpg Gallery: https://wellcomeimages.org/indexplus/image/V0030015.html Wellcome Collection gallery (2018-03-21): https://wellcomecollection.org/works/zn9c6ep4 CC-BY-4.0",
+      "sha256": "9acda68435dbc025f3ae3d46b540ea995e647075352ac868178e6bc560f65e90",
+      "width": 885,
+      "height": 1200,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.37110205",
+      "page_id": 37110205,
+      "asset_name": "Corspuscolo renale.png",
+      "synonyms": [
+        "Corspuscolo renale.png",
+        "Corspuscolo renale"
+      ],
+      "topic": "renal",
+      "tags": [
+        "kidney",
+        "renal"
+      ],
+      "local_path": "assets/medical_illustrations/commons/37110205.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Corspuscolo_renale.png",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Corspuscolo_renale.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "license_url": "",
+      "attribution": "Utente:Rico.b, cioè io | Own work",
+      "sha256": "89ac63038a6f5f40d1f968354954b1cb27592c7e85ac8eb06ec95ab59b279711",
+      "width": 809,
+      "height": 727,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.4223874",
+      "page_id": 4223874,
+      "asset_name": "Autismbrain TR.jpg",
+      "synonyms": [
+        "Autismbrain TR.jpg",
+        "Autismbrain TR"
+      ],
+      "topic": "neurological",
+      "tags": [
+        "brain",
+        "neurological"
+      ],
+      "local_path": "assets/medical_illustrations/commons/4223874.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Autismbrain_TR.jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Autismbrain_TR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "license_url": "",
+      "attribution": "derivative work: Noumenon talk / Autismbrain.jpg : National Institutes of Mental Health, National Institutes of Health | Autismbrain.jpg",
+      "sha256": "11025973f541305a8b173324ead75f9679d9ddedb42107ab7e6773d2514aac6b",
+      "width": 400,
+      "height": 602,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.45465976",
+      "page_id": 45465976,
+      "asset_name": "Ataque cerebrovascular animado.jpeg",
+      "synonyms": [
+        "Ataque cerebrovascular animado.jpeg",
+        "Ataque cerebrovascular animado"
+      ],
+      "topic": "neurological",
+      "tags": [
+        "brain",
+        "neurological",
+        "vascular"
+      ],
+      "local_path": "assets/medical_illustrations/commons/45465976.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ataque_cerebrovascular_animado.jpeg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Ataque_cerebrovascular_animado.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "SoyUnaBanana543 | Own work",
+      "sha256": "fc144259e30706bc1557fdb4a3a9634b5b5f45278c85ad83b070a359ce0d180d",
+      "width": 300,
+      "height": 168,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.48384251",
+      "page_id": 48384251,
+      "asset_name": "Allen brain atlas.png",
+      "synonyms": [
+        "Allen brain atlas.png",
+        "Allen brain atlas"
+      ],
+      "topic": "neurological",
+      "tags": [
+        "brain",
+        "neurological"
+      ],
+      "local_path": "assets/medical_illustrations/commons/48384251.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Allen_brain_atlas.png",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Allen_brain_atlas.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Rachel rask | Own work",
+      "sha256": "bc71830f5b1a24dde0daff37386c7fcd0b29a7fed50e8f690657512bbe1cdf1a",
+      "width": 532,
+      "height": 172,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.50116359",
+      "page_id": 50116359,
+      "asset_name": "Alveolar duct2.JPG",
+      "synonyms": [
+        "Alveolar duct2.JPG",
+        "Alveolar duct2"
+      ],
+      "topic": "respiratory",
+      "tags": [
+        "respiratory"
+      ],
+      "local_path": "assets/medical_illustrations/commons/50116359.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Alveolar_duct2.JPG",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Alveolar_duct2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "license_url": "",
+      "attribution": "Jpogi ( talk ) ( Uploads ) | Own work",
+      "sha256": "5c0916dfe29640794c4c2f3ae440060a7c84dc0520286386a85fa02c7d8e4358",
+      "width": 1600,
+      "height": 1200,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.52729758",
+      "page_id": 52729758,
+      "asset_name": "BMP-signaling-modulation-attenuates-cerebral-arteriovenous-malformation-formation-in-a-vertebrate-jcbfm2014134x1.ogv",
+      "synonyms": [
+        "BMP-signaling-modulation-attenuates-cerebral-arteriovenous-malformation-formation-in-a-vertebrate-jcbfm2014134x1.ogv",
+        "BMP-signaling-modulation-attenuates-cerebral-arteriovenous-malformation-formation-in-a-vertebrate-jcbfm2014134x1"
+      ],
+      "topic": "neurological",
+      "tags": [
+        "artery",
+        "brain",
+        "neurological"
+      ],
+      "local_path": "assets/medical_illustrations/commons/52729758.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:BMP-signaling-modulation-attenuates-cerebral-arteriovenous-malformation-formation-in-a-vertebrate-jcbfm2014134x1.ogv",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/BMP-signaling-modulation-attenuates-cerebral-arteriovenous-malformation-formation-in-a-vertebrate-jcbfm2014134x1.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "Walcott B | Supplementary Video 1 from Walcott B (2014). \" BMP signaling modulation attenuates cerebral arteriovenous malformation formation in a vertebrate model \". Journal of Cerebral Blood Flow & Metabolism . DOI : 10.1038/jcbfm.2014.134 . PMID 25052553 . PMC : 4269730 .",
+      "sha256": "4ac6ac783b3ce17728972c4c1de08d7f7dd218985711b4714c1e5963588b5ff2",
+      "width": 500,
+      "height": 333,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.52729764",
+      "page_id": 52729764,
+      "asset_name": "BMP-signaling-modulation-attenuates-cerebral-arteriovenous-malformation-formation-in-a-vertebrate-jcbfm2014134x2.ogv",
+      "synonyms": [
+        "BMP-signaling-modulation-attenuates-cerebral-arteriovenous-malformation-formation-in-a-vertebrate-jcbfm2014134x2.ogv",
+        "BMP-signaling-modulation-attenuates-cerebral-arteriovenous-malformation-formation-in-a-vertebrate-jcbfm2014134x2"
+      ],
+      "topic": "neurological",
+      "tags": [
+        "artery",
+        "brain",
+        "neurological"
+      ],
+      "local_path": "assets/medical_illustrations/commons/52729764.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:BMP-signaling-modulation-attenuates-cerebral-arteriovenous-malformation-formation-in-a-vertebrate-jcbfm2014134x2.ogv",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/BMP-signaling-modulation-attenuates-cerebral-arteriovenous-malformation-formation-in-a-vertebrate-jcbfm2014134x2.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "Walcott B | Supplementary Video 2 from Walcott B (2014). \" BMP signaling modulation attenuates cerebral arteriovenous malformation formation in a vertebrate model \". Journal of Cerebral Blood Flow & Metabolism . DOI : 10.1038/jcbfm.2014.134 . PMID 25052553 . PMC : 4269730 .",
+      "sha256": "729f57d85920a7aa4c9c1cc581d8d1935721711eddb33335baedc9f351bda42d",
+      "width": 500,
+      "height": 333,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.52729770",
+      "page_id": 52729770,
+      "asset_name": "BMP-signaling-modulation-attenuates-cerebral-arteriovenous-malformation-formation-in-a-vertebrate-jcbfm2014134x3.ogv",
+      "synonyms": [
+        "BMP-signaling-modulation-attenuates-cerebral-arteriovenous-malformation-formation-in-a-vertebrate-jcbfm2014134x3.ogv",
+        "BMP-signaling-modulation-attenuates-cerebral-arteriovenous-malformation-formation-in-a-vertebrate-jcbfm2014134x3"
+      ],
+      "topic": "neurological",
+      "tags": [
+        "artery",
+        "brain",
+        "neurological"
+      ],
+      "local_path": "assets/medical_illustrations/commons/52729770.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:BMP-signaling-modulation-attenuates-cerebral-arteriovenous-malformation-formation-in-a-vertebrate-jcbfm2014134x3.ogv",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/BMP-signaling-modulation-attenuates-cerebral-arteriovenous-malformation-formation-in-a-vertebrate-jcbfm2014134x3.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "Walcott B | Supplementary Video 3 from Walcott B (2014). \" BMP signaling modulation attenuates cerebral arteriovenous malformation formation in a vertebrate model \". Journal of Cerebral Blood Flow & Metabolism . DOI : 10.1038/jcbfm.2014.134 . PMID 25052553 . PMC : 4269730 .",
+      "sha256": "12fc81a69d72f078a41e57a7834ecb980dcc923e8ec1b3d268a8ad445b36d14b",
+      "width": 500,
+      "height": 333,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.52729774",
+      "page_id": 52729774,
+      "asset_name": "BMP-signaling-modulation-attenuates-cerebral-arteriovenous-malformation-formation-in-a-vertebrate-jcbfm2014134x4.ogv",
+      "synonyms": [
+        "BMP-signaling-modulation-attenuates-cerebral-arteriovenous-malformation-formation-in-a-vertebrate-jcbfm2014134x4.ogv",
+        "BMP-signaling-modulation-attenuates-cerebral-arteriovenous-malformation-formation-in-a-vertebrate-jcbfm2014134x4"
+      ],
+      "topic": "neurological",
+      "tags": [
+        "artery",
+        "brain",
+        "neurological"
+      ],
+      "local_path": "assets/medical_illustrations/commons/52729774.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:BMP-signaling-modulation-attenuates-cerebral-arteriovenous-malformation-formation-in-a-vertebrate-jcbfm2014134x4.ogv",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/BMP-signaling-modulation-attenuates-cerebral-arteriovenous-malformation-formation-in-a-vertebrate-jcbfm2014134x4.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "Walcott B | Supplementary Video 4 from Walcott B (2014). \" BMP signaling modulation attenuates cerebral arteriovenous malformation formation in a vertebrate model \". Journal of Cerebral Blood Flow & Metabolism . DOI : 10.1038/jcbfm.2014.134 . PMID 25052553 . PMC : 4269730 .",
+      "sha256": "20a3238422e80192a8dc8b9ee854345f21ec7410ed0d4b4775a397909c939315",
+      "width": 500,
+      "height": 333,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.54981712",
+      "page_id": 54981712,
+      "asset_name": "15 intelligence knowing-neurons.jpg",
+      "synonyms": [
+        "15 intelligence knowing-neurons.jpg",
+        "15 intelligence knowing-neurons"
+      ],
+      "topic": "neurological",
+      "tags": [
+        "neurological",
+        "neuron"
+      ],
+      "local_path": "assets/medical_illustrations/commons/54981712.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:15_intelligence_knowing-neurons.jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/15_intelligence_knowing-neurons.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Knowing Neurons | Knowingneurons.com",
+      "sha256": "7e66f4ffaa9fcfca0a343ba7cc15ea7f36c600b0bbc7287a64e5df09a4f79b94",
+      "width": 838,
+      "height": 1024,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.55843199",
+      "page_id": 55843199,
+      "asset_name": "Glomerulus and tubule with fractional reabsorbtion of sodium.svg",
+      "synonyms": [
+        "Glomerulus and tubule with fractional reabsorbtion of sodium.svg",
+        "Glomerulus and tubule with fractional reabsorbtion of sodium"
+      ],
+      "topic": "renal",
+      "tags": [
+        "kidney",
+        "nephron",
+        "renal"
+      ],
+      "local_path": "assets/medical_illustrations/commons/55843199.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Glomerulus_and_tubule_with_fractional_reabsorbtion_of_sodium.svg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Glomerulus_and_tubule_with_fractional_reabsorbtion_of_sodium.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "ColnKurtz | Own work",
+      "sha256": "5a7c86cf13daa2e1208e6ffcb3fdfb2d868c0717a64b30bfbe3ef48de57a878e",
+      "width": 1115,
+      "height": 1200,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.56187470",
+      "page_id": 56187470,
+      "asset_name": "Kidney Nephron es.png",
+      "synonyms": [
+        "Kidney Nephron es.png",
+        "Kidney Nephron es"
+      ],
+      "topic": "renal",
+      "tags": [
+        "kidney",
+        "nephron",
+        "renal"
+      ],
+      "local_path": "assets/medical_illustrations/commons/56187470.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kidney_Nephron_es.png",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Kidney_Nephron_es.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution": "Modificado de Kidney Nephron.png en Wikimedia Commons realizado por Holly Fischer | Modificado de Kidney Nephron.png en Wikimedia Commons",
+      "sha256": "bb231715e990fbbc765eac063f6fb874b3bab36b4221d5ef1300669480325336",
+      "width": 706,
+      "height": 1125,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.64803752",
+      "page_id": 64803752,
+      "asset_name": "EXRETION Type of nephron.jpg",
+      "synonyms": [
+        "EXRETION Type of nephron.jpg",
+        "EXRETION Type of nephron"
+      ],
+      "topic": "renal",
+      "tags": [
+        "kidney",
+        "nephron",
+        "renal"
+      ],
+      "local_path": "assets/medical_illustrations/commons/64803752.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:EXRETION_Type_of_nephron.jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/EXRETION_Type_of_nephron.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Amit1856 | Own work",
+      "sha256": "c10330e4d767c3d85a65bbd7cf7bfb06720b517e8b5a42963213af92c1470fbe",
+      "width": 1600,
+      "height": 753,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.65872202",
+      "page_id": 65872202,
+      "asset_name": "Attempt to use human brain to receive radio waves.jpg",
+      "synonyms": [
+        "Attempt to use human brain to receive radio waves.jpg",
+        "Attempt to use human brain to receive radio waves"
+      ],
+      "topic": "neurological",
+      "tags": [
+        "brain",
+        "neurological"
+      ],
+      "local_path": "assets/medical_illustrations/commons/65872202.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Attempt_to_use_human_brain_to_receive_radio_waves.jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Attempt_to_use_human_brain_to_receive_radio_waves.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "license_url": "",
+      "attribution": "Archie Frederick Collins | Retrieved January 26, 2018 from Archie Frederick Collins \"The effect of electric waves on the human brain\", in Electrical World and Engineer magazine, Vol. 39, No. 8, February 22, 1902, p. 338, fig. 7 on Google Books",
+      "sha256": "257a52cfa1142c63866a84f96b795b140647a5e416bbc68e162bce88bb79cd61",
+      "width": 629,
+      "height": 457,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.68483372",
+      "page_id": 68483372,
+      "asset_name": "Anatomy of the Heart.jpg",
+      "synonyms": [
+        "Anatomy of the Heart.jpg",
+        "Anatomy of the Heart"
+      ],
+      "topic": "cardiovascular",
+      "tags": [
+        "cardiovascular",
+        "heart"
+      ],
+      "local_path": "assets/medical_illustrations/commons/68483372.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anatomy_of_the_Heart.jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Anatomy_of_the_Heart.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Rasel Hossain Md | Own work",
+      "sha256": "f64bd0224aca32674362d384ccf46a749e355f8181b7e2b0d9fb8815a6a844cb",
+      "width": 770,
+      "height": 440,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.7047612",
+      "page_id": 7047612,
+      "asset_name": "Development of embryonic nephrons.png",
+      "synonyms": [
+        "Development of embryonic nephrons.png",
+        "Development of embryonic nephrons"
+      ],
+      "topic": "renal",
+      "tags": [
+        "kidney",
+        "nephron",
+        "renal"
+      ],
+      "local_path": "assets/medical_illustrations/commons/7047612.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Development_of_embryonic_nephrons.png",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Development_of_embryonic_nephrons.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution": "Ashley Sawle | Own work",
+      "sha256": "72293e24a8f224229eb1f8db09b86221b30ada12c6661bb6c1f3c97ae1c2d85a",
+      "width": 1600,
+      "height": 1183,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.7065940",
+      "page_id": 7065940,
+      "asset_name": "Kidney-Tubules.gif",
+      "synonyms": [
+        "Kidney-Tubules.gif",
+        "Kidney-Tubules"
+      ],
+      "topic": "renal",
+      "tags": [
+        "kidney",
+        "renal"
+      ],
+      "local_path": "assets/medical_illustrations/commons/7065940.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kidney-Tubules.gif",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Kidney-Tubules.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "license_url": "",
+      "attribution": "en:Henry Vandyke Carter | see above",
+      "sha256": "9e06298beea3e0d841b8cac8a1f7dbaeed4c7cc86b37c739283735e8179b4524",
+      "width": 602,
+      "height": 600,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.74850813",
+      "page_id": 74850813,
+      "asset_name": "20180602pancreas45xV1primePP (41797769654).jpg",
+      "synonyms": [
+        "20180602pancreas45xV1primePP (41797769654).jpg",
+        "20180602pancreas45xV1primePP (41797769654)"
+      ],
+      "topic": "diabetes",
+      "tags": [
+        "diabetes",
+        "pancreas"
+      ],
+      "local_path": "assets/medical_illustrations/commons/74850813.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20180602pancreas45xV1primePP_(41797769654).jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/20180602pancreas45xV1primePP_%2841797769654%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "attribution": "MostlyDross from Springfield, VA, USA | 20180602pancreas45xV1primePP",
+      "sha256": "a3615d5ac309ae052e0f77ae54953c2d76e7ba5f61ae9965a978d59f502e39dd",
+      "width": 1600,
+      "height": 1071,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.777522",
+      "page_id": 777522,
+      "asset_name": "Kidney nephron.png",
+      "synonyms": [
+        "Kidney nephron.png",
+        "Kidney nephron"
+      ],
+      "topic": "renal",
+      "tags": [
+        "kidney",
+        "nephron",
+        "renal"
+      ],
+      "local_path": "assets/medical_illustrations/commons/777522.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kidney_nephron.png",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Kidney_nephron.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "license_url": "",
+      "attribution": "Henry Gray | Grey's Anatomy , p. 1223",
+      "sha256": "76b4e7ecf887528e7b051c196afc291d81b4b02d9fa09a5d55fa12a84f6e10d5",
+      "width": 554,
+      "height": 600,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.780533",
+      "page_id": 780533,
+      "asset_name": "Histology-kidney.jpg",
+      "synonyms": [
+        "Histology-kidney.jpg",
+        "Histology-kidney"
+      ],
+      "topic": "renal",
+      "tags": [
+        "kidney",
+        "renal"
+      ],
+      "local_path": "assets/medical_illustrations/commons/780533.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Histology-kidney.jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Histology-kidney.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution": "-- Uwe Gille 13:16, 13 May 2006 (UTC) | Own work",
+      "sha256": "e3762fe3ad5c54e932d2c9c9a4b3c92efed1bebf60d6a9862c1801a7f48fb5ac",
+      "width": 737,
+      "height": 766,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.9046971",
+      "page_id": 9046971,
+      "asset_name": "Kidney dry.png",
+      "synonyms": [
+        "Kidney dry.png",
+        "Kidney dry"
+      ],
+      "topic": "renal",
+      "tags": [
+        "kidney",
+        "renal"
+      ],
+      "local_path": "assets/medical_illustrations/commons/9046971.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kidney_dry.png",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Kidney_dry.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution": "אני | עריכה אישית שלי",
+      "sha256": "86cb0a425d9280931be4f3128267f7500ab3e342c27a9027f4565eefe56abc59",
+      "width": 713,
+      "height": 450,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.91055075",
+      "page_id": 91055075,
+      "asset_name": "Blood vessels (retouched) -eu.svg",
+      "synonyms": [
+        "Blood vessels (retouched) -eu.svg",
+        "Blood vessels (retouched) -eu"
+      ],
+      "topic": "cardiovascular",
+      "tags": [
+        "blood",
+        "cardiovascular",
+        "vascular"
+      ],
+      "local_path": "assets/medical_illustrations/commons/91055075.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Blood_vessels_(retouched)_-eu.svg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Blood_vessels_%28retouched%29_-eu.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution": "Original file by User:Kelvinsong Translation by User:Theklan | Translation of File:Blood_vessels-en.svg",
+      "sha256": "6e6f505e2a8c0c49a56e6c790ac364efd3054503b441fc6b308b90d5e16638c2",
+      "width": 1600,
+      "height": 1103,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.92938701",
+      "page_id": 92938701,
+      "asset_name": "202008 lung detailed.svg",
+      "synonyms": [
+        "202008 lung detailed.svg",
+        "202008 lung detailed"
+      ],
+      "topic": "respiratory",
+      "tags": [
+        "respiratory"
+      ],
+      "local_path": "assets/medical_illustrations/commons/92938701.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:202008_lung_detailed.svg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/202008_lung_detailed.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "DataBase Center for Life Science (DBCLS) | https://doi.org/10.7875/togopic.2020.180",
+      "sha256": "768189db96ba3ec55bc8c2752a50dbf705db034111c2f3cf66efbc73a520082d",
+      "width": 1600,
+      "height": 699,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.92938709",
+      "page_id": 92938709,
+      "asset_name": "202008 lung.svg",
+      "synonyms": [
+        "202008 lung.svg",
+        "202008 lung"
+      ],
+      "topic": "respiratory",
+      "tags": [
+        "respiratory"
+      ],
+      "local_path": "assets/medical_illustrations/commons/92938709.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:202008_lung.svg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/202008_lung.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "DataBase Center for Life Science (DBCLS) | https://doi.org/10.7875/togopic.2020.179",
+      "sha256": "ae70a5415f2f7bc388fe2f49584645ab561425d0df426150f3828e239ee3b6da",
+      "width": 1356,
+      "height": 1200,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.97552248",
+      "page_id": 97552248,
+      "asset_name": "3D reconstruction of nephrons captured with a 63X objective on a Nikon Confocal A1R microscope (16249904279).jpg",
+      "synonyms": [
+        "3D reconstruction of nephrons captured with a 63X objective on a Nikon Confocal A1R microscope (16249904279).jpg",
+        "3D reconstruction of nephrons captured with a 63X objective on a Nikon Confocal A1R microscope (16249904279)"
+      ],
+      "topic": "renal",
+      "tags": [
+        "kidney",
+        "nephron",
+        "renal"
+      ],
+      "local_path": "assets/medical_illustrations/commons/97552248.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:3D_reconstruction_of_nephrons_captured_with_a_63X_objective_on_a_Nikon_Confocal_A1R_microscope_(16249904279).jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/3D_reconstruction_of_nephrons_captured_with_a_63X_objective_on_a_Nikon_Confocal_A1R_microscope_%2816249904279%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "attribution": "eLife - the journal | 3D reconstruction of nephrons captured with a 63X objective on a Nikon Confocal A1R microscope",
+      "sha256": "d538453c71b8500de9cd62d0efd2c83e9bef38f925b16814409fa4a1625e9dd9",
+      "width": 1500,
+      "height": 1131,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.99695231",
+      "page_id": 99695231,
+      "asset_name": "7 Tesla MRI of the ex vivo human brain at 100 micron resolution (axial, coronal, sagittal and descriptive summary).webm",
+      "synonyms": [
+        "7 Tesla MRI of the ex vivo human brain at 100 micron resolution (axial, coronal, sagittal and descriptive summary).webm",
+        "7 Tesla MRI of the ex vivo human brain at 100 micron resolution (axial, coronal, sagittal and descriptive summary)"
+      ],
+      "topic": "neurological",
+      "tags": [
+        "brain",
+        "coronary",
+        "neurological"
+      ],
+      "local_path": "assets/medical_illustrations/commons/99695231.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:7_Tesla_MRI_of_the_ex_vivo_human_brain_at_100_micron_resolution_(axial,_coronal,_sagittal_and_descriptive_summary).webm",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/7_Tesla_MRI_of_the_ex_vivo_human_brain_at_100_micron_resolution_%28axial%2C_coronal%2C_sagittal_and_descriptive_summary%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Edlow, Brian L., Massachusetts General Hospital Mareyam, Azma, Massachusetts General Hospital Horn, Andreas, Charité Polimeni, Jonathan R., Massachusetts General Hospital Witzel, Thomas, Massachusetts General Hospital Tisdall, M. Dylan, University of Pennsylvania Augustinack, Jean, Massachusetts General Hospital Stockmann, Jason P., Massachusetts General Hospital Diamond, Bram R., Massachusetts General Hospital Stevens, Allison, Massachusetts General Hospital Tirrell, Lee S., Massachusetts General Hospital Folkerth, Rebecca D., New York University Wald, Lawrence L., Massachusetts General Hospital Fischl, Bruce, Massachusetts General Hospital van der Kouwe, Andre, Massachusetts General Hospital Brain is of a 58-year-old woman (webm by Jahobr ) | https://datadryad.org/stash/dataset/doi:10.5061/dryad.119f80q archive Based on: \"VIDEO_7_100_MICRON_MRI_MOVIE-2.mp4\"",
+      "sha256": "48578b64daa177ef5ae99f7b6fa679614877264e39420d62b6b8841eefa6ded3",
+      "width": 1600,
+      "height": 900,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    },
+    {
+      "asset_id": "commons.illustration.30148241",
+      "page_id": 30148241,
+      "asset_name": "2101 Blood Flow Through the Heart.jpg",
+      "synonyms": [
+        "2101 Blood Flow Through the Heart.jpg",
+        "2101 Blood Flow Through the Heart"
+      ],
+      "topic": "cardiovascular",
+      "tags": [
+        "blood",
+        "cardiovascular",
+        "circulation",
+        "heart"
+      ],
+      "local_path": "assets/medical_illustrations/commons/30148241.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2101_Blood_Flow_Through_the_Heart.jpg",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/2101_Blood_Flow_Through_the_Heart.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "OpenStax College | Anatomy & Physiology, Connexions Web site. http://cnx.org/content/col11496/1.6/ , Jun 19, 2013.",
+      "sha256": "c61031c62d9a432cd306243c540b98f72e89b0b5b06e44a21c92c6137819c500",
+      "width": 1600,
+      "height": 1085,
+      "media_type": "illustration",
+      "commercial_use_compatible": true,
+      "license_status": "verified",
+      "license_evidence": "Wikimedia Commons imageinfo.extmetadata",
+      "changes": "Rasterized or resized to a maximum of 1600 x 1200 pixels for the local reference panel."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "kind": "semantic_targets",
+  "mesh_ids": null,
+  "conditions": {
+    "t2d": [
+      "pancreas",
+      "bloodstream",
+      "cells"
+    ],
+    "ckd": [
+      "kidneys",
+      "nephrons"
+    ],
+    "ischemic_stroke": [
+      "brain",
+      "cerebral_arteries"
+    ],
+    "myocardial_infarction": [
+      "heart",
+      "coronary_arteries",
+      "myocardium"
+    ]
+  },
+  "laboratory_evidence": {
+    "lab.hba1c": [
+      "bloodstream"
+    ],
+    "lab.glucose": [
+      "bloodstream"
+    ],
+    "lab.creatinine": [
+      "kidneys"
+    ],
+    "lab.egfr": [
+      "kidneys"
+    ],
+    "lab.urine_creatinine": [
+      "kidneys"
+    ],
+    "lab.potassium": [
+      "bloodstream"
+    ],
+    "lab.troponin": [
+      "myocardium"
+    ],
+    "lab.sodium": [
+      "bloodstream"
+    ],
+    "lab.hemoglobin": [
+      "red_blood_cells"
+    ]
+  }
+}

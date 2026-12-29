@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0",
+  "review_id": "fictional-demo-042",
+  "revision": 9,
+  "facts": [
+    {
+      "fact_id": "f1",
+      "state": "verified",
+      "label": "condition",
+      "text": "myocardial infarction",
+      "assertion": "documented",
+      "condition_id": "myocardial_infarction",
+      "measurement": null,
+      "symptom_id": null,
+      "source": {
+        "source_id": "DEMO-042",
+        "page": 1,
+        "start": 69,
+        "end": 90,
+        "method": "pdf_text",
+        "document_sha256": "8417dba825e9a532897062c928cbb568ece9b93ff65a8e62c22e48f010b3876e"
+      }
+    },
+    {
+      "fact_id": "f2",
+      "state": "verified",
+      "label": "condition",
+      "text": "ischemic stroke",
+      "assertion": "documented",
+      "condition_id": "ischemic_stroke",
+      "measurement": null,
+      "symptom_id": null,
+      "source": {
+        "source_id": "DEMO-042",
+        "page": 1,
+        "start": 95,
+        "end": 110,
+        "method": "pdf_text",
+        "document_sha256": "8417dba825e9a532897062c928cbb568ece9b93ff65a8e62c22e48f010b3876e"
+      }
+    },
+    {
+      "fact_id": "f3",
+      "state": "verified",
+      "label": "symptom_type",
+      "text": "Nausea",
+      "assertion": "documented",
+      "condition_id": null,
+      "measurement": null,
+      "symptom_id": null,
+      "source": {
+        "source_id": "DEMO-042",
+        "page": 1,
+        "start": 112,
+        "end": 118,
+        "method": "pdf_text",
+        "document_sha256": "8417dba825e9a532897062c928cbb568ece9b93ff65a8e62c22e48f010b3876e"
+      }
+    },
+    {
+      "fact_id": "f4",
+      "state": "verified",
+      "label": "duration",
+      "text": "for two hours",
+      "assertion": "documented",
+      "condition_id": null,
+      "measurement": null,
+      "symptom_id": "f3",
+      "source": {
+        "source_id": "DEMO-042",
+        "page": 1,
+        "start": 119,
+        "end": 132,
+        "method": "pdf_text",
+        "document_sha256": "8417dba825e9a532897062c928cbb568ece9b93ff65a8e62c22e48f010b3876e"
+      }
+    },
+    {
+      "fact_id": "f5",
+      "state": "verified",
+      "label": "symptom_type",
+      "text": "headache",
+      "assertion": "negated",
+      "condition_id": null,
+      "measurement": null,
+      "symptom_id": null,
+      "source": {
+        "source_id": "DEMO-042",
+        "page": 1,
+        "start": 137,
+        "end": 145,
+        "method": "pdf_text",
+        "document_sha256": "8417dba825e9a532897062c928cbb568ece9b93ff65a8e62c22e48f010b3876e"
+      }
+    },
+    {
+      "fact_id": "f6",
+      "state": "verified",
+      "label": "laboratory",
+      "text": null,
+      "assertion": null,
+      "condition_id": null,
+      "measurement": {
+        "name": "Potassium",
+        "value": "4.3",
+        "unit": "mmol/L",
+        "reference_interval": [
+          "3.6",
+          "5.2"
+        ],
+        "reference_unit": null,
+        "qualifier": null,
+        "flag": null
+      },
+      "symptom_id": null,
+      "source": {
+        "source_id": "DEMO-042",
+        "page": 1,
+        "start": 147,
+        "end": 179,
+        "method": "pdf_text",
+        "document_sha256": "8417dba825e9a532897062c928cbb568ece9b93ff65a8e62c22e48f010b3876e"
+      }
+    },
+    {
+      "fact_id": "f7",
+      "state": "verified",
+      "label": "laboratory",
+      "text": null,
+      "assertion": null,
+      "condition_id": null,
+      "measurement": {
+        "name": "Troponin I",
+        "value": "27",
+        "unit": "ng/L",
+        "reference_interval": [
+          "0",
+          "15"
+        ],
+        "reference_unit": null,
+        "qualifier": null,
+        "flag": null
+      },
+      "symptom_id": null,
+      "source": {
+        "source_id": "DEMO-042",
+        "page": 1,
+        "start": 180,
+        "end": 207,
+        "method": "pdf_text",
+        "document_sha256": "8417dba825e9a532897062c928cbb568ece9b93ff65a8e62c22e48f010b3876e"
+      }
+    },
+    {
+      "fact_id": "f8",
+      "state": "verified",
+      "label": "follow_up",
+      "text": "Follow up with your clinician.",
+      "assertion": null,
+      "condition_id": null,
+      "measurement": null,
+      "symptom_id": null,
+      "source": {
+        "source_id": "DEMO-042",
+        "page": 1,
+        "start": 208,
+        "end": 238,
+        "method": "pdf_text",
+        "document_sha256": "8417dba825e9a532897062c928cbb568ece9b93ff65a8e62c22e48f010b3876e"
+      }
+    }
+  ]
+}
